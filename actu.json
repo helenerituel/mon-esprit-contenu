@@ -1,6 +1,704 @@
 {
-  "week": "Semaine du 23 novembre 2026",
+  "week": "Semaine du 30 novembre 2026",
   "formations": [
+    {
+      "id": "actu-2026-11-30",
+      "cat": "Actu de la semaine",
+      "level": "Débutante",
+      "title": "Sarkozy et l'argent libyen : comprendre un verdict historique",
+      "sub": "Un ancien président condamné à 5 ans de prison… mais toujours libre : on t'explique tout, de Tripoli à la Cour de cassation.",
+      "lessons": [
+        {
+          "title": "Lundi 30 novembre : un verdict historique",
+          "cards": [
+            {
+              "t": "txt",
+              "k": "Bienvenue",
+              "h": "Un ancien président face à ses juges",
+              "b": "Lundi **30 novembre 2026**, la **cour d'appel de Paris** a rendu une décision très attendue : **Nicolas Sarkozy**, président de la République de **2007 à 2012**, est de nouveau condamné à **cinq ans de prison** pour **association de malfaiteurs**.\n\nL'affaire porte sur un soupçon vieux de presque vingt ans : son entourage aurait cherché de l'**argent auprès du régime libyen de Mouammar Kadhafi** pour financer sa campagne présidentielle de **2007**.\n\nPas d'inquiétude si tout ça te paraît flou : on reprend depuis le début, pas à pas.",
+              "tip": "Dans cette formation, on ne donne pas d'avis : on t'explique les faits, les règles de la justice et les arguments de chacun.",
+              "more": [
+                "LCP – Financement libyen : Sarkozy condamné en appel",
+                "https://lcp.fr/actualites/financement-libyen-de-la-campagne-de-2007-nicolas-sarkozy-condamne-en-appel-a-cinq-ans"
+              ]
+            },
+            {
+              "t": "txt",
+              "k": "Le verdict",
+              "h": "Ce que la cour a décidé",
+              "b": "Pour Nicolas Sarkozy, **71 ans**, la cour a prononcé :\n\n• **5 ans de prison** (la même peine qu'en première instance, en 2025)\n• **100 000 euros d'amende**\n• **5 ans de privation de ses droits civiques**, dont le **droit de vote**, et **5 ans d'inéligibilité**\n\nMais attention : il **ne retourne pas en prison** pour l'instant. On t'explique pourquoi juste après.",
+              "more": [
+                "Public Sénat – Sarkozy condamné à cinq ans de prison en appel",
+                "https://www.publicsenat.fr/actualites/politique/affaire-du-financement-libyen-nicolas-sarkozy-condamne-a-cinq-ans-de-prison-en-appel"
+              ]
+            },
+            {
+              "t": "qcm",
+              "q": "Pour quel délit Nicolas Sarkozy a-t-il été condamné en appel le 30 novembre 2026 ?",
+              "o": [
+                "Fraude fiscale",
+                "Association de malfaiteurs",
+                "Trahison",
+                "Abus de biens sociaux"
+              ],
+              "a": 1,
+              "e": "C'est l'« association de malfaiteurs » : la cour estime qu'il a participé à un groupe qui préparait un délit, ici obtenir un financement libyen."
+            },
+            {
+              "t": "txt",
+              "k": "Pourquoi il reste libre",
+              "h": "Pas de « mandat de dépôt »",
+              "b": "Pour envoyer quelqu'un en prison tout de suite, les juges doivent délivrer un **mandat de dépôt**. Cette fois, la cour **n'en a pas délivré**.\n\nEt ses avocats ont annoncé un **pourvoi en cassation**, le dernier recours possible en France. En matière pénale, ce recours est **suspensif** : la peine de prison attend la décision de la Cour de cassation.\n\nUne seule partie de la peine s'applique **dès maintenant** : la privation du droit de vote. Il **ne pourra donc pas voter à la présidentielle d'avril 2027**.",
+              "tip": "« Suspensif » veut dire que la peine est mise en pause pendant l'examen du recours.",
+              "more": [
+                "Journal du Net – Sarkozy condamné en appel à cinq ans de prison ferme",
+                "https://www.journaldunet.com/business/action-publique/1559449-nicolas-sarkozy-est-condamne-en-appel-a-cinq-ans-de-prison-ferme/"
+              ]
+            },
+            {
+              "t": "vf",
+              "q": "Après le verdict du 30 novembre, Nicolas Sarkozy a été conduit directement en prison.",
+              "a": false,
+              "e": "Faux. La cour n'a pas délivré de mandat de dépôt, et son pourvoi en cassation suspend la peine de prison."
+            },
+            {
+              "t": "num",
+              "q": "Combien d'années de prison la cour d'appel a-t-elle prononcées contre Nicolas Sarkozy ?",
+              "min": 0,
+              "max": 10,
+              "step": 1,
+              "a": 5,
+              "tol": 0,
+              "u": "ans",
+              "e": "5 ans, exactement comme en première instance en septembre 2025. Le parquet général (l'accusation) en avait demandé 7."
+            },
+            {
+              "t": "txt",
+              "k": "Les mots de la cour",
+              "h": "« Une extrême gravité »",
+              "b": "Le président de la cour, **Olivier Géron**, a parlé de l'« **extrême gravité de ces faits, uniques dans l'histoire de la Ve République** ».\n\nLa cour décrit Nicolas Sarkozy comme l'« **unique bénéficiaire** » de ce projet et juge son rôle « **déterminant** ».\n\nElle précise aussi un point important : le dossier **ne permet pas de démontrer** que l'argent libyen a **réellement servi** à financer la campagne de 2007. C'est le **projet** (l'entente) qui est puni.",
+              "more": [
+                "DH (AFP) – Pourquoi la cour d'appel a condamné Nicolas Sarkozy",
+                "https://www.dhnet.be/dernieres-depeches/2026/12/01/affaire-libyenne-pourquoi-la-cour-dappel-a-condamne-nicolas-sarkozy-QVR7QDJUSBHVXB4A27LD43IUFE/"
+              ]
+            },
+            {
+              "t": "qcm",
+              "q": "Selon la cour, qu'est-ce qui n'a PAS pu être démontré ?",
+              "o": [
+                "Que l'argent libyen a réellement servi à la campagne de 2007",
+                "Que Nicolas Sarkozy était candidat en 2007",
+                "Que Kadhafi dirigeait la Libye",
+                "Que des rencontres ont eu lieu en Libye"
+              ],
+              "a": 0,
+              "e": "La cour dit que la procédure ne permet pas de prouver que les fonds ont effectivement été utilisés pour la campagne. Elle condamne l'entente, pas l'usage de l'argent."
+            },
+            {
+              "t": "sum",
+              "h": "À retenir",
+              "p": [
+                "Le 30 novembre 2026, la cour d'appel de Paris a condamné Nicolas Sarkozy à 5 ans de prison pour association de malfaiteurs.",
+                "Il reste libre pour l'instant : pas de mandat de dépôt, et un pourvoi en cassation suspend la prison.",
+                "La privation du droit de vote s'applique tout de suite : il ne votera pas en 2027.",
+                "La cour juge le projet de financement libyen, sans avoir pu prouver que l'argent a servi à la campagne."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "L'histoire de l'affaire, de Tripoli à la Santé",
+          "cards": [
+            {
+              "t": "txt",
+              "k": "Retour en arrière",
+              "h": "La Libye de Kadhafi",
+              "b": "Pour comprendre, il faut remonter en **Libye**, pays d'Afrique du Nord riche en pétrole. De 1969 à 2011, il est dirigé par **Mouammar Kadhafi**, un dictateur.\n\nDans les années 1980, son régime est accusé d'attentats. L'un d'eux touche directement la France : en **1989**, le vol **UTA 772** (un DC-10) explose au-dessus du **Niger**. Bilan : **170 morts**.\n\nLa justice française condamne en son absence à la **perpétuité** le chef des services de renseignement libyens et beau-frère de Kadhafi : **Abdallah Senoussi**.",
+              "tip": "Retiens bien ce nom, Senoussi : il est au cœur de l'affaire.",
+              "more": [
+                "La Gazette France – L'historique condamnation de Nicolas Sarkozy",
+                "https://www.lagazettefrance.fr/article/affaire-libyenne-l-historique-condamnation-de-nicolas-sarkozy-a-cinq-ans-de-prison-pour-association-de-malfaiteurs"
+              ]
+            },
+            {
+              "t": "num",
+              "q": "Combien de personnes sont mortes dans l'attentat contre le DC-10 d'UTA en 1989 ?",
+              "min": 0,
+              "max": 300,
+              "step": 10,
+              "a": 170,
+              "tol": 0,
+              "u": "morts",
+              "e": "170 personnes ont été tuées. Des familles de victimes étaient parties civiles au procès de Nicolas Sarkozy."
+            },
+            {
+              "t": "txt",
+              "k": "2005",
+              "h": "Des rendez-vous secrets à Tripoli",
+              "b": "Fin **2005**, Nicolas Sarkozy est **ministre de l'Intérieur** et prépare la présidentielle de 2007.\n\nSelon la cour, deux de ses proches, **Claude Guéant** et **Brice Hortefeux**, rencontrent alors **en secret** Abdallah Senoussi à **Tripoli**, accompagnés de l'intermédiaire **Ziad Takieddine**. Ils y auraient discuté d'un financement de la campagne.\n\nEn échange, le régime libyen espérait des faveurs, notamment un **réexamen de la situation judiciaire de Senoussi**. Les deux hommes ont affirmé être tombés dans un « piège », une version que la cour n'a pas jugée crédible.",
+              "more": [
+                "DH (AFP) – Pourquoi la cour d'appel a condamné Nicolas Sarkozy",
+                "https://www.dhnet.be/dernieres-depeches/2026/12/01/affaire-libyenne-pourquoi-la-cour-dappel-a-condamne-nicolas-sarkozy-QVR7QDJUSBHVXB4A27LD43IUFE/"
+              ]
+            },
+            {
+              "t": "qcm",
+              "q": "Qu'espérait obtenir le régime libyen en échange, selon l'accusation ?",
+              "o": [
+                "L'achat d'avions de chasse",
+                "L'adhésion à l'Union européenne",
+                "Un siège à l'ONU",
+                "Un réexamen de la situation judiciaire d'Abdallah Senoussi"
+              ],
+              "a": 3,
+              "e": "La contrepartie principale évoquée est le réexamen du dossier de Senoussi, condamné pour l'attentat du DC-10. La cour cite aussi le nucléaire civil et une visite de Kadhafi en France."
+            },
+            {
+              "t": "txt",
+              "k": "2012",
+              "h": "L'affaire éclate",
+              "b": "En **2012**, en pleine campagne présidentielle, le site d'information **Mediapart** publie un document présenté comme la preuve que le régime Kadhafi avait accepté de financer la campagne de 2007 à hauteur de **50 millions d'euros**.\n\nNicolas Sarkozy dénonce aussitôt « **un faux grossier** » et annonce une plainte contre Mediapart. Le signataire présumé, un ancien chef du renseignement libyen, qualifie lui aussi le document de « faux ».\n\nC'est le point de départ de près de **quinze ans** de procédure.",
+              "tip": "Entre-temps, en 2011, Kadhafi a été renversé et tué pendant la guerre en Libye.",
+              "more": [
+                "La Libre (2012) – Sarkozy portera plainte contre Mediapart",
+                "https://www.lalibre.be/international/2012/04/30/sarkozy-portera-plainte-contre-mediapart-BB5VZXGRVBEVNFDAEZOD5MF44M/"
+              ]
+            },
+            {
+              "t": "vf",
+              "q": "L'affaire du financement libyen a été révélée par la presse en 2012.",
+              "a": true,
+              "e": "Vrai. C'est Mediapart qui publie en 2012 un document à l'origine de l'affaire. Nicolas Sarkozy l'a toujours contesté."
+            },
+            {
+              "t": "txt",
+              "k": "Un témoin clé",
+              "h": "Ziad Takieddine, l'accusateur",
+              "b": "L'homme d'affaires franco-libanais **Ziad Takieddine** a longtemps été le **principal accusateur** de Nicolas Sarkozy : fin 2016, il affirme avoir remis des valises d'argent liquide.\n\nFin 2020, il fait **marche arrière** dans les médias… puis dit que ses propos ont été « déformés ». La justice soupçonne des **pressions sur ce témoin**, ce qui a entraîné une autre enquête.\n\nIl est **mort à Beyrouth en septembre 2025**, à 75 ans, deux jours avant le premier jugement.",
+              "more": [
+                "Blick – Le principal accusateur de Sarkozy est décédé",
+                "https://www.blick.ch/fr/monde/financement-libyen-le-principal-accusateur-de-sarkozy-est-decede-id21259518.html"
+              ]
+            },
+            {
+              "t": "tl",
+              "h": "L'affaire en dates",
+              "ev": [
+                [
+                  "1989",
+                  "Attentat contre le DC-10 d'UTA : 170 morts"
+                ],
+                [
+                  "Fin 2005",
+                  "Rencontres secrètes à Tripoli avec Abdallah Senoussi"
+                ],
+                [
+                  "2007",
+                  "Nicolas Sarkozy est élu président"
+                ],
+                [
+                  "2012",
+                  "Mediapart publie le document à l'origine de l'affaire"
+                ],
+                [
+                  "25 sept. 2025",
+                  "Premier jugement : 5 ans de prison"
+                ],
+                [
+                  "21 oct. – 10 nov. 2025",
+                  "20 jours à la prison de la Santé"
+                ],
+                [
+                  "16 mars – 3 juin 2026",
+                  "Procès en appel"
+                ],
+                [
+                  "30 nov. 2026",
+                  "Condamnation confirmée en appel"
+                ]
+              ]
+            },
+            {
+              "t": "order",
+              "q": "Remets ces étapes dans l'ordre chronologique.",
+              "items": [
+                "Attentat contre le DC-10 d'UTA",
+                "Rencontres secrètes à Tripoli",
+                "Élection de Nicolas Sarkozy",
+                "Révélations de Mediapart",
+                "Premier jugement",
+                "Arrêt de la cour d'appel"
+              ],
+              "e": "1989, fin 2005, 2007, 2012, septembre 2025, novembre 2026 : presque 40 ans séparent l'attentat du verdict d'appel."
+            },
+            {
+              "t": "sum",
+              "h": "À retenir",
+              "p": [
+                "Tout part de la Libye de Kadhafi et de l'attentat du DC-10 d'UTA (1989, 170 morts).",
+                "Fin 2005, des proches de Sarkozy rencontrent en secret Abdallah Senoussi à Tripoli.",
+                "L'affaire éclate en 2012 avec Mediapart ; Sarkozy a toujours nié.",
+                "Premier jugement en septembre 2025, appel en 2026, verdict le 30 novembre 2026."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Qui est qui ? Les acteurs du dossier",
+          "cards": [
+            {
+              "t": "txt",
+              "k": "Le principal accusé",
+              "h": "Nicolas Sarkozy",
+              "b": "Président de la République de **2007 à 2012** (parti UMP, devenu Les Républicains), Nicolas Sarkozy clame son **innocence** depuis une quinzaine d'années.\n\nAvant la présidence, il était **ministre de l'Intérieur**. C'est à cette période que se situent les faits de 2005.",
+              "tip": "Il reste présumé innocent tant que sa condamnation n'est pas définitive, c'est-à-dire tant que la Cour de cassation ne s'est pas prononcée.",
+              "more": [
+                "Le360 (avec AFP) – Un verdict historique",
+                "https://fr.le360.ma/monde/financement-libyen-nicolas-sarkozy-condamne-en-appel-a-cinq-ans-de-prison-ferme-un-verdict_D4RUAYB7UZGLJCFCIIQBWJGCII/"
+              ]
+            },
+            {
+              "t": "txt",
+              "k": "Ses proches",
+              "h": "Guéant, Hortefeux, Woerth",
+              "b": "• **Claude Guéant**, son ancien directeur de cabinet puis ministre : **5 ans de prison**.\n• **Brice Hortefeux**, ancien ministre et ami de longue date : **2 ans de prison**, aménageables sous **bracelet électronique**.\n• **Éric Woerth**, ancien trésorier de la campagne : **relaxé en 2025**, il est cette fois condamné à **6 mois avec sursis** pour complicité de financement illégal de campagne.\n\nSarkozy, Guéant et Hortefeux doivent aussi rembourser **ensemble environ 5 millions d'euros à l'État libyen**.",
+              "tip": "Une peine « avec sursis » ne s'exécute pas, sauf si la personne commet une nouvelle infraction dans un certain délai.",
+              "more": [
+                "LCP – Financement libyen : Sarkozy condamné en appel",
+                "https://lcp.fr/actualites/financement-libyen-de-la-campagne-de-2007-nicolas-sarkozy-condamne-en-appel-a-cinq-ans"
+              ]
+            },
+            {
+              "t": "match",
+              "q": "Associe chaque personne à sa peine en appel.",
+              "pairs": [
+                [
+                  "Nicolas Sarkozy",
+                  "5 ans de prison"
+                ],
+                [
+                  "Brice Hortefeux",
+                  "2 ans, sous bracelet électronique"
+                ],
+                [
+                  "Éric Woerth",
+                  "6 mois avec sursis"
+                ],
+                [
+                  "Claude Guéant",
+                  "5 ans de prison"
+                ]
+              ]
+            },
+            {
+              "t": "txt",
+              "k": "Côté Libye",
+              "h": "Kadhafi et Senoussi",
+              "b": "• **Mouammar Kadhafi** : dirigeant de la Libye de 1969 à 2011, tué en 2011.\n• **Abdallah Senoussi** : son beau-frère et chef du renseignement, condamné à perpétuité en France pour l'attentat du DC-10.\n\nLa cour a aussi pris en compte des **carnets d'un ancien ministre libyen du Pétrole, Choukri Ghanem**, retrouvés après sa mort, qui iraient dans le sens de versements d'argent.",
+              "more": [
+                "DH (AFP) – Pourquoi la cour d'appel a condamné Nicolas Sarkozy",
+                "https://www.dhnet.be/dernieres-depeches/2026/12/01/affaire-libyenne-pourquoi-la-cour-dappel-a-condamne-nicolas-sarkozy-QVR7QDJUSBHVXB4A27LD43IUFE/"
+              ]
+            },
+            {
+              "t": "qcm",
+              "q": "Qui était Abdallah Senoussi ?",
+              "o": [
+                "Un juge de la cour d'appel",
+                "Un journaliste de Mediapart",
+                "Le trésorier de la campagne de 2007",
+                "Le beau-frère de Kadhafi et chef de son renseignement"
+              ],
+              "a": 3,
+              "e": "Senoussi, beau-frère de Kadhafi, avait été condamné en France à la perpétuité pour l'attentat du DC-10 d'UTA."
+            },
+            {
+              "t": "txt",
+              "k": "Côté justice",
+              "h": "Les juges, le parquet, les parties civiles",
+              "b": "• **Les juges** de la cour d'appel, présidée par **Olivier Géron**, décident de la culpabilité et de la peine.\n• **Le parquet général** représente la société et accuse : il réclamait **7 ans** de prison.\n• **Les parties civiles** sont les personnes qui s'estiment victimes : ici, des **familles de victimes du DC-10** et des associations anticorruption (**Sherpa, Anticor, Transparency International**).\n• **La défense** : les avocats des prévenus, dont **Christophe Ingrain** pour Nicolas Sarkozy.",
+              "more": [
+                "Al Jazeera – La cour d'appel confirme la peine de Sarkozy",
+                "https://aljazeera.com/news/2026/11/30/french-court-rejects-sarkozys-appeal-in-libya-financing-case"
+              ]
+            },
+            {
+              "t": "vf",
+              "q": "Le parquet général réclamait une peine plus lourde que celle finalement prononcée.",
+              "a": true,
+              "e": "Vrai. Il demandait 7 ans de prison ; la cour en a prononcé 5."
+            },
+            {
+              "t": "flip",
+              "h": "Petit lexique des rôles",
+              "items": [
+                [
+                  "Prévenu",
+                  "Personne jugée par un tribunal pour un délit"
+                ],
+                [
+                  "Parquet",
+                  "Les magistrats qui accusent au nom de la société"
+                ],
+                [
+                  "Partie civile",
+                  "Victime qui participe au procès et peut demander réparation"
+                ],
+                [
+                  "Relaxe",
+                  "Décision qui déclare un prévenu non coupable"
+                ]
+              ]
+            },
+            {
+              "t": "sum",
+              "h": "À retenir",
+              "p": [
+                "Nicolas Sarkozy, président de 2007 à 2012, clame son innocence.",
+                "Claude Guéant (5 ans), Brice Hortefeux (2 ans, bracelet) et Éric Woerth (6 mois avec sursis) sont aussi condamnés.",
+                "Côté libyen : Kadhafi et son beau-frère Abdallah Senoussi.",
+                "Le parquet accuse, la défense défend, les parties civiles représentent les victimes, les juges tranchent."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Comprendre la justice : première instance, appel, cassation",
+          "cards": [
+            {
+              "t": "txt",
+              "k": "Les bases",
+              "h": "Trois étages… ou presque",
+              "b": "En France, une affaire pénale peut passer par plusieurs étapes :\n\n1. **La première instance** : un tribunal juge l'affaire une première fois (ici le tribunal correctionnel de Paris, en septembre 2025).\n2. **L'appel** : si une partie conteste, une **cour d'appel** **rejuge tout** : les faits et le droit.\n3. **La cassation** : la **Cour de cassation** vérifie seulement que **la loi a été bien appliquée**. Elle ne rejuge pas les faits.",
+              "tip": "On dit que la Cour de cassation est « juge du droit », pas « juge des faits ».",
+              "more": [
+                "Ministère de la Justice – La cour d'appel",
+                "https://www.justice.gouv.fr/justice-france/lorganisation-cours-tribunaux/lordre-judiciaire/cour-dappel"
+              ]
+            },
+            {
+              "t": "qcm",
+              "q": "Que fait la Cour de cassation ?",
+              "o": [
+                "Elle rejuge entièrement l'affaire avec de nouveaux témoins",
+                "Elle vérifie que la loi et la procédure ont été bien appliquées",
+                "Elle fixe uniquement le montant des amendes",
+                "Elle choisit les juges d'appel"
+              ],
+              "a": 1,
+              "e": "Elle ne rejuge pas les faits : elle contrôle l'application du droit et le respect de la procédure."
+            },
+            {
+              "t": "num",
+              "q": "Combien y a-t-il de cours d'appel en France ?",
+              "min": 10,
+              "max": 60,
+              "step": 1,
+              "a": 36,
+              "tol": 0,
+              "u": "cours",
+              "e": "Il en existe 36, selon le ministère de la Justice. Celle de Paris est la plus importante."
+            },
+            {
+              "t": "txt",
+              "k": "Le délit",
+              "h": "C'est quoi, une « association de malfaiteurs » ?",
+              "b": "Ce terme fait penser à des braqueurs, mais en droit il a un sens précis : c'est le fait de **participer à un groupe ou à une entente formée pour préparer un délit grave ou un crime**.\n\nPas besoin que le délit soit réalisé : **la préparation suffit**. C'est pour ça que la cour peut condamner sans avoir prouvé que l'argent a servi à la campagne.\n\nPour ce délit, Nicolas Sarkozy risquait jusqu'à **10 ans** de prison.",
+              "more": [
+                "The Local – Ouverture du procès en appel (16 mars 2026)",
+                "https://www.thelocal.fr/20260316/appeal-trial-opens-for-frances-sarkozy-over-alleged-libyan-funding"
+              ]
+            },
+            {
+              "t": "vf",
+              "q": "Pour être condamné pour association de malfaiteurs, il faut que le délit préparé ait réellement eu lieu.",
+              "a": false,
+              "e": "Faux. C'est la préparation, l'entente en vue de commettre le délit, qui est punie."
+            },
+            {
+              "t": "txt",
+              "k": "Prison ou pas ?",
+              "h": "Mandat de dépôt et exécution provisoire",
+              "b": "Deux notions expliquent les allers-retours de Nicolas Sarkozy :\n\n• **L'exécution provisoire** : la peine s'applique **tout de suite**, même si la personne fait appel. En 2025, le tribunal l'avait décidée, avec un mandat de dépôt différé : Nicolas Sarkozy est entré à la **prison de la Santé** le **21 octobre 2025**.\n• **La mise en liberté** : le **10 novembre 2025**, la cour d'appel l'a libéré sous **contrôle judiciaire**, en attendant son procès en appel.\n\nCette fois, **pas de mandat de dépôt** : il reste libre pendant la cassation.",
+              "more": [
+                "PBS / AP – Sarkozy libéré après 20 jours de prison (10 nov. 2025)",
+                "https://www.pbs.org/newshour/world/sarkozy-released-from-prison-after-3-weeks-as-he-appeals-conspiracy-conviction"
+              ]
+            },
+            {
+              "t": "num",
+              "q": "Combien de jours Nicolas Sarkozy a-t-il passé à la prison de la Santé en 2025 ?",
+              "min": 0,
+              "max": 60,
+              "step": 1,
+              "a": 20,
+              "tol": 1,
+              "u": "jours",
+              "e": "Environ 20 jours, du 21 octobre au 10 novembre 2025. Il est le premier ancien chef de l'État de la France moderne à avoir été incarcéré."
+            },
+            {
+              "t": "txt",
+              "k": "Le dernier recours",
+              "h": "Le pourvoi en cassation",
+              "b": "En matière pénale, on a **10 jours** pour former un pourvoi. Ensuite, deux issues principales :\n\n• **Rejet** : la condamnation devient **définitive** et doit être exécutée.\n• **Cassation** : la décision est annulée, totalement ou en partie, et l'affaire est en général **rejugée** par une autre cour.\n\nLa décision peut prendre **quelques mois à plus d'un an**.",
+              "tip": "Attention : les condamnations « civiles » (les dommages et intérêts aux victimes) doivent, elles, être payées sans attendre.",
+              "more": [
+                "Justice.fr – Contester un jugement : saisir la Cour de cassation",
+                "https://www.justice.fr/fiche/contester-jugement-saisir-cour-cassation"
+              ]
+            },
+            {
+              "t": "match",
+              "q": "Associe chaque étape à la juridiction.",
+              "pairs": [
+                [
+                  "Septembre 2025",
+                  "Tribunal correctionnel de Paris"
+                ],
+                [
+                  "Novembre 2026",
+                  "Cour d'appel de Paris"
+                ],
+                [
+                  "Prochaine étape",
+                  "Cour de cassation"
+                ]
+              ]
+            },
+            {
+              "t": "sum",
+              "h": "À retenir",
+              "p": [
+                "Première instance, puis appel (on rejuge tout), puis cassation (on vérifie le droit).",
+                "L'association de malfaiteurs punit la préparation d'un délit, même s'il n'a pas été réalisé.",
+                "En 2025, l'exécution provisoire l'a envoyé 20 jours en prison ; en 2026, pas de mandat de dépôt.",
+                "Le pourvoi en cassation suspend la prison : décision dans quelques mois ou plus d'un an."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "L'immunité présidentielle et les autres affaires",
+          "cards": [
+            {
+              "t": "txt",
+              "k": "Une question clé",
+              "h": "Pourquoi pas de condamnation pour corruption ?",
+              "b": "La cour estime que Nicolas Sarkozy a bien conclu un « **pacte corruptif** » avec le régime libyen. Pourtant, elle **ne le condamne pas pour corruption**.\n\nLa raison : les contreparties promises à la Libye (le dossier Senoussi, le nucléaire civil, la visite de Kadhafi) auraient été accordées **pendant son mandat de président**. Or la Constitution protège le président pour les actes accomplis dans ses fonctions.\n\nLa cour a toutefois précisé que cette immunité « **ne fait pas disparaître l'infraction** ».",
+              "more": [
+                "DH (AFP) – Pourquoi la cour d'appel a condamné Nicolas Sarkozy",
+                "https://www.dhnet.be/dernieres-depeches/2026/12/01/affaire-libyenne-pourquoi-la-cour-dappel-a-condamne-nicolas-sarkozy-QVR7QDJUSBHVXB4A27LD43IUFE/"
+              ]
+            },
+            {
+              "t": "txt",
+              "k": "La Constitution",
+              "h": "L'article 67 en clair",
+              "b": "L'**article 67 de la Constitution** dit que le président « **n'est pas responsable des actes accomplis en cette qualité** ».\n\nConcrètement :\n• pour ses **actes de président**, il ne peut pas être poursuivi, même après son mandat ;\n• pour ses **autres actes**, il ne peut pas être poursuivi **pendant** son mandat, mais il peut l'être **après** (la protection s'arrête un mois après la fin du mandat).\n\nCette protection **ne couvre pas ses collaborateurs**.",
+              "tip": "Ces règles ont été précisées par une révision de la Constitution en 2007.",
+              "more": [
+                "Public Sénat – Comment fonctionne l'immunité présidentielle ?",
+                "https://www.publicsenat.fr/article/politique/affaire-des-sondages-de-l-elysee-comment-fonctionne-l-immunite-presidentielle"
+              ]
+            },
+            {
+              "t": "qcm",
+              "q": "Pourquoi Nicolas Sarkozy n'a-t-il pas été condamné pour corruption ?",
+              "o": [
+                "À cause de l'immunité liée à sa fonction de président",
+                "Parce que la Libye a retiré sa plainte",
+                "Parce qu'il a remboursé l'argent",
+                "Parce que les faits étaient trop anciens"
+              ],
+              "a": 0,
+              "e": "Les contreparties auraient été accordées pendant son mandat : l'article 67 de la Constitution le protège pour ces actes."
+            },
+            {
+              "t": "vf",
+              "q": "L'immunité du président protège aussi ses ministres et collaborateurs.",
+              "a": false,
+              "e": "Faux. L'immunité de l'article 67 concerne le seul président. C'est pour ça que Claude Guéant, par exemple, ne peut pas l'invoquer."
+            },
+            {
+              "t": "txt",
+              "k": "Pas une première",
+              "h": "L'affaire Bismuth (les « écoutes »)",
+              "b": "Nicolas Sarkozy a déjà été condamné **définitivement** dans une autre affaire : celle dite des **écoutes** ou « **Bismuth** », pour **corruption** et trafic d'influence (il avait tenté d'obtenir des informations d'un magistrat).\n\nLa Cour de cassation a rendu cette condamnation définitive le **18 décembre 2024**. Il a purgé une partie de sa peine sous **bracelet électronique**."
+            },
+            {
+              "t": "txt",
+              "k": "Et de deux",
+              "h": "L'affaire Bygmalion",
+              "b": "Deuxième condamnation définitive : l'affaire **Bygmalion**, sur le **financement illégal de sa campagne de 2012** (les dépenses avaient largement dépassé le plafond autorisé).\n\nLe **26 novembre 2025**, la Cour de cassation a rejeté son pourvoi : la peine d'**un an de prison, dont six mois ferme**, est devenue définitive.\n\nL'affaire libyenne est donc la **troisième** condamnation de Nicolas Sarkozy, mais **pas encore définitive**.",
+              "more": [
+                "Le Club des juristes – Bygmalion : la Cour de cassation rejette le pourvoi",
+                "https://www.leclubdesjuristes.com/en-bref/affaire-bygmalion-la-cour-de-cassation-rejette-le-pourvoi-de-nicolas-sarkozy-13123/"
+              ]
+            },
+            {
+              "t": "match",
+              "q": "Associe chaque affaire à son sujet.",
+              "pairs": [
+                [
+                  "Bismuth",
+                  "Tentative d'obtenir des infos d'un magistrat"
+                ],
+                [
+                  "Bygmalion",
+                  "Dépassement des dépenses de la campagne de 2012"
+                ],
+                [
+                  "Affaire libyenne",
+                  "Financement libyen recherché pour la campagne de 2007"
+                ]
+              ]
+            },
+            {
+              "t": "qcm",
+              "q": "Combien de condamnations définitives Nicolas Sarkozy avait-il déjà avant l'affaire libyenne ?",
+              "o": [
+                "Deux",
+                "Cinq",
+                "Aucune",
+                "Une"
+              ],
+              "a": 0,
+              "e": "Deux : Bismuth (définitive en décembre 2024) et Bygmalion (définitive en novembre 2025)."
+            },
+            {
+              "t": "sum",
+              "h": "À retenir",
+              "p": [
+                "La cour voit un « pacte corruptif » mais ne condamne pas pour corruption, à cause de l'immunité présidentielle.",
+                "Article 67 : le président n'est pas responsable des actes accomplis en tant que président.",
+                "Cette immunité ne protège pas ses collaborateurs.",
+                "Sarkozy a déjà deux condamnations définitives : Bismuth et Bygmalion."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Et maintenant ? Débats et ce que ça change pour toi",
+          "cards": [
+            {
+              "t": "txt",
+              "k": "Les prochaines étapes",
+              "h": "Direction la Cour de cassation",
+              "b": "La défense a annoncé un **pourvoi en cassation**. La Cour de cassation dira si le droit a été bien appliqué, ce qui peut prendre **plusieurs mois, voire plus d'un an**.\n\n• Si le pourvoi est **rejeté**, la condamnation devient **définitive** et la question du retour en prison se posera.\n• S'il est **accepté**, l'affaire pourra être **rejugée**.\n\nSelon LCP, il lui resterait ensuite la possibilité de saisir la **justice européenne**.",
+              "more": [
+                "LCP – Financement libyen : Sarkozy condamné en appel",
+                "https://lcp.fr/actualites/financement-libyen-de-la-campagne-de-2007-nicolas-sarkozy-condamne-en-appel-a-cinq-ans"
+              ]
+            },
+            {
+              "t": "txt",
+              "k": "Ce que dit la défense",
+              "h": "« Condamné sans preuve », selon ses avocats",
+              "b": "Nicolas Sarkozy affirme depuis le début qu'il est **innocent**. Il a quitté l'audience sans parler aux journalistes.\n\nSon avocat **Christophe Ingrain** a vivement contesté la décision, estimant que son client était **condamné sans aucun élément de preuve**.\n\nLes avocats des autres prévenus contestent aussi : celui de Claude Guéant a annoncé que « **le combat judiciaire continue** ».",
+              "tip": "Rappel : tant que la Cour de cassation n'a pas tranché, la condamnation n'est pas définitive.",
+              "more": [
+                "Journal du Net – Sarkozy condamné en appel à cinq ans de prison ferme",
+                "https://www.journaldunet.com/business/action-publique/1559449-nicolas-sarkozy-est-condamne-en-appel-a-cinq-ans-de-prison-ferme/"
+              ]
+            },
+            {
+              "t": "txt",
+              "k": "Ce que disent les parties civiles",
+              "h": "« Historique pour la démocratie »",
+              "b": "Les associations anticorruption **Sherpa, Anticor et Transparency International** ont salué un arrêt « **historique pour la démocratie** ».\n\nElles dénoncent un pacte « **noué au plus haut sommet de l'État** » pour faire financer une campagne par « **une dictature étrangère** ».\n\nLes familles des victimes du DC-10 obtiennent des dommages et intérêts.",
+              "more": [
+                "La Gazette France – L'historique condamnation de Nicolas Sarkozy",
+                "https://www.lagazettefrance.fr/article/affaire-libyenne-l-historique-condamnation-de-nicolas-sarkozy-a-cinq-ans-de-prison-pour-association-de-malfaiteurs"
+              ]
+            },
+            {
+              "t": "txt",
+              "k": "Le débat politique",
+              "h": "Des réactions partagées",
+              "b": "Les réactions politiques ont été **peu nombreuses** : plutôt **amicales à droite**, où certains responsables jugent la justice trop sévère, voire « politisée », et plutôt **critiques envers Nicolas Sarkozy à gauche**, où l'on insiste sur la gravité des faits.\n\nLa cour, elle, a relevé que les **attaques de Nicolas Sarkozy contre les juges** après le premier jugement avaient pesé dans sa décision. Elle a aussi estimé que « **la confiance des citoyens en leurs institutions s'est trouvée affaiblie** ».",
+              "tip": "Pour te faire ton avis, lis les arguments des deux côtés : la défense parle d'absence de preuves, les associations d'un jugement historique.",
+              "more": [
+                "Le360 (avec AFP) – Un verdict historique",
+                "https://fr.le360.ma/monde/financement-libyen-nicolas-sarkozy-condamne-en-appel-a-cinq-ans-de-prison-ferme-un-verdict_D4RUAYB7UZGLJCFCIIQBWJGCII/"
+              ]
+            },
+            {
+              "t": "qcm",
+              "q": "Comment les associations anticorruption ont-elles qualifié l'arrêt ?",
+              "o": [
+                "« Sans importance »",
+                "« Une erreur judiciaire »",
+                "« Historique pour la démocratie »",
+                "« Trop clément »"
+              ],
+              "a": 2,
+              "e": "Sherpa, Anticor et Transparency International ont parlé d'un arrêt « historique pour la démocratie »."
+            },
+            {
+              "t": "vf",
+              "q": "La défense de Nicolas Sarkozy accepte le verdict et ne fera pas de recours.",
+              "a": false,
+              "e": "Faux. Ses avocats contestent la décision et ont formé un pourvoi en cassation."
+            },
+            {
+              "t": "txt",
+              "k": "Pour toi",
+              "h": "Ce que ça change concrètement",
+              "b": "• **Pour la présidentielle d'avril 2027** : Nicolas Sarkozy, privé de ses droits civiques avec effet immédiat, **ne pourra pas voter**.\n• **Pour ta compréhension de la démocratie** : cette affaire montre que **personne n'est au-dessus des lois**, mais aussi que **chacun a droit à des recours** et à la présomption d'innocence jusqu'à la décision définitive.\n• **Pour le financement des campagnes** : en France, les dons de **États étrangers** à un candidat sont **interdits**, et les dépenses de campagne sont **plafonnées** et contrôlées.",
+              "tip": "Ces règles existent pour que les élections restent équitables et que ce soient les électeurs, pas des puissances étrangères, qui décident.",
+              "more": [
+                "Journal du Net – Sarkozy condamné en appel à cinq ans de prison ferme",
+                "https://www.journaldunet.com/business/action-publique/1559449-nicolas-sarkozy-est-condamne-en-appel-a-cinq-ans-de-prison-ferme/"
+              ]
+            },
+            {
+              "t": "match",
+              "q": "Associe chaque acteur à sa position.",
+              "pairs": [
+                [
+                  "Avocat de Nicolas Sarkozy",
+                  "Condamné sans preuve, pourvoi en cassation"
+                ],
+                [
+                  "Sherpa, Anticor, Transparency",
+                  "Arrêt historique pour la démocratie"
+                ],
+                [
+                  "La cour d'appel",
+                  "Faits d'une extrême gravité"
+                ],
+                [
+                  "L'avocat de Claude Guéant",
+                  "Le combat judiciaire continue"
+                ]
+              ]
+            },
+            {
+              "t": "qcm",
+              "q": "Que ne pourra pas faire Nicolas Sarkozy en avril 2027 ?",
+              "o": [
+                "Voyager en Europe",
+                "Écrire un livre",
+                "Voter à l'élection présidentielle",
+                "Donner une interview"
+              ],
+              "a": 2,
+              "e": "La privation du droit de vote s'applique immédiatement, malgré le pourvoi : il ne votera pas à la présidentielle de 2027."
+            },
+            {
+              "t": "sum",
+              "h": "À retenir",
+              "p": [
+                "Prochaine étape : la Cour de cassation, dans quelques mois ou plus d'un an.",
+                "La défense parle de condamnation sans preuve ; les associations d'un arrêt historique.",
+                "Réactions politiques rares : plutôt amicales à droite, critiques à gauche.",
+                "Concrètement : Sarkozy ne votera pas en 2027 ; les financements étrangers de campagne sont interdits en France."
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "actu-2026-11-23",
       "cat": "Actu de la semaine",
@@ -2092,6 +2790,266 @@
     {
       "c": "Actu",
       "d": 1,
+      "q": "Le 30 novembre 2026, quelle juridiction a condamné Nicolas Sarkozy dans l'affaire du financement libyen ?",
+      "a": 1,
+      "e": "La cour d'appel de Paris a confirmé la peine de 5 ans de prison prononcée en 2025.",
+      "id": "actu-2026-11-30-1",
+      "o": [
+        "Le Conseil constitutionnel",
+        "La cour d'appel de Paris",
+        "La Cour de justice de l'UE",
+        "Le Conseil d'État"
+      ]
+    },
+    {
+      "c": "Actu",
+      "d": 1,
+      "q": "À combien d'années de prison Nicolas Sarkozy a-t-il été condamné en appel ?",
+      "a": 1,
+      "e": "5 ans de prison pour association de malfaiteurs, comme en première instance.",
+      "id": "actu-2026-11-30-2",
+      "o": [
+        "3 ans",
+        "5 ans",
+        "10 ans",
+        "2 ans"
+      ]
+    },
+    {
+      "c": "Actu",
+      "d": 2,
+      "q": "Nicolas Sarkozy est retourné en prison dès le verdict d'appel du 30 novembre 2026.",
+      "a": false,
+      "e": "Faux : pas de mandat de dépôt, et son pourvoi en cassation suspend la peine de prison.",
+      "id": "actu-2026-11-30-3",
+      "t": "vf"
+    },
+    {
+      "c": "Actu",
+      "d": 2,
+      "q": "Pourquoi la cour n'a-t-elle pas condamné Nicolas Sarkozy pour corruption ?",
+      "a": 2,
+      "e": "Les contreparties auraient été accordées pendant son mandat : l'article 67 de la Constitution le protège.",
+      "id": "actu-2026-11-30-4",
+      "o": [
+        "La Libye a retiré sa plainte",
+        "Les faits étaient prescrits",
+        "Il bénéficie de l'immunité présidentielle pour ces actes",
+        "Les témoins se sont rétractés"
+      ]
+    },
+    {
+      "c": "Actu",
+      "d": 2,
+      "q": "Quel recours la défense de Nicolas Sarkozy a-t-elle annoncé ?",
+      "a": 1,
+      "e": "Le pourvoi en cassation, dernier recours en France, examine seulement l'application du droit.",
+      "id": "actu-2026-11-30-5",
+      "o": [
+        "Une demande de grâce",
+        "Un pourvoi en cassation",
+        "Un référendum",
+        "Une saisine du Sénat"
+      ]
+    },
+    {
+      "c": "Actu",
+      "d": 2,
+      "q": "Nicolas Sarkozy pourra voter à la présidentielle d'avril 2027.",
+      "a": false,
+      "e": "Faux : la privation de ses droits civiques, dont le droit de vote, s'applique immédiatement.",
+      "id": "actu-2026-11-30-6",
+      "t": "vf"
+    },
+    {
+      "c": "Actu",
+      "d": 3,
+      "q": "Qui était Abdallah Senoussi, figure centrale de l'affaire libyenne ?",
+      "a": 3,
+      "e": "Senoussi a été condamné en France à la perpétuité pour l'attentat de 1989 (170 morts).",
+      "id": "actu-2026-11-30-7",
+      "o": [
+        "L'avocat de Nicolas Sarkozy",
+        "Un journaliste de Mediapart",
+        "Un ministre français",
+        "Le beau-frère de Kadhafi, condamné pour l'attentat du DC-10 d'UTA"
+      ]
+    },
+    {
+      "c": "Actu",
+      "d": 2,
+      "q": "Quel ancien ministre a été condamné à 2 ans de prison aménageables sous bracelet électronique ?",
+      "a": 2,
+      "e": "Brice Hortefeux. Claude Guéant a été condamné à 5 ans de prison.",
+      "id": "actu-2026-11-30-8",
+      "o": [
+        "Gérald Darmanin",
+        "Claude Guéant",
+        "Brice Hortefeux",
+        "Éric Woerth"
+      ]
+    },
+    {
+      "c": "Actu",
+      "d": 1,
+      "q": "Selon l'estimation rapide d'Eurostat, quelle a été l'inflation dans la zone euro en novembre 2026 ?",
+      "a": 2,
+      "e": "3,7 % sur un an, contre 4,0 % en octobre : un ralentissement plus fort que prévu.",
+      "id": "actu-2026-11-30-9",
+      "o": [
+        "1,2 %",
+        "2,4 %",
+        "3,7 %",
+        "6,5 %"
+      ]
+    },
+    {
+      "c": "Actu",
+      "d": 2,
+      "q": "En 2026, la Banque centrale européenne a relevé ses taux d'intérêt pour lutter contre l'inflation.",
+      "a": true,
+      "e": "Vrai : la BCE a relevé son taux de dépôt à deux reprises cette année, jusqu'à 2,50 %.",
+      "id": "actu-2026-11-30-10",
+      "t": "vf"
+    },
+    {
+      "c": "Actu",
+      "d": 1,
+      "q": "Quelle revendication était au cœur de la grève des fonctionnaires du 1er décembre 2026 ?",
+      "a": 3,
+      "e": "Le point d'indice sert à calculer le salaire de base des fonctionnaires ; les syndicats réclament sa revalorisation.",
+      "id": "actu-2026-11-30-11",
+      "o": [
+        "La retraite à 60 ans",
+        "La fin du télétravail",
+        "La semaine de 4 jours",
+        "Le dégel du point d'indice"
+      ]
+    },
+    {
+      "c": "Actu",
+      "d": 2,
+      "q": "Quel est l'objectif de déficit public du gouvernement pour 2027 ?",
+      "a": 2,
+      "e": "Le gouvernement vise 5 % du PIB ; après les votes du Sénat, il l'estime à 5,1 %.",
+      "id": "actu-2026-11-30-12",
+      "o": [
+        "0 %",
+        "3 % du PIB",
+        "5 % du PIB",
+        "7 % du PIB"
+      ]
+    },
+    {
+      "c": "Actu",
+      "d": 2,
+      "q": "Le Sénat a rejeté la partie « recettes » du budget 2027 fin novembre.",
+      "a": false,
+      "e": "Faux : le Sénat l'a adoptée (194 voix contre 119), après l'avoir modifiée.",
+      "id": "actu-2026-11-30-13",
+      "t": "vf"
+    },
+    {
+      "c": "Actu",
+      "d": 2,
+      "q": "Quel dispositif pour l'emploi la loi du 30 novembre 2026 a-t-elle rendu permanent ?",
+      "a": 0,
+      "e": "« Territoires zéro chômeur de longue durée » n'est plus une expérimentation : il entre dans le code du travail.",
+      "id": "actu-2026-11-30-14",
+      "o": [
+        "Territoires zéro chômeur de longue durée",
+        "Le service militaire",
+        "Les 35 heures",
+        "Le RSA jeunes"
+      ]
+    },
+    {
+      "c": "Actu",
+      "d": 2,
+      "q": "Combien de pays ont signé à Luxembourg, le 30 novembre, la charte d'une nouvelle banque internationale pour la défense ?",
+      "a": 3,
+      "e": "Neuf pays, dont le Canada, la Belgique et l'Ukraine, ont signé la charte de la Banque pour la défense, la sécurité et la résilience.",
+      "id": "actu-2026-11-30-15",
+      "o": [
+        "27",
+        "50",
+        "2",
+        "9"
+      ]
+    },
+    {
+      "c": "Actu",
+      "d": 2,
+      "q": "En Israël, quel responsable a été chargé de former le nouveau gouvernement après les élections d'octobre ?",
+      "a": 2,
+      "e": "Le président Isaac Herzog a confié cette mission à Gadi Eisenkot plutôt qu'à Benyamin Netanyahou.",
+      "id": "actu-2026-11-30-16",
+      "o": [
+        "Yaïr Lapid",
+        "Benyamin Netanyahou",
+        "Gadi Eisenkot",
+        "Isaac Herzog"
+      ]
+    },
+    {
+      "c": "Actu",
+      "d": 3,
+      "q": "Combien de sièges faut-il pour avoir la majorité à la Knesset, le Parlement israélien ?",
+      "a": 1,
+      "e": "La Knesset compte 120 sièges : la majorité est de 61.",
+      "id": "actu-2026-11-30-17",
+      "o": [
+        "51",
+        "61",
+        "101",
+        "151"
+      ]
+    },
+    {
+      "c": "Actu",
+      "d": 3,
+      "q": "Quel pays africain se dirige vers un régime présidentiel qui renforcerait le pouvoir d'Abiy Ahmed ?",
+      "a": 0,
+      "e": "En Éthiopie, la réforme constitutionnelle ferait du Premier ministre Abiy Ahmed un président exécutif.",
+      "id": "actu-2026-11-30-18",
+      "o": [
+        "L'Éthiopie",
+        "Le Sénégal",
+        "L'Afrique du Sud",
+        "Le Maroc"
+      ]
+    },
+    {
+      "c": "Actu",
+      "d": 2,
+      "q": "Vendredi 4 décembre, quel secteur a entraîné la baisse de Wall Street ?",
+      "a": 3,
+      "e": "Les doutes sur la rentabilité de l'IA ont fait chuter la tech : le Nasdaq a perdu 2,37 %.",
+      "id": "actu-2026-11-30-19",
+      "o": [
+        "Les compagnies aériennes",
+        "Les banques régionales",
+        "L'agriculture",
+        "Les valeurs technologiques liées à l'IA"
+      ]
+    },
+    {
+      "c": "Actu",
+      "d": 1,
+      "q": "En combien de temps la Cour de cassation peut-elle se prononcer sur le pourvoi de Nicolas Sarkozy ?",
+      "a": 3,
+      "e": "La décision peut prendre de quelques mois à plus d'un an ; d'ici là, la peine de prison est suspendue.",
+      "id": "actu-2026-11-30-20",
+      "o": [
+        "Dix ans",
+        "24 heures",
+        "Une semaine",
+        "Quelques mois à plus d'un an"
+      ]
+    },
+    {
+      "c": "Actu",
+      "d": 1,
       "q": "Le 26 novembre 2026, les 27 dirigeants européens se sont réunis à Bruxelles pour parler de quoi ?",
       "o": [
         "Du budget de l'UE pour 2028-2034",
@@ -2343,261 +3301,6 @@
       "a": true,
       "e": "Vrai : le Sénat l'examine jusqu'au 9 décembre, avant une commission mixte paritaire députés-sénateurs.",
       "id": "actu-2026-11-23-20"
-    },
-    {
-      "c": "Actu",
-      "d": 1,
-      "q": "Le 19 novembre 2026, la Cour internationale de justice a jugé qu'un État avait commis un génocide. Lequel ?",
-      "o": [
-        "La Birmanie (Myanmar)",
-        "Le Soudan",
-        "La Serbie",
-        "La Russie"
-      ],
-      "a": 0,
-      "e": "La Birmanie, pour les violences de 2017 contre les Rohingyas.",
-      "id": "actu-2026-11-16-1"
-    },
-    {
-      "c": "Actu",
-      "d": 2,
-      "q": "Par combien de voix les juges de la CIJ ont-ils adopté ce verdict ?",
-      "o": [
-        "15 contre 0",
-        "12 contre 3",
-        "9 contre 6",
-        "8 contre 7"
-      ],
-      "a": 2,
-      "e": "9 voix contre 6.",
-      "id": "actu-2026-11-16-2"
-    },
-    {
-      "c": "Actu",
-      "d": 2,
-      "t": "vf",
-      "q": "L'affaire contre la Birmanie avait été portée devant la CIJ par la Gambie.",
-      "a": true,
-      "e": "Oui, en novembre 2019, avec le soutien de l'Organisation de la coopération islamique.",
-      "id": "actu-2026-11-16-3"
-    },
-    {
-      "c": "Actu",
-      "d": 1,
-      "q": "Dans quelle ville chinoise Donald Trump, Vladimir Poutine et Xi Jinping ont-ils tenu un sommet inédit le 19 novembre ?",
-      "o": [
-        "Pékin",
-        "Shanghai",
-        "Shenzhen",
-        "Hong Kong"
-      ],
-      "a": 2,
-      "e": "À Shenzhen, en marge du sommet de l'APEC.",
-      "id": "actu-2026-11-16-4"
-    },
-    {
-      "c": "Actu",
-      "d": 2,
-      "q": "Comment a été présenté le texte adopté par Trump, Poutine et Xi à l'issue de leur sommet ?",
-      "o": [
-        "Un traité de désarmement",
-        "Une déclaration de paix en quatre points",
-        "Un cessez-le-feu en Ukraine",
-        "Un accord commercial"
-      ],
-      "a": 1,
-      "e": "Une courte « déclaration de paix » en quatre points, aux objectifs jugés vagues. Elle ne contient pas de cessez-le-feu en Ukraine.",
-      "id": "actu-2026-11-16-5"
-    },
-    {
-      "c": "Actu",
-      "d": 1,
-      "q": "À quel prix par action la société d'IA Anthropic a-t-elle fixé son entrée en Bourse le 18 novembre ?",
-      "o": [
-        "23 dollars",
-        "50 dollars",
-        "83 dollars",
-        "150 dollars"
-      ],
-      "a": 2,
-      "e": "83 dollars, au-dessus de la fourchette prévue (70 à 78 dollars). Cotation au Nasdaq dès le 19 novembre.",
-      "id": "actu-2026-11-16-6"
-    },
-    {
-      "c": "Actu",
-      "d": 2,
-      "t": "vf",
-      "q": "Pour son premier jour de cotation, l'action Anthropic a terminé au-dessus de son prix d'introduction.",
-      "a": true,
-      "e": "Oui, environ +17 % à la clôture du 19 novembre, avant de reculer le lendemain.",
-      "id": "actu-2026-11-16-7"
-    },
-    {
-      "c": "Actu",
-      "d": 2,
-      "q": "De combien le CAC 40 a-t-il reculé sur la semaine du 16 au 20 novembre 2026 ?",
-      "o": [
-        "Environ 0,5 %",
-        "Environ 2 %",
-        "Environ 5 %",
-        "Environ 15 %"
-      ],
-      "a": 2,
-      "e": "-5,27 %, sa deuxième pire semaine de l'année, sur fond de doutes autour de l'IA. Il a fini sous les 8 000 points.",
-      "id": "actu-2026-11-16-8"
-    },
-    {
-      "c": "Actu",
-      "d": 3,
-      "q": "Quel chiffre d'affaires trimestriel record Nvidia a-t-il annoncé le 17 novembre ?",
-      "o": [
-        "Environ 16 milliards $",
-        "Environ 58 milliards $",
-        "Environ 116 milliards $",
-        "Environ 300 milliards $"
-      ],
-      "a": 2,
-      "e": "115,8 milliards de dollars, plus du double d'il y a un an (+103 %).",
-      "id": "actu-2026-11-16-9"
-    },
-    {
-      "c": "Actu",
-      "d": 2,
-      "q": "Le 18 novembre, le Sénat a adopté en première lecture…",
-      "o": [
-        "Le budget de la Sécurité sociale 2027",
-        "La réforme des retraites",
-        "Le budget de l'État 2027",
-        "La loi immigration"
-      ],
-      "a": 0,
-      "e": "Le budget de la Sécu (PLFSS) 2027, par 201 voix contre 124. Le budget de l'État y est examiné depuis le 20 novembre.",
-      "id": "actu-2026-11-16-10"
-    },
-    {
-      "c": "Actu",
-      "d": 2,
-      "q": "Quelle mesure les sénateurs ont-ils votée contre les rendez-vous médicaux non honorés ?",
-      "o": [
-        "Une « taxe lapin »",
-        "Une suspension de la carte Vitale",
-        "Une amende de 100 €",
-        "Rien du tout"
-      ],
-      "a": 0,
-      "e": "La « taxe lapin », qui vise les patients qui ne viennent pas à leur rendez-vous sans prévenir.",
-      "id": "actu-2026-11-16-11"
-    },
-    {
-      "c": "Actu",
-      "d": 1,
-      "t": "vf",
-      "q": "Dominique de Villepin a annoncé le 20 novembre sa candidature à l'élection présidentielle de 2027.",
-      "a": true,
-      "e": "Oui, lors d'une conférence de presse à Paris.",
-      "id": "actu-2026-11-16-12"
-    },
-    {
-      "c": "Actu",
-      "d": 2,
-      "q": "Où se tenait la COP31 sur le climat, prolongée au-delà du 20 novembre ?",
-      "o": [
-        "À Belém (Brésil)",
-        "À Antalya (Turquie)",
-        "À Addis-Abeba (Éthiopie)",
-        "À Dubaï (Émirats)"
-      ],
-      "a": 1,
-      "e": "À Antalya, en Turquie. La COP32 est prévue à Addis-Abeba en 2027.",
-      "id": "actu-2026-11-16-13"
-    },
-    {
-      "c": "Actu",
-      "d": 3,
-      "t": "vf",
-      "q": "Le projet d'accord de la COP31 discuté le 20 novembre appelait clairement à sortir des énergies fossiles.",
-      "a": false,
-      "e": "Non : le projet ne mentionnait pas les énergies fossiles, ce qui a été vivement critiqué par plusieurs pays, dont la France.",
-      "id": "actu-2026-11-16-14"
-    },
-    {
-      "c": "Actu",
-      "d": 2,
-      "q": "Le 20 novembre à Bruxelles, le Royaume-Uni et l'Union européenne ont conclu…",
-      "o": [
-        "Le retour du Royaume-Uni dans l'UE",
-        "Un accord de « reset » de leurs relations",
-        "Une rupture des négociations",
-        "Une union douanière complète"
-      ],
-      "a": 1,
-      "e": "Un accord de rapprochement : mobilité pour les jeunes, contrôles sanitaires allégés sur les produits agricoles, marchés du carbone liés.",
-      "id": "actu-2026-11-16-15"
-    },
-    {
-      "c": "Actu",
-      "d": 3,
-      "q": "Combien de places prévoit le programme de mobilité pour les jeunes entre le Royaume-Uni et l'UE ?",
-      "o": [
-        "10 000",
-        "50 000",
-        "100 000",
-        "1 million"
-      ],
-      "a": 2,
-      "e": "100 000 places, pour des séjours jusqu'à 3 ans.",
-      "id": "actu-2026-11-16-16"
-    },
-    {
-      "c": "Actu",
-      "d": 2,
-      "q": "Quel ouvrage reliant la Russie à la Crimée l'Ukraine a-t-elle frappé cette semaine ?",
-      "o": [
-        "Le barrage de Kakhovka",
-        "Le pont de Kertch",
-        "Le port d'Odessa",
-        "La centrale de Zaporijia"
-      ],
-      "a": 1,
-      "e": "Le pont de Kertch (pont de Crimée). En représailles, la Russie a visé des ponts de Kiev dans la nuit du 19 au 20 novembre.",
-      "id": "actu-2026-11-16-17"
-    },
-    {
-      "c": "Actu",
-      "d": 3,
-      "q": "Selon l'Insee, à combien s'établit le climat des affaires en France en novembre 2026 ?",
-      "o": [
-        "85",
-        "95",
-        "100",
-        "110"
-      ],
-      "a": 1,
-      "e": "95, en baisse par rapport à octobre (97) et sous sa moyenne de long terme (100).",
-      "id": "actu-2026-11-16-18"
-    },
-    {
-      "c": "Actu",
-      "d": 3,
-      "t": "vf",
-      "q": "Selon le compte rendu de sa réunion d'octobre, la Banque centrale américaine (Fed) envisage une hausse de ses taux en décembre.",
-      "a": true,
-      "e": "Oui, presque tous les responsables s'attendent à une hausse de 0,25 point en décembre, face à l'inflation.",
-      "id": "actu-2026-11-16-19"
-    },
-    {
-      "c": "Actu",
-      "d": 1,
-      "q": "Où vivent aujourd'hui plus d'un million de réfugiés rohingyas ?",
-      "o": [
-        "En Thaïlande",
-        "Au Bangladesh, à Cox's Bazar",
-        "En Inde, à Calcutta",
-        "En Malaisie"
-      ],
-      "a": 1,
-      "e": "Dans les camps de Cox's Bazar, au Bangladesh, depuis l'exode de 2017.",
-      "id": "actu-2026-11-16-20"
     }
   ]
 }
