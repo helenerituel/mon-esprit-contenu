@@ -1,6 +1,723 @@
 {
-  "week": "Semaine du 30 novembre 2026",
+  "week": "Semaine du 7 décembre 2026",
   "formations": [
+    {
+      "id": "actu-2026-12-07",
+      "cat": "Actu de la semaine",
+      "level": "Débutante",
+      "title": "Allemagne : l'AfD prend la tête d'une région, une première depuis 1945",
+      "sub": "Pourquoi l'élection d'un ministre-président en Saxe-Anhalt secoue toute l'Europe.",
+      "lessons": [
+        {
+          "title": "Ce qui s'est passé le 8 décembre",
+          "cards": [
+            {
+              "t": "txt",
+              "k": "Bienvenue",
+              "h": "Une première depuis 1945",
+              "b": "Mardi **8 décembre 2026**, à **Magdebourg**, dans l'est de l'Allemagne, les députés de la région de **Saxe-Anhalt** ont élu un nouveau chef de gouvernement : **Ulrich Siegmund**, 36 ans, membre de l'**AfD** (« Alternative pour l'Allemagne »).\n\nC'est la **première fois depuis la fin de la Seconde Guerre mondiale** qu'un parti classé à l'**extrême droite** par la plupart des médias et des politologues dirige une région allemande. L'AfD, elle, rejette cette étiquette et se présente comme une force « patriotique et conservatrice ».\n\nPas de panique si tout ça te paraît lointain : on reprend depuis le début, pas à pas.",
+              "tip": "Dans cette formation, on ne donne pas d'avis : on t'explique les faits, les règles du jeu et les arguments de chaque camp.",
+              "more": [
+                "Reuters – Réactions internationales à l'arrivée au pouvoir de l'AfD",
+                "https://www.internazionale.it/ultime-notizie-reuters/2026/12/08/international-reaction-to-afd-taking-power-in-german-eastern-state"
+              ]
+            },
+            {
+              "t": "txt",
+              "k": "Le décor",
+              "h": "La Saxe-Anhalt, c'est où ?",
+              "b": "L'Allemagne est un pays **fédéral** : elle est découpée en **16 régions** très puissantes, les **Länder** (au singulier : un **Land**).\n\nLa **Saxe-Anhalt** est l'un d'eux. Elle se trouve dans l'**ex-Allemagne de l'Est** (l'ancienne RDA communiste, avant la réunification de 1990). Elle compte environ **2,1 millions d'habitants** et sa capitale est **Magdebourg**.\n\nPour comparer : c'est à peu près autant d'habitants que la ville de **Paris**.",
+              "more": [
+                "deutschland.de – Ce que signifient les élections en Saxe-Anhalt",
+                "https://www.deutschland.de/fr/topic/politique/saxe-anhalt-ministre-president-siegmund-afd-election"
+              ]
+            },
+            {
+              "t": "qcm",
+              "q": "Comment appelle-t-on les 16 régions qui composent l'Allemagne ?",
+              "o": [
+                "Les cantons",
+                "Les Länder",
+                "Les provinces",
+                "Les départements"
+              ],
+              "a": 1,
+              "e": "Ce sont les **Länder** (un Land). Ils ont beaucoup plus de pouvoirs que nos régions françaises : écoles, police, culture…"
+            },
+            {
+              "t": "txt",
+              "k": "Le vote",
+              "h": "Un suspense en deux tours",
+              "b": "Pour devenir **ministre-président** (le chef du gouvernement du Land), il faut la **majorité absolue** du parlement régional, le **Landtag**, qui compte **83 députés**. Il faut donc **42 voix**.\n\n• **1er tour** : Ulrich Siegmund obtient **41 voix**. Raté d'une seule voix !\n• **2e tour** : il obtient **44 voix**, contre 25 pour la candidate de la CDU (droite traditionnelle) Tamara Zieschang et 9 pour Eva von Angern (Die Linke, gauche radicale). 5 députés s'abstiennent.\n\nLe vote est **secret**.",
+              "more": [
+                "Toute l'Europe – L'AfD élue à la tête de la Saxe-Anhalt",
+                "https://www.touteleurope.eu/vie-politique-des-etats-membres/allemagne-le-candidat-du-parti-d-extreme-droite-afd-elu-ministre-president-du-land-de-saxe-anhalt-moment-historique/"
+              ]
+            },
+            {
+              "t": "num",
+              "q": "Combien de voix fallait-il pour être élu ministre-président de Saxe-Anhalt (sur 83 députés) ?",
+              "min": 30,
+              "max": 60,
+              "step": 1,
+              "a": 42,
+              "tol": 0,
+              "u": "voix",
+              "e": "La majorité absolue de 83, c'est **42**. Siegmund en a eu 41 au premier tour, puis 44 au second."
+            },
+            {
+              "t": "txt",
+              "k": "Le mystère",
+              "h": "5 voix venues d'ailleurs",
+              "b": "L'AfD n'a que **39 députés** sur 83. Or Siegmund a obtenu **44 voix**. Cela veut dire qu'au moins **5 députés d'autres partis** ont voté pour lui.\n\nComme le vote est **secret**, on ne saura sans doute jamais qui ils sont, sauf s'ils se dévoilent eux-mêmes. La gauche accuse des élus de la **CDU** mécontents. Le chancelier **Friedrich Merz** (CDU) rejette « catégoriquement » cette accusation.",
+              "tip": "39 + 5 = 44. Un petit calcul qui fait beaucoup parler en Allemagne !",
+              "more": [
+                "JTA – Far-right AfD leader sworn in as premier of Saxony-Anhalt",
+                "https://www.jta.org/2026/12/08/global/far-right-afd-leader-sworn-in-as-premier-of-germanys-saxony-anhalt"
+              ]
+            },
+            {
+              "t": "vf",
+              "q": "L'AfD a la majorité absolue des sièges au parlement de Saxe-Anhalt.",
+              "a": false,
+              "e": "Faux. Elle a **39 sièges sur 83**, trois de moins que la majorité (42). C'est pour ça que les 5 voix venues d'autres partis ont été décisives."
+            },
+            {
+              "t": "txt",
+              "k": "Qui est-il ?",
+              "h": "Ulrich Siegmund en bref",
+              "b": "• Né en **1990** à Havelberg, en Saxe-Anhalt.\n• Formation de **commercial** en commerce extérieur, puis études de psychologie économique et de gestion.\n• Brièvement membre de la **CDU** dans sa jeunesse.\n• Député régional AfD depuis **2016**, co-chef du groupe AfD depuis **2022**.\n\nIl succède à **Sven Schulze** (CDU), qui dirigeait la région depuis janvier 2026.",
+              "more": [
+                "deutschland.de – Ce que signifient les élections en Saxe-Anhalt",
+                "https://www.deutschland.de/fr/topic/politique/saxe-anhalt-ministre-president-siegmund-afd-election"
+              ]
+            },
+            {
+              "t": "qcm",
+              "q": "Quel âge a Ulrich Siegmund, le nouveau ministre-président de Saxe-Anhalt ?",
+              "o": [
+                "28 ans",
+                "36 ans",
+                "52 ans",
+                "64 ans"
+              ],
+              "a": 1,
+              "e": "Il a **36 ans** : il est né en 1990, l'année de la réunification allemande."
+            },
+            {
+              "t": "sum",
+              "h": "À retenir",
+              "p": [
+                "Le 8 décembre 2026, Ulrich Siegmund (AfD) a été élu ministre-président de la Saxe-Anhalt.",
+                "C'est une première depuis 1945 pour un parti classé à l'extrême droite en Allemagne.",
+                "Il a obtenu 44 voix au 2e tour (42 nécessaires), dont au moins 5 venues d'autres partis.",
+                "La Saxe-Anhalt : 2,1 millions d'habitants, dans l'ex-Allemagne de l'Est, capitale Magdebourg."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "L'Allemagne, mode d'emploi",
+          "cards": [
+            {
+              "t": "txt",
+              "k": "Les bases",
+              "h": "Un pays, deux étages",
+              "b": "En France, presque tout se décide à **Paris** : c'est un pays **centralisé**.\n\nEn Allemagne, le pouvoir est partagé entre deux étages :\n\n• **L'État fédéral** (le « Bund »), à **Berlin** : défense, politique étrangère, monnaie (avec l'Europe), grandes lois.\n• **Les 16 Länder** : **école, culture, police**… Chaque Land a son parlement (le **Landtag**) et son gouvernement.",
+              "tip": "Retiens : « Bund » = l'échelon national, « Land » = l'échelon régional.",
+              "more": [
+                "deutschland.de – Ce que signifient les élections en Saxe-Anhalt",
+                "https://www.deutschland.de/fr/topic/politique/saxe-anhalt-ministre-president-siegmund-afd-election"
+              ]
+            },
+            {
+              "t": "match",
+              "q": "Associe chaque mot allemand à sa signification",
+              "pairs": [
+                [
+                  "Land",
+                  "Une des 16 régions allemandes"
+                ],
+                [
+                  "Landtag",
+                  "Le parlement d'un Land"
+                ],
+                [
+                  "Ministre-président",
+                  "Le chef du gouvernement d'un Land"
+                ],
+                [
+                  "Bundestag",
+                  "Le parlement national, à Berlin"
+                ],
+                [
+                  "Chancelier",
+                  "Le chef du gouvernement fédéral"
+                ]
+              ]
+            },
+            {
+              "t": "txt",
+              "k": "Les pouvoirs",
+              "h": "Ce qu'un Land peut (et ne peut pas) faire",
+              "b": "Un gouvernement régional allemand a de vrais leviers : il gère les **écoles** (programmes, enseignants), la **police**, la **culture**, une partie de l'**économie** régionale.\n\nEn revanche, la **politique étrangère** et la **défense** relèvent uniquement de Berlin. Un Land ne peut pas, par exemple, quitter l'Union européenne ou changer les règles de l'euro.",
+              "more": [
+                "deutschland.de – Ce que signifient les élections en Saxe-Anhalt",
+                "https://www.deutschland.de/fr/topic/politique/saxe-anhalt-ministre-president-siegmund-afd-election"
+              ]
+            },
+            {
+              "t": "vf",
+              "q": "Le gouvernement de Saxe-Anhalt peut décider de la politique étrangère de l'Allemagne.",
+              "a": false,
+              "e": "Faux. La politique étrangère et la défense sont réservées à l'**État fédéral**, à Berlin. Les Länder s'occupent surtout d'école, de culture et de police."
+            },
+            {
+              "t": "txt",
+              "k": "Le Bundesrat",
+              "h": "La porte d'entrée vers Berlin",
+              "b": "Les Länder ont aussi leur mot à dire sur les lois nationales grâce au **Bundesrat**, une sorte de « Sénat » où siègent les **gouvernements régionaux**.\n\nIl y a **69 voix** au total, réparties selon la population. La Saxe-Anhalt en a **4**. Désormais, ce sont donc des représentants du gouvernement Siegmund qui voteront pour la région.\n\n4 voix sur 69, c'est peu pour bloquer seul une loi, mais c'est **symboliquement très fort**.",
+              "more": [
+                "Bundesrat – Répartition des voix entre les Länder",
+                "https://www.bundesrat.de/EN/organisation-en/stimmenverteilung-en/stimmenverteilung-en-inhalt.html"
+              ]
+            },
+            {
+              "t": "num",
+              "q": "Combien de voix compte le Bundesrat au total ?",
+              "min": 20,
+              "max": 120,
+              "step": 1,
+              "a": 69,
+              "tol": 0,
+              "u": "voix",
+              "e": "**69 voix**, réparties entre les 16 Länder selon leur population (de 3 à 6 voix chacun). La Saxe-Anhalt en a 4."
+            },
+            {
+              "t": "order",
+              "q": "Remets dans l'ordre les étapes qui ont mené Ulrich Siegmund au pouvoir",
+              "items": [
+                "Les habitants votent aux élections régionales (6 septembre 2026)",
+                "Le nouveau Landtag se réunit et élit son président (6 octobre)",
+                "Les députés votent à bulletin secret pour le ministre-président (8 décembre)",
+                "Siegmund prête serment et présente ses ministres"
+              ],
+              "e": "Comme en France pour l'Assemblée : on vote d'abord pour les députés, puis ce sont eux qui choisissent le chef du gouvernement."
+            },
+            {
+              "t": "txt",
+              "k": "Le gouvernement",
+              "h": "Huit ministres",
+              "b": "Ulrich Siegmund a présenté un gouvernement de **8 ministres**, tous des hommes. La plupart sont membres de l'AfD.\n\nUne nomination a fait beaucoup de bruit : **Peter Kurth**, ancien membre de la **CDU** et ancien responsable des finances de la ville de **Berlin**, devient ministre des **Finances et de l'Économie**. Il a quitté la CDU.\n\nUn autre ancien dirigeant CDU, **Mike Mohring**, devient secrétaire d'État. Friedrich Merz a prévenu : la CDU **exclut** ceux qui travaillent avec ce gouvernement.",
+              "more": [
+                "AFP via Arab News – Merz rejette l'appel de l'AfD à abandonner le « pare-feu »",
+                "https://www.arabnews.pk/world/germanys-merz-rebuffs-far-right-afds-call-to-end-firewall-3009491"
+              ]
+            },
+            {
+              "t": "qcm",
+              "q": "Qui siège au Bundesrat ?",
+              "o": [
+                "Des députés élus directement par les citoyens",
+                "Des représentants des gouvernements des Länder",
+                "Des juges",
+                "Des représentants de l'Union européenne"
+              ],
+              "a": 1,
+              "e": "Le Bundesrat réunit des membres des **gouvernements régionaux**. C'est pour ça que l'arrivée de l'AfD à la tête d'un Land lui donne aussi une voix à Berlin."
+            },
+            {
+              "t": "sum",
+              "h": "À retenir",
+              "p": [
+                "L'Allemagne est fédérale : 16 Länder avec leur parlement (Landtag) et leur gouvernement.",
+                "Un Land gère surtout l'école, la police et la culture ; pas la défense ni la politique étrangère.",
+                "Via le Bundesrat (69 voix), les Länder participent aux lois nationales ; la Saxe-Anhalt y a 4 voix.",
+                "Le gouvernement Siegmund compte 8 ministres, dont un ex-membre de la CDU aux Finances."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "L'AfD : l'histoire d'un parti",
+          "cards": [
+            {
+              "t": "txt",
+              "k": "Les débuts",
+              "h": "Un parti né contre l'euro",
+              "b": "L'**AfD** (Alternative für Deutschland) a été fondée le **6 février 2013**. Au départ, c'est un parti d'**économistes et de professeurs** opposés aux plans de sauvetage de la zone euro pendant la crise de la dette (Grèce…). Son idée phare : sortir de façon organisée de l'euro.\n\nEn **2015**, son fondateur **Bernd Lucke** perd la direction du parti face à une ligne plus dure et quitte l'AfD. Le parti se recentre alors sur l'**immigration**, au moment où l'Allemagne accueille de très nombreux réfugiés.",
+              "more": [
+                "bpb (Agence fédérale allemande d'éducation civique) – Histoire de l'AfD",
+                "https://www.bpb.de/themen/parteien/parteien-in-deutschland/afd/273130/etappen-derparteigeschichte-der-afd/"
+              ]
+            },
+            {
+              "t": "qcm",
+              "q": "Contre quoi l'AfD s'est-elle d'abord mobilisée à sa création en 2013 ?",
+              "o": [
+                "L'énergie nucléaire",
+                "Les plans de sauvetage de la zone euro",
+                "La réunification allemande",
+                "Le service militaire"
+              ],
+              "a": 1,
+              "e": "L'AfD est née en protestant contre les **plans de sauvetage de l'euro**. L'immigration est devenue son thème central à partir de 2015."
+            },
+            {
+              "t": "tl",
+              "h": "La montée de l'AfD en dates",
+              "ev": [
+                [
+                  "2013",
+                  "Fondation de l'AfD ; 4,7 % aux législatives, pas assez pour entrer au Bundestag (seuil : 5 %)"
+                ],
+                [
+                  "2017",
+                  "Entrée au Bundestag avec 12,6 % des voix et 94 députés"
+                ],
+                [
+                  "2021",
+                  "Recul à 10,3 % aux législatives"
+                ],
+                [
+                  "Février 2025",
+                  "20,8 % aux législatives : l'AfD devient le 2e parti du pays"
+                ],
+                [
+                  "Septembre 2026",
+                  "Arrivée en tête en Saxe-Anhalt (43,8 %) et en Mecklembourg-Poméranie-Occidentale (38,2 %)"
+                ],
+                [
+                  "8 décembre 2026",
+                  "Premier ministre-président AfD, en Saxe-Anhalt"
+                ]
+              ]
+            },
+            {
+              "t": "vf",
+              "q": "Aux élections législatives de février 2025, l'AfD est arrivée deuxième en Allemagne.",
+              "a": true,
+              "e": "Vrai : avec **20,8 %**, elle est devenue le 2e parti, derrière l'union CDU/CSU de Friedrich Merz (28,6 %)."
+            },
+            {
+              "t": "txt",
+              "k": "Le précédent",
+              "h": "Thuringe, 2020 : le coup de tonnerre",
+              "b": "Le **5 février 2020**, dans le Land voisin de **Thuringe**, un libéral, **Thomas Kemmerich** (FDP), est élu chef du gouvernement régional **grâce aux voix de l'AfD**.\n\nScandale national : la chancelière de l'époque, **Angela Merkel**, qualifie cette élection d'« impardonnable ». Dès le lendemain, Kemmerich juge sa démission « inévitable ».\n\nCet épisode montre à quel point l'idée de gouverner avec l'AfD était taboue en Allemagne.",
+              "more": [
+                "Le Grand Continent – Comprendre la crise en Thuringe (2020)",
+                "https://legrandcontinent.eu/fr/2020/02/07/lextreme-droite-allemande-arrive-t-elle-au-pouvoir-10-points-pour-comprendre-la-crise-en-thuringe/"
+              ]
+            },
+            {
+              "t": "txt",
+              "k": "Le classement",
+              "h": "Que disent les services de renseignement ?",
+              "b": "En Allemagne, un service appelé l'**Office de protection de la Constitution** surveille les groupes jugés dangereux pour la démocratie.\n\n• En **2023**, l'office régional de Saxe-Anhalt a classé la branche locale de l'AfD comme « **extrémiste de droite avérée** ».\n• Au niveau national, l'office fédéral a voulu faire de même en **mai 2025**. Mais le **26 février 2026**, un tribunal de Cologne a suspendu ce classement en attendant un jugement définitif : il voit un « **fort soupçon** », mais pas encore de preuve suffisante pour tout le parti.\n\nL'AfD conteste ces classements, qu'elle juge politiques.",
+              "tip": "Un « soupçon » (Verdachtsfall) permet déjà aux services de surveiller le parti.",
+              "more": [
+                "beck-aktuell – Décision du tribunal de Cologne sur le classement de l'AfD",
+                "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/vg-koeln-13l1109-25-einstufung-afd-gesichert-rechtsextremistisch-2026-02-26"
+              ]
+            },
+            {
+              "t": "flip",
+              "h": "Les mots pour comprendre",
+              "items": [
+                [
+                  "Extrême droite",
+                  "Courant politique qui place la nation et l'identité au-dessus de tout, souvent hostile à l'immigration, et que ses critiques jugent contraire aux valeurs démocratiques."
+                ],
+                [
+                  "Populisme",
+                  "Discours qui oppose le « peuple » à des « élites » accusées de l'ignorer."
+                ],
+                [
+                  "Office de protection de la Constitution",
+                  "Service de renseignement intérieur allemand qui surveille les menaces contre la démocratie."
+                ],
+                [
+                  "BSW",
+                  "Alliance Sahra Wagenknecht : parti créé en 2024, mêlant idées de gauche sur l'économie et positions fermes sur l'immigration."
+                ]
+              ]
+            },
+            {
+              "t": "qcm",
+              "q": "Que s'est-il passé en Thuringe en février 2020 ?",
+              "o": [
+                "L'AfD a gagné la majorité absolue",
+                "Un libéral a été élu grâce aux voix de l'AfD, puis a démissionné",
+                "L'AfD a été interdite",
+                "Angela Merkel a démissionné"
+              ],
+              "a": 1,
+              "e": "Thomas Kemmerich (FDP) a été élu avec les voix de l'AfD. Face au tollé, il a jugé sa démission « inévitable » dès le lendemain."
+            },
+            {
+              "t": "sum",
+              "h": "À retenir",
+              "p": [
+                "L'AfD est née en 2013 contre les plans de sauvetage de l'euro, puis s'est centrée sur l'immigration.",
+                "Elle est passée de 4,7 % (2013) à 20,8 % (2025) aux législatives.",
+                "Sa branche de Saxe-Anhalt est classée « extrémiste de droite avérée » par le renseignement régional ; l'AfD conteste.",
+                "En 2020, une élection en Thuringe grâce aux voix de l'AfD avait provoqué un scandale national."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Le « pare-feu » et les positions de chacun",
+          "cards": [
+            {
+              "t": "txt",
+              "k": "Le concept",
+              "h": "C'est quoi, le « pare-feu » ?",
+              "b": "Depuis la création de l'AfD, les autres grands partis allemands appliquent une règle : **ne jamais gouverner avec elle, ni s'appuyer sur ses voix**. En allemand, on appelle ça la **« Brandmauer »**, le **pare-feu**. En France, on parle souvent de **« cordon sanitaire »**.\n\nEn Saxe-Anhalt, tous les autres partis avaient exclu une coalition avec l'AfD. Mais le vote secret du 8 décembre a montré qu'au moins 5 députés n'ont pas suivi cette consigne.",
+              "more": [
+                "Toute l'Europe – L'AfD élue à la tête de la Saxe-Anhalt",
+                "https://www.touteleurope.eu/vie-politique-des-etats-membres/allemagne-le-candidat-du-parti-d-extreme-droite-afd-elu-ministre-president-du-land-de-saxe-anhalt-moment-historique/"
+              ]
+            },
+            {
+              "t": "txt",
+              "k": "Côté AfD",
+              "h": "« Un bon jour pour la démocratie »",
+              "b": "Pour l'AfD et ses électeurs, cette élection est **parfaitement logique** : le parti est arrivé **largement en tête**, avec près de 44 % des voix.\n\n• Ulrich Siegmund a parlé d'« **un bon jour pour la démocratie, pour la liberté et pour l'Allemagne** ».\n• Un sympathisant interrogé par Euronews résume : le candidat qui a le plus de voix doit diriger, « **comme la démocratie est censée fonctionner** ».\n• La co-présidente nationale **Alice Weidel** estime que la CDU est « **la première victime de son propre pare-feu** ».",
+              "more": [
+                "Euronews – AfD's Ulrich Siegmund wins election in Saxony-Anhalt",
+                "https://www.euronews.com/2026/12/08/saxony-anhalt-parliament-votes-on-afds-siegmund-as-state-premier-amid-protests"
+              ]
+            },
+            {
+              "t": "txt",
+              "k": "Côté critiques",
+              "h": "« Un jour sombre »",
+              "b": "Pour leurs adversaires, l'arrivée de l'AfD au pouvoir est une **ligne rouge franchie**.\n\n• Le vice-chancelier **Lars Klingbeil** (SPD, centre gauche) promet de tout faire pour empêcher les « extrémistes de droite » de revenir au pouvoir dans le pays.\n• Le président du Conseil central des Juifs d'Allemagne, **Josef Schuster**, estime que ce chemin a été « pavé par l'échec du centre démocratique ».\n• Des critiques pointent aussi le passé de certains membres du nouveau gouvernement, liés selon la presse allemande à des groupes néonazis aujourd'hui interdits.",
+              "more": [
+                "JTA – Far-right AfD leader sworn in as premier of Saxony-Anhalt",
+                "https://www.jta.org/2026/12/08/global/far-right-afd-leader-sworn-in-as-premier-of-germanys-saxony-anhalt"
+              ]
+            },
+            {
+              "t": "txt",
+              "k": "Côté CDU",
+              "h": "Le casse-tête de Friedrich Merz",
+              "b": "Le chancelier **Friedrich Merz** (CDU) est pris en étau.\n\nLe **9 décembre**, devant le Bundestag, il a **refusé toute coopération** avec l'AfD et rejeté ce qu'il appelle un « **nationalisme grossier** ». Il a appelé les Allemands à rester « **confiants, calmes, mais aussi vigilants** ».\n\nSelon le politologue **Marc Debus** (université de Mannheim), Merz n'a que de mauvais choix : garder le pare-feu peut faire fuir des électeurs conservateurs vers l'AfD, mais coopérer avec elle risquerait de déchirer son parti.",
+              "more": [
+                "AFP via Arab News – Merz rejette l'appel de l'AfD à abandonner le « pare-feu »",
+                "https://www.arabnews.pk/world/germanys-merz-rebuffs-far-right-afds-call-to-end-firewall-3009491"
+              ]
+            },
+            {
+              "t": "match",
+              "q": "Associe chaque personne à sa position",
+              "pairs": [
+                [
+                  "Ulrich Siegmund (AfD)",
+                  "« Un bon jour pour la démocratie »"
+                ],
+                [
+                  "Friedrich Merz (CDU)",
+                  "Refuse toute coopération avec l'AfD"
+                ],
+                [
+                  "Alice Weidel (AfD)",
+                  "La CDU est « victime de son propre pare-feu »"
+                ],
+                [
+                  "Lars Klingbeil (SPD)",
+                  "Veut empêcher les « extrémistes de droite » de revenir au pouvoir"
+                ]
+              ]
+            },
+            {
+              "t": "txt",
+              "k": "Le programme",
+              "h": "Ce que l'AfD veut faire en Saxe-Anhalt",
+              "b": "D'après l'AFP et Euronews, les priorités annoncées par l'AfD sont notamment :\n\n• une politique **migratoire beaucoup plus stricte** (réduire les aides aux demandeurs d'asile, expulser les déboutés) ;\n• **réduire le financement de l'audiovisuel public** ;\n• une **prime de bienvenue** pour les nouveau-nés ;\n• revoir les **programmes scolaires d'histoire**, ce que ses critiques interprètent comme une volonté de minimiser la période nazie.\n\nDans un sondage de fin août, les habitants citaient surtout l'**économie** (22 %), le **chômage** (17 %) et l'**école** (17 %) comme préoccupations.",
+              "more": [
+                "AFP via Arab News – Merz rejette l'appel de l'AfD à abandonner le « pare-feu »",
+                "https://www.arabnews.pk/world/germanys-merz-rebuffs-far-right-afds-call-to-end-firewall-3009491"
+              ]
+            },
+            {
+              "t": "qcm",
+              "q": "Que signifie le « pare-feu » (Brandmauer) en politique allemande ?",
+              "o": [
+                "Une loi qui interdit l'AfD",
+                "Le refus des autres partis de gouverner avec l'AfD ou de s'appuyer sur ses voix",
+                "Un mur à la frontière",
+                "Un logiciel de sécurité du Bundestag"
+              ],
+              "a": 1,
+              "e": "C'est une **règle politique**, pas une loi : les autres partis s'engagent à ne pas gouverner avec l'AfD. Ce n'est pas une interdiction du parti."
+            },
+            {
+              "t": "vf",
+              "q": "Friedrich Merz a annoncé que la CDU allait désormais coopérer avec l'AfD.",
+              "a": false,
+              "e": "Faux. Le 9 décembre, il a au contraire **rejeté toute coopération** et prévenu que la CDU exclurait ceux qui travaillent avec le gouvernement Siegmund."
+            },
+            {
+              "t": "txt",
+              "k": "Et l'interdiction ?",
+              "h": "Interdire l'AfD : une fausse bonne idée ?",
+              "b": "En Allemagne, la Constitution permet d'**interdire un parti** jugé hostile à la démocratie, sur décision de la Cour constitutionnelle. Certains responsables de gauche le réclament pour l'AfD.\n\nFriedrich Merz est **sceptique** : selon lui, interdire ce parti « **ne résoudrait pas le problème** ». Il préfère la « **confrontation politique** », c'est-à-dire battre l'AfD dans les urnes.",
+              "more": [
+                "Ambassade d'Allemagne en France – Victoire de l'AfD en Saxe-Anhalt : et maintenant ?",
+                "https://allemagneenfrance.diplo.de/fr-fr/actualites-nouvelles-d-allemagne/01-politiquefederale/2801984-2801984"
+              ]
+            },
+            {
+              "t": "sum",
+              "h": "À retenir",
+              "p": [
+                "Le « pare-feu » (Brandmauer) : les autres partis refusent de gouverner avec l'AfD.",
+                "L'AfD estime légitime de gouverner puisqu'elle est arrivée largement en tête.",
+                "Ses opposants y voient une ligne rouge franchie et s'inquiètent des profils de certains ministres.",
+                "Merz refuse toute coopération mais reste sceptique sur une interdiction du parti."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Les chiffres clés",
+          "cards": [
+            {
+              "t": "txt",
+              "k": "Le scrutin",
+              "h": "Le 6 septembre 2026 en Saxe-Anhalt",
+              "b": "Voici les résultats des élections régionales (en % des voix, et en sièges sur 83) :\n\n• **AfD** : 43,8 % → **39 sièges**\n• **CDU** (droite) : 17,2 % → 15 sièges\n• **SPD** (centre gauche) : 9,3 % → 8 sièges\n• **Verts** : 8,9 % → 8 sièges\n• **Die Linke** (gauche radicale) : 8,6 % → 8 sièges\n• **BSW** : 5,3 % → 5 sièges\n• **FDP** (libéraux) : 2,6 % → 0 siège (sous la barre des 5 %)",
+              "more": [
+                "Ambassade d'Allemagne en France – Victoire de l'AfD en Saxe-Anhalt : et maintenant ?",
+                "https://allemagneenfrance.diplo.de/fr-fr/actualites-nouvelles-d-allemagne/01-politiquefederale/2801984-2801984"
+              ]
+            },
+            {
+              "t": "num",
+              "q": "Quel score l'AfD a-t-elle obtenu aux élections régionales de Saxe-Anhalt en septembre 2026 ?",
+              "min": 0,
+              "max": 60,
+              "step": 0.1,
+              "a": 43.8,
+              "tol": 1,
+              "u": "%",
+              "e": "**43,8 %**, plus du double de son score de 2021 (20,8 %)."
+            },
+            {
+              "t": "txt",
+              "k": "L'évolution",
+              "h": "Un bond spectaculaire en 5 ans",
+              "b": "En **2021**, l'AfD avait fait **20,8 %** en Saxe-Anhalt, et la CDU **37,1 %**. En **2026**, c'est presque l'inverse : AfD **43,8 %**, CDU **17,2 %**.\n\nLa **participation** a aussi beaucoup grimpé : environ **78 %** des électeurs ont voté, contre **60 %** en 2021. Beaucoup de gens qui ne votaient pas se sont déplacés.\n\nL'AfD a remporté **38 des 41 circonscriptions** du Land.",
+              "more": [
+                "Wikipédia – Élection régionale 2026 en Saxe-Anhalt",
+                "https://en.wikipedia.org/wiki/2026_Saxony-Anhalt_state_election"
+              ]
+            },
+            {
+              "t": "qcm",
+              "q": "En 2021, quel était le score de l'AfD en Saxe-Anhalt ?",
+              "o": [
+                "5,3 %",
+                "20,8 %",
+                "37,1 %",
+                "43,8 %"
+              ],
+              "a": 1,
+              "e": "**20,8 %** en 2021. Elle a donc plus que doublé son score en cinq ans. (37,1 %, c'était la CDU en 2021.)"
+            },
+            {
+              "t": "txt",
+              "k": "Pas un cas isolé",
+              "h": "Le même scénario au nord",
+              "b": "Deux semaines plus tard, le **20 septembre 2026**, en **Mecklembourg-Poméranie-Occidentale** (un autre Land de l'est, au bord de la mer Baltique), l'AfD est aussi arrivée **en tête** avec **38,2 %**, devant le SPD (35,5 %).\n\nLa CDU de Friedrich Merz y a fait **4,9 %**, **sous la barre des 5 %** : elle n'a plus aucun député dans ce parlement régional. Mais là-bas, les autres partis ont la majorité sans l'AfD.",
+              "more": [
+                "Wikipédia – Élection régionale 2026 en Mecklembourg-Poméranie-Occidentale",
+                "https://en.wikipedia.org/wiki/2026_Mecklenburg-Vorpommern_state_election"
+              ]
+            },
+            {
+              "t": "vf",
+              "q": "En Mecklembourg-Poméranie-Occidentale, la CDU a obtenu moins de 5 % des voix en septembre 2026.",
+              "a": true,
+              "e": "Vrai : **4,9 %**. En Allemagne, il faut en général au moins 5 % pour avoir des députés. La CDU n'a donc plus d'élus dans ce Landtag."
+            },
+            {
+              "t": "order",
+              "q": "Classe ces partis du plus grand nombre de sièges au plus petit dans le parlement de Saxe-Anhalt",
+              "items": [
+                "AfD (39 sièges)",
+                "CDU (15 sièges)",
+                "SPD (8 sièges)",
+                "BSW (5 sièges)",
+                "FDP (0 siège)"
+              ],
+              "e": "L'AfD a plus du double des sièges de la CDU, deuxième. Mais réunis, les cinq autres partis (CDU + SPD + Verts + Linke + BSW) totalisent 44 sièges."
+            },
+            {
+              "t": "flip",
+              "h": "Quatre chiffres à retenir",
+              "items": [
+                [
+                  "39 sur 83",
+                  "Le nombre de sièges de l'AfD au parlement de Saxe-Anhalt."
+                ],
+                [
+                  "44",
+                  "Le nombre de voix obtenues par Siegmund au second tour."
+                ],
+                [
+                  "2,1 millions",
+                  "Le nombre d'habitants de la Saxe-Anhalt."
+                ],
+                [
+                  "20,8 %",
+                  "Le score national de l'AfD aux législatives de février 2025."
+                ]
+              ]
+            },
+            {
+              "t": "qcm",
+              "q": "Pour gouverner sans l'AfD en Saxe-Anhalt, combien de partis auraient dû s'allier ?",
+              "o": [
+                "2",
+                "3",
+                "4",
+                "5"
+              ],
+              "a": 3,
+              "e": "Il aurait fallu réunir **5 partis** (CDU, SPD, Verts, Die Linke et BSW), allant de la droite à la gauche radicale. La CDU l'avait exclu."
+            },
+            {
+              "t": "sum",
+              "h": "À retenir",
+              "p": [
+                "Saxe-Anhalt 2026 : AfD 43,8 % (39 sièges sur 83), CDU 17,2 % (15 sièges).",
+                "L'AfD a plus que doublé son score par rapport à 2021 (20,8 %).",
+                "La participation a bondi d'environ 60 % à 78 %.",
+                "En Mecklembourg-Poméranie-Occidentale, l'AfD est aussi arrivée en tête (38,2 %) et la CDU est sortie du parlement."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Et maintenant ? Ce que ça change pour toi",
+          "cards": [
+            {
+              "t": "txt",
+              "k": "La suite",
+              "h": "Un gouvernement minoritaire",
+              "b": "Siegmund est élu, mais l'AfD n'a **que 39 sièges sur 83**. Pour faire voter chaque loi, et surtout le **budget** de la région, il lui faudra trouver **au moins 3 voix** en dehors de son parti à chaque fois.\n\nLe **BSW** (5 députés) a ouvert la porte à des **coopérations au cas par cas**, tout en disant qu'il ne voterait pas pour Siegmund. Les prochains mois diront si ce gouvernement peut vraiment fonctionner.",
+              "more": [
+                "Toute l'Europe – L'AfD élue à la tête de la Saxe-Anhalt",
+                "https://www.touteleurope.eu/vie-politique-des-etats-membres/allemagne-le-candidat-du-parti-d-extreme-droite-afd-elu-ministre-president-du-land-de-saxe-anhalt-moment-historique/"
+              ]
+            },
+            {
+              "t": "qcm",
+              "q": "Pourquoi le gouvernement Siegmund est-il qualifié de « minoritaire » ?",
+              "o": [
+                "Parce qu'il n'a que 8 ministres",
+                "Parce que l'AfD n'a pas la majorité des sièges au parlement régional",
+                "Parce que la Saxe-Anhalt est un petit Land",
+                "Parce qu'il a été élu au second tour"
+              ],
+              "a": 1,
+              "e": "Avec **39 sièges sur 83**, l'AfD n'a pas la majorité (42). Elle doit trouver des voix ailleurs pour faire passer ses textes."
+            },
+            {
+              "t": "txt",
+              "k": "En Allemagne",
+              "h": "Trois questions pour l'avenir",
+              "b": "1. **Le pare-feu va-t-il tenir ?** La CDU menace d'exclure ceux qui coopèrent avec l'AfD. Certains, comme Mike Mohring, ont déjà franchi le pas.\n\n2. **La justice tranchera-t-elle ?** Le tribunal de Cologne doit encore juger sur le fond si l'AfD nationale peut être classée « extrémiste de droite avérée ».\n\n3. **Et en 2029 ?** Les prochaines élections législatives nationales sont prévues au plus tard en 2029. Tous les partis regardent la Saxe-Anhalt comme un test.",
+              "more": [
+                "AFP via Arab News – Merz rejette l'appel de l'AfD à abandonner le « pare-feu »",
+                "https://www.arabnews.pk/world/germanys-merz-rebuffs-far-right-afds-call-to-end-firewall-3009491"
+              ]
+            },
+            {
+              "t": "txt",
+              "k": "En Europe",
+              "h": "Des réactions en sens opposés",
+              "b": "L'événement a fait réagir bien au-delà de l'Allemagne, selon Reuters :\n\n• L'ancien Premier ministre hongrois **Viktor Orbán** a salué « un nouveau chapitre » et estimé que les « forces patriotiques » progressent en Europe.\n• La **Ligue** italienne de Matteo Salvini a félicité Siegmund.\n• En France, **Jean-Luc Mélenchon** (LFI) a exprimé sa tristesse et parlé du retour d'un désastre européen.",
+              "more": [
+                "Reuters – Réactions internationales à l'arrivée au pouvoir de l'AfD",
+                "https://www.internazionale.it/ultime-notizie-reuters/2026/12/08/international-reaction-to-afd-taking-power-in-german-eastern-state"
+              ]
+            },
+            {
+              "t": "txt",
+              "k": "En France",
+              "h": "Le RN et l'AfD : des chemins séparés",
+              "b": "On pourrait croire que le **Rassemblement national** (RN) de Marine Le Pen et Jordan Bardella est l'allié naturel de l'AfD. En réalité, ils ont **rompu en 2024**.\n\nCette année-là, la tête de liste de l'AfD aux européennes avait déclaré que les membres de la **SS** nazie n'étaient « pas tous des criminels ». Jordan Bardella a alors annoncé que le RN ne siégerait plus avec l'AfD au Parlement européen, et leur groupe commun a exclu le parti allemand.\n\nDepuis, le RN garde ses distances ; Bardella a dit qu'un rapprochement n'était « pas prévu ».",
+              "more": [
+                "Yahoo Actualités – Pourquoi le RN a pris ses distances avec l'AfD",
+                "https://fr.news.yahoo.com/victoire-lafd-saxe-anhalt-pourquoi-164351801.html"
+              ]
+            },
+            {
+              "t": "vf",
+              "q": "Le RN et l'AfD siègent dans le même groupe au Parlement européen depuis 2024.",
+              "a": false,
+              "e": "Faux. En 2024, après des propos sur la SS d'un dirigeant de l'AfD, le RN a pris ses distances et l'AfD a été exclue de leur groupe commun."
+            },
+            {
+              "t": "txt",
+              "k": "Pour toi",
+              "h": "Pourquoi ça te concerne",
+              "b": "• **L'Allemagne est le premier partenaire de la France** : en commerce, en politique européenne, en défense. Ce qui s'y passe pèse sur toute l'Europe.\n\n• **Le débat est le même chez nous** : faut-il un « cordon sanitaire » face à certains partis, ou laisser gouverner celui qui arrive en tête ? Avec la **présidentielle d'avril-mai 2027** en France, cette question va revenir souvent.\n\n• **Un réflexe à garder** : quand tu entends « extrême droite », « pare-feu » ou « populisme », demande-toi qui parle, et cherche les faits (scores, votes, décisions de justice).",
+              "tip": "Bon réflexe : comparer au moins deux médias différents avant de te faire un avis."
+            },
+            {
+              "t": "match",
+              "q": "Associe chaque événement à sa date",
+              "pairs": [
+                [
+                  "Élections régionales en Saxe-Anhalt",
+                  "6 septembre 2026"
+                ],
+                [
+                  "Élection de Siegmund",
+                  "8 décembre 2026"
+                ],
+                [
+                  "Discours de Merz au Bundestag contre toute coopération",
+                  "9 décembre 2026"
+                ],
+                [
+                  "Crise de Thuringe",
+                  "Février 2020"
+                ]
+              ]
+            },
+            {
+              "t": "qcm",
+              "q": "Quel lien entre ce sujet et la vie politique française ?",
+              "o": [
+                "Aucun, c'est une affaire purement allemande",
+                "Le débat sur le « cordon sanitaire » existe aussi en France, à l'approche de la présidentielle 2027",
+                "La France doit approuver le gouvernement de Saxe-Anhalt",
+                "Le RN est membre de l'AfD"
+              ],
+              "a": 1,
+              "e": "La question « faut-il refuser toute alliance avec certains partis ? » se pose aussi en France, notamment avant la **présidentielle de 2027**."
+            },
+            {
+              "t": "sum",
+              "h": "À retenir",
+              "p": [
+                "Le gouvernement Siegmund est minoritaire : il devra trouver des voix hors AfD pour chaque loi.",
+                "La CDU maintient son pare-feu, mais il a été fissuré par le vote secret.",
+                "Les réactions en Europe sont opposées : saluts d'Orbán et de la Ligue, inquiétude à gauche et au centre.",
+                "Le RN a rompu avec l'AfD en 2024 et garde ses distances.",
+                "Ce débat sur le « cordon sanitaire » résonne en France avant la présidentielle 2027."
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "actu-2026-11-30",
       "cat": "Actu de la semaine",
@@ -2790,6 +3507,266 @@
     {
       "c": "Actu",
       "d": 1,
+      "q": "Le 8 décembre 2026, dans quelle région allemande l'AfD a-t-elle pris la tête du gouvernement ?",
+      "o": [
+        "La Bavière",
+        "La Saxe-Anhalt",
+        "Berlin",
+        "La Rhénanie-du-Nord-Westphalie"
+      ],
+      "a": 1,
+      "e": "Ulrich Siegmund (AfD) a été élu ministre-président de la Saxe-Anhalt, dans l'est de l'Allemagne.",
+      "id": "actu-2026-12-07-1"
+    },
+    {
+      "c": "Actu",
+      "d": 1,
+      "t": "vf",
+      "q": "C'est la première fois depuis 1945 qu'un membre de l'AfD dirige un Land allemand.",
+      "a": true,
+      "e": "Vrai : c'est une première depuis la fin de la Seconde Guerre mondiale pour un parti classé à l'extrême droite.",
+      "id": "actu-2026-12-07-2"
+    },
+    {
+      "c": "Actu",
+      "d": 2,
+      "q": "Combien de voix Ulrich Siegmund a-t-il obtenues au second tour (42 nécessaires) ?",
+      "o": [
+        "39",
+        "41",
+        "44",
+        "50"
+      ],
+      "a": 2,
+      "e": "44 voix, alors que l'AfD n'a que 39 députés : au moins 5 voix sont venues d'autres partis.",
+      "id": "actu-2026-12-07-3"
+    },
+    {
+      "c": "Actu",
+      "d": 2,
+      "q": "Comment appelle-t-on en Allemagne le refus des autres partis de gouverner avec l'AfD ?",
+      "o": [
+        "Le mur de Berlin",
+        "Le pare-feu (Brandmauer)",
+        "La grande coalition",
+        "Le Bundesrat"
+      ],
+      "a": 1,
+      "e": "La « Brandmauer », le pare-feu, équivalent du « cordon sanitaire » en France.",
+      "id": "actu-2026-12-07-4"
+    },
+    {
+      "c": "Actu",
+      "d": 2,
+      "q": "Quel score l'AfD a-t-elle obtenu aux régionales de Saxe-Anhalt en septembre 2026 ?",
+      "o": [
+        "20,8 %",
+        "33,1 %",
+        "43,8 %",
+        "51,2 %"
+      ],
+      "a": 2,
+      "e": "43,8 %, plus du double de 2021, mais sans majorité absolue des sièges (39 sur 83).",
+      "id": "actu-2026-12-07-5"
+    },
+    {
+      "c": "Actu",
+      "d": 2,
+      "q": "Quel est le parti du chancelier allemand Friedrich Merz ?",
+      "o": [
+        "L'AfD",
+        "Le SPD",
+        "La CDU",
+        "Les Verts"
+      ],
+      "a": 2,
+      "e": "Friedrich Merz est membre de la CDU (droite). Il a rejeté toute coopération avec l'AfD le 9 décembre.",
+      "id": "actu-2026-12-07-6"
+    },
+    {
+      "c": "Actu",
+      "d": 3,
+      "t": "vf",
+      "q": "Le Rassemblement national et l'AfD siègent ensemble dans le même groupe au Parlement européen.",
+      "a": false,
+      "e": "Faux. Le RN a rompu avec l'AfD en 2024 après des propos d'un dirigeant de l'AfD sur la SS.",
+      "id": "actu-2026-12-07-7"
+    },
+    {
+      "c": "Actu",
+      "d": 3,
+      "q": "Quel ancien membre de la CDU est devenu ministre des Finances et de l'Économie du gouvernement Siegmund ?",
+      "o": [
+        "Sven Schulze",
+        "Peter Kurth",
+        "Olaf Scholz",
+        "Lars Klingbeil"
+      ],
+      "a": 1,
+      "e": "Peter Kurth, ancien responsable des finances de Berlin, qui a quitté la CDU.",
+      "id": "actu-2026-12-07-8"
+    },
+    {
+      "c": "Actu",
+      "d": 1,
+      "q": "Le 9 décembre 2026, qu'a décidé la Réserve fédérale américaine (Fed) ?",
+      "o": [
+        "Baisser ses taux",
+        "Relever ses taux d'un quart de point",
+        "Laisser ses taux inchangés",
+        "Supprimer le dollar papier"
+      ],
+      "a": 1,
+      "e": "La Fed a relevé ses taux de 0,25 point, à 4 %-4,25 %, pour lutter contre une inflation jugée élevée.",
+      "id": "actu-2026-12-07-9"
+    },
+    {
+      "c": "Actu",
+      "d": 3,
+      "q": "Qui préside la Réserve fédérale américaine depuis mai 2026 ?",
+      "o": [
+        "Jerome Powell",
+        "Kevin Warsh",
+        "Janet Yellen",
+        "Christine Lagarde"
+      ],
+      "a": 1,
+      "e": "Kevin Warsh a succédé à Jerome Powell en mai 2026.",
+      "id": "actu-2026-12-07-10"
+    },
+    {
+      "c": "Actu",
+      "d": 2,
+      "q": "Le 10 décembre 2026, qui est devenu Premier ministre d'Israël à la place de Benyamin Netanyahou ?",
+      "o": [
+        "Yaïr Lapid",
+        "Gadi Eisenkot",
+        "Naftali Bennett",
+        "Benny Gantz"
+      ],
+      "a": 1,
+      "e": "La Knesset a approuvé le gouvernement de Gadi Eisenkot par 58 voix contre 50.",
+      "id": "actu-2026-12-07-11"
+    },
+    {
+      "c": "Actu",
+      "d": 3,
+      "t": "vf",
+      "q": "Benyamin Netanyahou a dirigé Israël pendant 19 ans au total.",
+      "a": true,
+      "e": "Vrai. Il était le Premier ministre resté le plus longtemps au pouvoir. Il passe désormais dans l'opposition.",
+      "id": "actu-2026-12-07-12"
+    },
+    {
+      "c": "Actu",
+      "d": 2,
+      "q": "Qui est pressenti pour succéder à Christine Lagarde à la tête de la Banque centrale européenne ?",
+      "o": [
+        "Pablo Hernández de Cos",
+        "Mario Draghi",
+        "François Villeroy de Galhau",
+        "Emmanuel Moulin"
+      ],
+      "a": 0,
+      "e": "L'Espagnol Pablo Hernández de Cos, auditionné le 7 décembre par le Parlement européen. Prise de fonction prévue le 8 février 2027.",
+      "id": "actu-2026-12-07-13"
+    },
+    {
+      "c": "Actu",
+      "d": 3,
+      "q": "Pour quelle durée est nommé le président de la BCE ?",
+      "o": [
+        "4 ans renouvelables",
+        "5 ans",
+        "8 ans non renouvelables",
+        "À vie"
+      ],
+      "a": 2,
+      "e": "Le mandat est de 8 ans, non renouvelable.",
+      "id": "actu-2026-12-07-14"
+    },
+    {
+      "c": "Actu",
+      "d": 2,
+      "q": "Sur quoi le Parlement européen et les États de l'UE se sont-ils mis d'accord cette semaine ?",
+      "o": [
+        "La suppression des pièces de 1 centime",
+        "Le cadre juridique de l'euro numérique et la protection de l'argent liquide",
+        "L'entrée de la Suisse dans l'UE",
+        "Un impôt européen sur le revenu"
+      ],
+      "a": 1,
+      "e": "Accord politique sur l'euro numérique, avec l'obligation pour les commerces de continuer à accepter les espèces.",
+      "id": "actu-2026-12-07-15"
+    },
+    {
+      "c": "Actu",
+      "d": 1,
+      "q": "Selon l'Insee, quelle a été l'inflation en France sur un an en novembre 2026 ?",
+      "o": [
+        "1,2 %",
+        "2,8 %",
+        "4,5 %",
+        "6,1 %"
+      ],
+      "a": 1,
+      "e": "2,8 %, après 3,4 % en octobre. L'estimation provisoire (2,9 %) a été revue en baisse.",
+      "id": "actu-2026-12-07-16"
+    },
+    {
+      "c": "Actu",
+      "d": 3,
+      "t": "vf",
+      "q": "En novembre 2026, le prix du gaz a augmenté de plus de 30 % sur un an en France.",
+      "a": true,
+      "e": "Vrai : +31,4 % sur un an selon l'Insee, alors que l'inflation globale ralentissait.",
+      "id": "actu-2026-12-07-17"
+    },
+    {
+      "c": "Actu",
+      "d": 2,
+      "q": "Le 11 décembre 2026, combien de voix fallait-il pour faire tomber le gouvernement Lecornu par une motion de censure ?",
+      "o": [
+        "150",
+        "200",
+        "289",
+        "350"
+      ],
+      "a": 2,
+      "e": "289 voix, la majorité absolue de l'Assemblée. Les deux motions sur le budget de la Sécu ont obtenu 125 et 172 voix.",
+      "id": "actu-2026-12-07-18"
+    },
+    {
+      "c": "Actu",
+      "d": 2,
+      "q": "Lundi 7 décembre, Sébastien Lecornu a annoncé des mesures pour les lycéens et étudiants. Laquelle en fait partie ?",
+      "o": [
+        "La suppression du bac",
+        "100 000 boursiers supplémentaires dès la rentrée 2027",
+        "La gratuité des transports",
+        "La fin de Parcoursup dès janvier"
+      ],
+      "a": 1,
+      "e": "Parmi les annonces : 100 000 boursiers de plus, 60 000 places supplémentaires dans le supérieur et des classes de seconde plafonnées à 28 élèves.",
+      "id": "actu-2026-12-07-19"
+    },
+    {
+      "c": "Actu",
+      "d": 2,
+      "q": "Le 11 décembre 2026, le Sénat américain a voté un budget provisoire pour éviter une paralysie de l'État fédéral. Jusqu'à quand ?",
+      "o": [
+        "Le 31 décembre 2026",
+        "Le 19 mars 2027",
+        "Le 4 juillet 2027",
+        "Fin 2028"
+      ],
+      "a": 1,
+      "e": "Le texte finance l'État fédéral à peu près au même niveau jusqu'au 19 mars 2027, évitant un « shutdown ».",
+      "id": "actu-2026-12-07-20"
+    },
+    {
+      "c": "Actu",
+      "d": 1,
       "q": "Le 30 novembre 2026, quelle juridiction a condamné Nicolas Sarkozy dans l'affaire du financement libyen ?",
       "a": 1,
       "e": "La cour d'appel de Paris a confirmé la peine de 5 ans de prison prononcée en 2025.",
@@ -3046,261 +4023,6 @@
         "Une semaine",
         "Quelques mois à plus d'un an"
       ]
-    },
-    {
-      "c": "Actu",
-      "d": 1,
-      "q": "Le 26 novembre 2026, les 27 dirigeants européens se sont réunis à Bruxelles pour parler de quoi ?",
-      "o": [
-        "Du budget de l'UE pour 2028-2034",
-        "De l'entrée de la Turquie dans l'UE",
-        "D'une monnaie commune pour l'armée",
-        "Du changement d'heure"
-      ],
-      "a": 0,
-      "e": "Du cadre financier pluriannuel 2028-2034, le budget de l'UE sur 7 ans.",
-      "id": "actu-2026-11-23-1"
-    },
-    {
-      "c": "Actu",
-      "t": "vf",
-      "d": 1,
-      "q": "Le sommet européen du 26 novembre 2026 s'est conclu par un accord sur le budget 2028-2034.",
-      "a": false,
-      "e": "Faux : pas d'accord. Les discussions reprennent en décembre.",
-      "id": "actu-2026-11-23-2"
-    },
-    {
-      "c": "Actu",
-      "d": 2,
-      "q": "Quel montant environ le compromis d'António Costa prévoit-il pour le budget européen 2028-2034 ?",
-      "o": [
-        "178 milliards d'euros",
-        "780 milliards d'euros",
-        "1 780 milliards d'euros",
-        "17 800 milliards d'euros"
-      ],
-      "a": 2,
-      "e": "Environ 1 780 milliards d'euros, soit 204 milliards de moins que la proposition de la Commission.",
-      "id": "actu-2026-11-23-3"
-    },
-    {
-      "c": "Actu",
-      "d": 2,
-      "q": "Quelle règle de vote s'applique aux 27 pour adopter le budget européen sur 7 ans ?",
-      "o": [
-        "La majorité simple",
-        "La majorité des deux tiers",
-        "L'unanimité",
-        "Le tirage au sort"
-      ],
-      "a": 2,
-      "e": "L'unanimité : un seul pays peut tout bloquer.",
-      "id": "actu-2026-11-23-4"
-    },
-    {
-      "c": "Actu",
-      "d": 2,
-      "q": "Lequel de ces pays faisait partie des « frugaux » cette semaine ?",
-      "o": [
-        "L'Italie",
-        "La Pologne",
-        "Les Pays-Bas",
-        "L'Espagne"
-      ],
-      "a": 2,
-      "e": "Les Pays-Bas, avec l'Allemagne, l'Autriche, la Belgique, le Danemark, la Finlande et la Suède.",
-      "id": "actu-2026-11-23-5"
-    },
-    {
-      "c": "Actu",
-      "d": 3,
-      "q": "Combien de pays forment le groupe des « amis de la cohésion » ?",
-      "o": [
-        "7",
-        "12",
-        "17",
-        "24"
-      ],
-      "a": 2,
-      "e": "17 pays, surtout de l'Est et du Sud de l'Europe.",
-      "id": "actu-2026-11-23-6"
-    },
-    {
-      "c": "Actu",
-      "t": "vf",
-      "d": 2,
-      "q": "Emmanuel Macron a fixé au 31 décembre 2026 la limite pour conclure l'accord sur le budget européen.",
-      "a": true,
-      "e": "Vrai : il a parlé de « limite absolue », en raison de la présidentielle de 2027.",
-      "id": "actu-2026-11-23-7"
-    },
-    {
-      "c": "Actu",
-      "d": 2,
-      "q": "Combien d'États soutiennent le prêt européen à l'Ukraine pour 2027, selon António Costa ?",
-      "o": [
-        "12",
-        "20",
-        "24",
-        "27"
-      ],
-      "a": 2,
-      "e": "24 États. La Hongrie, la Slovaquie et la Tchéquie ne participent pas.",
-      "id": "actu-2026-11-23-8"
-    },
-    {
-      "c": "Actu",
-      "d": 2,
-      "q": "Jusqu'à quel montant porte le prêt proposé à l'Ukraine pour 2027 ?",
-      "o": [
-        "15 milliards d'euros",
-        "45 milliards d'euros",
-        "90 milliards d'euros",
-        "200 milliards d'euros"
-      ],
-      "a": 1,
-      "e": "Jusqu'à 45 milliards d'euros, financés par un emprunt.",
-      "id": "actu-2026-11-23-9"
-    },
-    {
-      "c": "Actu",
-      "d": 3,
-      "q": "Quelle nouvelle taxe le compromis de Costa propose-t-il pour financer l'UE ?",
-      "o": [
-        "Une taxe sur les services numériques",
-        "Une taxe sur les billets de train",
-        "Une taxe sur l'épargne",
-        "Une taxe sur le pain"
-      ],
-      "a": 0,
-      "e": "Une taxe sur les services numériques de certaines grandes entreprises. L'Irlande s'y oppose.",
-      "id": "actu-2026-11-23-10"
-    },
-    {
-      "c": "Actu",
-      "d": 2,
-      "q": "Qui est le grand favori pour succéder à Christine Lagarde à la tête de la Banque centrale européenne ?",
-      "o": [
-        "Klaas Knot",
-        "Pablo Hernández de Cos",
-        "Mario Draghi",
-        "François Villeroy de Galhau"
-      ],
-      "a": 1,
-      "e": "L'Espagnol Pablo Hernández de Cos, ancien gouverneur de la Banque d'Espagne. Décision finale attendue en décembre.",
-      "id": "actu-2026-11-23-11"
-    },
-    {
-      "c": "Actu",
-      "t": "vf",
-      "d": 2,
-      "q": "Christine Lagarde quittera la présidence de la BCE avant la fin prévue de son mandat.",
-      "a": true,
-      "e": "Vrai : elle part le 7 février 2027, alors que son mandat courait jusqu'au 31 octobre 2027.",
-      "id": "actu-2026-11-23-12"
-    },
-    {
-      "c": "Actu",
-      "d": 2,
-      "q": "Selon l'estimation provisoire de l'Insee, quelle a été l'inflation en France sur un an en novembre 2026 ?",
-      "o": [
-        "0,9 %",
-        "2,9 %",
-        "4,9 %",
-        "6,9 %"
-      ],
-      "a": 1,
-      "e": "2,9 %, après 3,4 % en octobre. Les chiffres définitifs sont attendus le 11 décembre.",
-      "id": "actu-2026-11-23-13"
-    },
-    {
-      "c": "Actu",
-      "d": 3,
-      "q": "Comment a évolué le PIB de la France au 3e trimestre 2026, selon l'Insee ?",
-      "o": [
-        "+0,5 %",
-        "+0,2 %",
-        "0 %",
-        "-0,2 %"
-      ],
-      "a": 3,
-      "e": "-0,2 %, contre -0,1 % en première estimation. Les exportations ont reculé de 1,6 %.",
-      "id": "actu-2026-11-23-14"
-    },
-    {
-      "c": "Actu",
-      "t": "vf",
-      "d": 2,
-      "q": "En novembre 2026, les prix de l'énergie en France restaient nettement plus élevés qu'un an plus tôt.",
-      "a": true,
-      "e": "Vrai : environ +19 % sur un an, même si la hausse ralentit (après +24 % en octobre).",
-      "id": "actu-2026-11-23-15"
-    },
-    {
-      "c": "Actu",
-      "d": 1,
-      "q": "Quel maire a été réélu cette semaine à la présidence de l'Association des maires de France ?",
-      "o": [
-        "Anne Hidalgo",
-        "David Lisnard",
-        "Philippe Laurent",
-        "Benoît Payan"
-      ],
-      "a": 1,
-      "e": "David Lisnard, maire de Cannes, face à Philippe Laurent, maire de Sceaux. Il est aussi candidat à la présidentielle.",
-      "id": "actu-2026-11-23-16"
-    },
-    {
-      "c": "Actu",
-      "d": 2,
-      "q": "Où se tenait le 108e Congrès des maires de France ?",
-      "o": [
-        "À Lyon",
-        "À Marseille",
-        "À Paris",
-        "À Strasbourg"
-      ],
-      "a": 2,
-      "e": "À Paris, porte de Versailles, du 24 au 26 novembre 2026.",
-      "id": "actu-2026-11-23-17"
-    },
-    {
-      "c": "Actu",
-      "d": 2,
-      "q": "Quel pays organise des élections législatives anticipées le dimanche 29 novembre 2026 ?",
-      "o": [
-        "L'Italie",
-        "Le Portugal",
-        "L'Espagne",
-        "La Belgique"
-      ],
-      "a": 2,
-      "e": "L'Espagne. Le socialiste Pedro Sánchez y affronte notamment Alberto Núñez Feijóo (Parti populaire).",
-      "id": "actu-2026-11-23-18"
-    },
-    {
-      "c": "Actu",
-      "d": 3,
-      "q": "Combien de sièges compte le Congrès des députés espagnol ?",
-      "o": [
-        "150",
-        "350",
-        "577",
-        "630"
-      ],
-      "a": 1,
-      "e": "350 sièges. À titre de comparaison, l'Assemblée nationale française en compte 577.",
-      "id": "actu-2026-11-23-19"
-    },
-    {
-      "c": "Actu",
-      "t": "vf",
-      "d": 1,
-      "q": "Le budget 2027 de la France est examiné au Sénat après avoir été rejeté par l'Assemblée nationale.",
-      "a": true,
-      "e": "Vrai : le Sénat l'examine jusqu'au 9 décembre, avant une commission mixte paritaire députés-sénateurs.",
-      "id": "actu-2026-11-23-20"
     }
   ]
 }
