@@ -1,6 +1,741 @@
 {
-  "week": "Semaine du 7 décembre 2026",
+  "week": "Semaine du 14 décembre 2026",
   "formations": [
+    {
+      "id": "actu-2026-12-14",
+      "cat": "Actu de la semaine",
+      "level": "Débutante",
+      "title": "La BCE remonte ses taux : ce que ça change pour toi",
+      "sub": "Crédit, Livret A, courses : pourquoi la Banque centrale européenne a relevé ses taux pour la 3e fois en 2026.",
+      "lessons": [
+        {
+          "title": "Ce qui s'est passé le 17 décembre",
+          "cards": [
+            {
+              "t": "txt",
+              "k": "Bienvenue",
+              "h": "La BCE serre la vis… encore",
+              "b": "Jeudi **17 décembre 2026**, la **Banque centrale européenne** (BCE) a annoncé qu'elle **relevait ses taux d'intérêt de 0,25 point**.\n\nC'est la **troisième hausse de l'année** : il y en avait déjà eu une en **juin**, puis une en **septembre**.\n\nTu te dis peut-être : « Les taux de la BCE, ça ne me concerne pas. » En fait si ! Ils jouent sur le prix de ton crédit, sur ce que rapporte ton épargne et sur le prix de tes courses. On va tout reprendre depuis le début, tranquillement.",
+              "tip": "Cette formation explique les faits et les arguments de chacun, sans te dire quoi penser.",
+              "more": [
+                "BCE – Décisions de politique monétaire du 17 décembre 2026",
+                "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.fr.html"
+              ]
+            },
+            {
+              "t": "txt",
+              "k": "Les chiffres",
+              "h": "Trois taux, une seule décision",
+              "b": "La BCE a en fait **trois taux directeurs**, qui ont tous monté de 0,25 point :\n\n• le **taux de dépôt** : **2,75 %** (contre 2,50 %)\n• le taux de **refinancement** : **2,90 %** (contre 2,65 %)\n• le taux de **prêt marginal** : **3,15 %** (contre 2,90 %)\n\nCelui qu'on suit le plus, c'est le **taux de dépôt** : c'est ce que touchent les banques quand elles placent leur argent à la BCE.",
+              "tip": "Quand un journal parle « du » taux de la BCE, il parle presque toujours du taux de dépôt.",
+              "more": [
+                "Économie Matin – La BCE relève ses taux à 2,75 %",
+                "https://www.economiematin.fr/bce-hausse-taux-directeurs-inflation-credit-2027"
+              ]
+            },
+            {
+              "t": "qcm",
+              "q": "De combien la BCE a-t-elle relevé ses taux le 17 décembre 2026 ?",
+              "o": [
+                "0,1 point",
+                "0,25 point",
+                "0,5 point",
+                "1 point"
+              ],
+              "a": 1,
+              "e": "La hausse est de **0,25 point** (on dit aussi « 25 points de base »), comme en juin et en septembre."
+            },
+            {
+              "t": "txt",
+              "k": "Vocabulaire",
+              "h": "C'est quoi, un « point de base » ?",
+              "b": "Dans les médias, tu liras souvent : « la BCE relève ses taux de **25 points de base** ».\n\nUn **point de base**, c'est **0,01 point de pourcentage**. Donc 25 points de base = **0,25 point**. Passer de 2,50 % à 2,75 %, c'est bien +25 points de base.\n\nC'est juste une façon plus précise de parler des petites variations de taux.",
+              "tip": "100 points de base = 1 point de pourcentage."
+            },
+            {
+              "t": "num",
+              "q": "Quel est le nouveau taux de dépôt de la BCE ?",
+              "min": 0,
+              "max": 5,
+              "step": 0.25,
+              "a": 2.75,
+              "tol": 0,
+              "u": "%",
+              "e": "Le taux de dépôt passe de 2,50 % à **2,75 %**."
+            },
+            {
+              "t": "txt",
+              "k": "Pourquoi ?",
+              "h": "L'inflation reste trop forte",
+              "b": "La raison principale : l'**inflation**, c'est-à-dire la hausse des prix.\n\nDans la zone euro, elle était de **3,7 % sur un an en novembre** (après 4 % en octobre). Or l'objectif de la BCE, c'est **2 %**.\n\nLa BCE explique que le **choc énergétique commencé en mars** a duré plus longtemps que prévu. Elle a peur que la hausse des prix de l'énergie se propage à tous les autres prix.",
+              "more": [
+                "ABC Bourse – La BCE relève ses taux pour la troisième fois en 2026",
+                "https://www.abcbourse.com/marches/la-bce-releve-ses-taux-directeurs-pour-la-troisieme-fois-en-2026_707822"
+              ]
+            },
+            {
+              "t": "vf",
+              "q": "La hausse de taux du 17 décembre a pris les marchés financiers totalement par surprise.",
+              "a": false,
+              "e": "Faux. La hausse était **largement anticipée** par les marchés et attendue par les économistes interrogés."
+            },
+            {
+              "t": "txt",
+              "k": "Pas toute seule",
+              "h": "Les États-Unis aussi",
+              "b": "La BCE n'est pas la seule à monter ses taux. Une semaine plus tôt, le **9 décembre**, la **Réserve fédérale américaine** (la Fed) avait elle aussi relevé ses taux de 0,25 point, à une fourchette de **4 % à 4,25 %**.\n\nPartout, les banques centrales font face au même problème : des prix de l'énergie qui tirent l'inflation vers le haut."
+            },
+            {
+              "t": "qcm",
+              "q": "À partir de quand les nouveaux taux de la BCE s'appliquent-ils ?",
+              "o": [
+                "Dès le 17 décembre 2026",
+                "Le 23 décembre 2026",
+                "Le 1er janvier 2027",
+                "Le 1er février 2027"
+              ],
+              "a": 1,
+              "e": "La décision a été annoncée le 17 décembre, mais les nouveaux taux s'appliquent à partir du **23 décembre 2026**."
+            },
+            {
+              "t": "sum",
+              "h": "À retenir",
+              "p": [
+                "Le 17 décembre 2026, la BCE a relevé ses taux de 0,25 point.",
+                "Taux de dépôt : 2,75 %, en vigueur dès le 23 décembre.",
+                "C'est la 3e hausse de 2026 (juin, septembre, décembre).",
+                "Raison : une inflation de 3,7 % en zone euro, loin de l'objectif de 2 %."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "La BCE, mode d'emploi",
+          "cards": [
+            {
+              "t": "txt",
+              "k": "Les bases",
+              "h": "La BCE, c'est qui ?",
+              "b": "La **Banque centrale européenne** est la « banque des banques » de la **zone euro**. Son siège est à **Francfort**, en Allemagne.\n\nElle est responsable de l'euro depuis sa naissance, le **1er janvier 1999**. Elle ne prête pas d'argent aux particuliers comme toi : elle agit sur les banques, qui elles-mêmes te prêtent.\n\nPoint important : elle est **indépendante**. Les gouvernements n'ont pas le droit de lui donner des ordres.",
+              "more": [
+                "Toute l'Europe – Face à la hausse des prix, la BCE relève les taux",
+                "https://www.touteleurope.eu/economie-et-social/face-a-la-hausse-des-prix-la-bce-releve-les-taux-d-interet/"
+              ]
+            },
+            {
+              "t": "txt",
+              "k": "Le terrain de jeu",
+              "h": "21 pays partagent l'euro",
+              "b": "Attention à ne pas confondre **Union européenne** (27 pays) et **zone euro**.\n\nDepuis l'arrivée de la **Bulgarie** le **1er janvier 2026**, la zone euro compte **21 pays**. Ils étaient 11 au départ.\n\nD'autres pays de l'UE, comme la **Suède**, le **Danemark** ou la **Pologne**, gardent leur propre monnaie. Les décisions de la BCE ne les concernent donc pas directement.",
+              "more": [
+                "Banque de France – La Bulgarie rejoint la zone euro",
+                "https://www.banque-france.fr/fr/actualites/la-bulgarie-rejoint-la-zone-euro"
+              ]
+            },
+            {
+              "t": "qcm",
+              "q": "Combien de pays utilisent l'euro depuis le 1er janvier 2026 ?",
+              "o": [
+                "19",
+                "20",
+                "21",
+                "27"
+              ],
+              "a": 2,
+              "e": "**21 pays**, depuis l'arrivée de la Bulgarie. Les 27, c'est le nombre de pays de l'Union européenne."
+            },
+            {
+              "t": "txt",
+              "k": "Sa mission",
+              "h": "Une obsession : 2 %",
+              "b": "La mission principale de la BCE, c'est la **stabilité des prix**. Concrètement, elle vise une inflation d'environ **2 % par an**.\n\nPourquoi pas 0 % ? Parce qu'une inflation légère et prévisible est jugée saine. Et une **baisse générale des prix** (la déflation) peut être dangereuse : les gens repoussent leurs achats en attendant que ce soit moins cher, et l'économie ralentit.\n\nTrop d'inflation, en revanche, grignote ton **pouvoir d'achat**."
+            },
+            {
+              "t": "vf",
+              "q": "Le gouvernement français peut ordonner à la BCE de baisser ses taux.",
+              "a": false,
+              "e": "Faux. La BCE est **indépendante** : aucun gouvernement ne peut lui donner d'instructions. C'est inscrit dans les traités européens."
+            },
+            {
+              "t": "txt",
+              "k": "Qui décide ?",
+              "h": "Le Conseil des gouverneurs",
+              "b": "Les taux sont décidés par le **Conseil des gouverneurs**. Il réunit :\n\n• les **6 membres du directoire** de la BCE, dont sa présidente, **Christine Lagarde** ;\n• les **gouverneurs des banques centrales nationales** des pays de la zone euro, dont celui de la **Banque de France**.\n\nIls se réunissent environ **toutes les six semaines** pour décider des taux.",
+              "tip": "Chaque réunion se termine par un communiqué puis une conférence de presse de la présidente."
+            },
+            {
+              "t": "match",
+              "q": "Associe chaque banque centrale à sa monnaie ou à son pays.",
+              "pairs": [
+                [
+                  "BCE",
+                  "Zone euro"
+                ],
+                [
+                  "Fed",
+                  "États-Unis"
+                ],
+                [
+                  "Banque d'Angleterre",
+                  "Royaume-Uni"
+                ],
+                [
+                  "Banque du Japon",
+                  "Japon"
+                ]
+              ]
+            },
+            {
+              "t": "txt",
+              "k": "Le mécanisme",
+              "h": "Les taux, un thermostat",
+              "b": "Imagine l'économie comme une maison chauffée. Les taux de la BCE sont le **thermostat**.\n\n• Quand les prix « chauffent » trop, la BCE **monte les taux** : emprunter coûte plus cher, on achète et on investit un peu moins, et les prix ralentissent.\n• Quand l'économie « refroidit », elle **baisse les taux** : le crédit est moins cher, on dépense plus, l'activité repart.\n\nLe hic : l'effet n'est pas immédiat. Il faut souvent **plusieurs mois**, voire plus d'un an."
+            },
+            {
+              "t": "order",
+              "q": "Remets dans l'ordre la chaîne de réactions après une hausse des taux.",
+              "items": [
+                "La BCE relève ses taux",
+                "Les banques se financent plus cher",
+                "Les crédits deviennent plus chers pour les ménages et les entreprises",
+                "On emprunte et on dépense un peu moins",
+                "La hausse des prix ralentit"
+              ],
+              "e": "C'est ce qu'on appelle la **transmission** de la politique monétaire : de la BCE jusqu'à ton porte-monnaie."
+            },
+            {
+              "t": "qcm",
+              "q": "Si la BCE veut freiner l'inflation, que fait-elle en général ?",
+              "o": [
+                "Elle baisse ses taux",
+                "Elle relève ses taux",
+                "Elle imprime de nouveaux billets",
+                "Elle bloque les prix dans les magasins"
+              ],
+              "a": 1,
+              "e": "Elle **relève ses taux** pour rendre le crédit plus cher et calmer la demande. Elle n'a pas le pouvoir de fixer les prix dans les magasins."
+            },
+            {
+              "t": "sum",
+              "h": "À retenir",
+              "p": [
+                "La BCE gère l'euro pour 21 pays, depuis Francfort.",
+                "Elle est indépendante des gouvernements.",
+                "Sa mission : une inflation proche de 2 %.",
+                "Monter les taux freine l'inflation, les baisser soutient l'activité.",
+                "Les taux sont décidés par le Conseil des gouverneurs."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "L'inflation et le choc de l'énergie",
+          "cards": [
+            {
+              "t": "txt",
+              "k": "Définition",
+              "h": "L'inflation, concrètement",
+              "b": "L'**inflation**, c'est la **hausse générale et durable des prix**.\n\nQuand on dit que l'inflation est de **3,7 % sur un an**, ça veut dire qu'en moyenne, un panier de courses et de services qui coûtait **100 €** il y a un an coûte maintenant environ **103,70 €**.\n\nCe n'est pas le prix d'un seul produit : c'est une moyenne sur des centaines de produits et services (alimentation, loyers, énergie, transports…)."
+            },
+            {
+              "t": "num",
+              "q": "Avec une inflation de 3,7 % sur un an, combien coûte aujourd'hui un panier qui valait 100 € il y a un an ?",
+              "min": 100,
+              "max": 110,
+              "step": 0.1,
+              "a": 103.7,
+              "tol": 0.1,
+              "u": "€",
+              "e": "100 € + 3,7 % = **103,70 €**."
+            },
+            {
+              "t": "txt",
+              "k": "L'origine",
+              "h": "Une guerre qui fait flamber l'énergie",
+              "b": "Pour comprendre 2026, il faut remonter au **28 février 2026** : ce jour-là, les **États-Unis et Israël** lancent des frappes contre l'**Iran**. C'est le début d'une guerre.\n\nEn **mars**, l'Iran s'en prend aux navires marchands dans le **détroit d'Ormuz**. Le trafic est perturbé et les prix du pétrole s'envolent. Depuis, il y a eu des cessez-le-feu, des reprises de tensions et des blocus.",
+              "more": [
+                "Business Standard – Chronologie de la guerre en Iran",
+                "https://www.business-standard.com/world-news/trump-says-iran-war-is-effectively-over-how-the-conflict-unfolded-126111000144_1.html"
+              ]
+            },
+            {
+              "t": "txt",
+              "k": "La géographie",
+              "h": "Ormuz, le robinet du monde",
+              "b": "Le **détroit d'Ormuz** est un passage maritime étroit entre l'**Iran** et la **péninsule Arabique**. Une énorme partie du pétrole du Golfe passe par là.\n\nSelon l'**Agence internationale de l'énergie** (AIE), les flux de pétrole y sont passés d'environ **20 millions de barils par jour** en février à **3,8 millions** début avril. Le prix du baril de **Brent** a dépassé les **100 dollars**.",
+              "tip": "Un baril, c'est environ 159 litres.",
+              "more": [
+                "Euronews – L'AIE alerte sur un choc historique de l'offre pétrolière",
+                "https://fr.euronews.com/business/2026/04/14/laie-alerte-sur-un-choc-historique-de-loffre-petroliere-la-guerre-iranienne-etouffe-les-ma"
+              ]
+            },
+            {
+              "t": "qcm",
+              "q": "Quel passage maritime est au cœur du choc pétrolier de 2026 ?",
+              "o": [
+                "Le canal de Suez",
+                "Le détroit de Gibraltar",
+                "Le détroit d'Ormuz",
+                "Le canal de Panama"
+              ],
+              "a": 2,
+              "e": "Le **détroit d'Ormuz**, entre l'Iran et la péninsule Arabique, par où transite une grande partie du pétrole du Golfe."
+            },
+            {
+              "t": "txt",
+              "k": "Les chiffres",
+              "h": "L'énergie tire tout vers le haut",
+              "b": "Dans la zone euro, les **prix de l'énergie** ont augmenté de **18,1 % sur un an** en novembre.\n\nEn France, selon l'**Insee**, l'inflation était de **2,9 %** en novembre (contre 3,4 % en octobre). L'énergie y a pris **19,2 %** sur un an, tandis que l'alimentation n'augmentait que de 1,3 %.\n\nBref : ce n'est pas tout qui flambe, c'est surtout l'énergie.",
+              "more": [
+                "Insee – Indice des prix à la consommation, novembre 2026",
+                "https://insee.fr/fr/statistiques/9161375"
+              ]
+            },
+            {
+              "t": "vf",
+              "q": "En novembre 2026, l'inflation en France était plus élevée que la moyenne de la zone euro.",
+              "a": false,
+              "e": "Faux. Elle était de **2,9 %** en France (indice des prix de l'Insee), contre **3,7 %** pour la zone euro."
+            },
+            {
+              "t": "txt",
+              "k": "La vraie peur",
+              "h": "La spirale prix-salaires",
+              "b": "La BCE ne peut rien contre le prix du pétrole. Ce qu'elle redoute, c'est l'**effet boule de neige** :\n\n1. L'énergie coûte plus cher.\n2. Les entreprises augmentent leurs prix pour compenser.\n3. Les salariés demandent des hausses de salaire, ce qui est légitime.\n4. Les entreprises remontent encore leurs prix…\n\nC'est la **spirale prix-salaires**. La BCE veut aussi éviter que tout le monde finisse par **s'attendre** à une inflation durablement forte, car ces attentes peuvent s'auto-réaliser.",
+              "more": [
+                "vie-publique.fr – Zone euro : hausse du principal taux de la BCE",
+                "https://www.vie-publique.fr/en-bref/304518-zone-euro-hausse-du-principal-taux-de-la-bce-25"
+              ]
+            },
+            {
+              "t": "flip",
+              "h": "Le petit lexique de l'inflation",
+              "items": [
+                [
+                  "Inflation",
+                  "Hausse générale et durable des prix"
+                ],
+                [
+                  "Déflation",
+                  "Baisse générale et durable des prix"
+                ],
+                [
+                  "Inflation sous-jacente",
+                  "L'inflation sans l'énergie ni l'alimentation, les prix les plus volatils"
+                ],
+                [
+                  "Spirale prix-salaires",
+                  "Les prix et les salaires se poussent mutuellement vers le haut"
+                ]
+              ]
+            },
+            {
+              "t": "qcm",
+              "q": "Pourquoi la BCE remonte-t-elle ses taux alors qu'elle ne contrôle pas le prix du pétrole ?",
+              "o": [
+                "Pour faire baisser directement le prix de l'essence",
+                "Pour empêcher la hausse de l'énergie de se propager à tous les autres prix",
+                "Pour aider les compagnies pétrolières",
+                "Parce que les gouvernements le lui ont demandé"
+              ],
+              "a": 1,
+              "e": "Elle veut **limiter la contagion** de la hausse de l'énergie au reste des prix et aux salaires, et garder des attentes d'inflation « bien ancrées »."
+            },
+            {
+              "t": "sum",
+              "h": "À retenir",
+              "p": [
+                "L'inflation est une hausse générale des prix, mesurée sur un an.",
+                "La guerre en Iran, commencée le 28 février 2026, a fait flamber l'énergie.",
+                "Le détroit d'Ormuz est un passage clé pour le pétrole mondial.",
+                "Zone euro : 3,7 % d'inflation en novembre ; France : 2,9 %.",
+                "La BCE redoute surtout une spirale prix-salaires."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Petite histoire des taux, de 1999 à 2026",
+          "cards": [
+            {
+              "t": "txt",
+              "k": "Les montagnes russes",
+              "h": "Des taux qui bougent beaucoup",
+              "b": "Les taux de la BCE n'ont jamais été figés. En une vingtaine d'années, ils sont passés par des **records**, des **taux négatifs** (oui, sous zéro !) et des remontées brutales.\n\nChaque grand virage correspond à une crise : crise de la zone euro, Covid, guerre en Ukraine, et maintenant guerre en Iran. Faisons le voyage."
+            },
+            {
+              "t": "tl",
+              "h": "Les grandes dates de la BCE",
+              "ev": [
+                [
+                  "1998",
+                  "Création de la BCE à Francfort"
+                ],
+                [
+                  "1er janvier 1999",
+                  "Naissance de l'euro (d'abord pour les banques et les marchés)"
+                ],
+                [
+                  "1er janvier 2002",
+                  "Les billets et pièces en euros arrivent dans nos poches"
+                ],
+                [
+                  "Juin 2014",
+                  "Le taux de dépôt passe sous zéro"
+                ],
+                [
+                  "Juillet 2022",
+                  "Première hausse des taux depuis 11 ans, face à l'inflation"
+                ],
+                [
+                  "Septembre 2023",
+                  "Taux de dépôt record à 4 %"
+                ],
+                [
+                  "Juin 2024",
+                  "Début des baisses de taux"
+                ],
+                [
+                  "Juin 2025",
+                  "Le taux de dépôt revient à 2 %"
+                ],
+                [
+                  "Juin 2026",
+                  "Première hausse depuis 2023 : 2,25 %"
+                ],
+                [
+                  "Septembre 2026",
+                  "Nouvelle hausse : 2,50 %"
+                ],
+                [
+                  "Décembre 2026",
+                  "Troisième hausse de l'année : 2,75 %"
+                ]
+              ]
+            },
+            {
+              "t": "txt",
+              "k": "Bizarre mais vrai",
+              "h": "Les taux négatifs",
+              "b": "De **2014 à 2022**, le taux de dépôt de la BCE a été **négatif** (jusqu'à **-0,50 %**). Concrètement, les banques **payaient** pour laisser leur argent à la BCE !\n\nLe but : les pousser à **prêter** cet argent aux ménages et aux entreprises plutôt que de le garder au chaud, pour relancer une économie européenne alors très faible, avec des prix qui n'augmentaient presque pas.\n\nC'est à cette époque que les crédits immobiliers étaient très bon marché."
+            },
+            {
+              "t": "qcm",
+              "q": "À quel niveau record le taux de dépôt de la BCE est-il monté en septembre 2023 ?",
+              "o": [
+                "2 %",
+                "3 %",
+                "4 %",
+                "6 %"
+              ],
+              "a": 2,
+              "e": "**4 %**, un record depuis la création de l'euro. La BCE luttait alors contre l'inflation née de la guerre en Ukraine."
+            },
+            {
+              "t": "txt",
+              "k": "2022",
+              "h": "Le précédent de la guerre en Ukraine",
+              "b": "Ce qui se passe en 2026 rappelle **2022**. Après l'invasion de l'Ukraine par la Russie, les prix du gaz et du pétrole avaient explosé.\n\nL'inflation dans la zone euro avait atteint plus de **10 %** fin 2022. La BCE avait alors relevé ses taux très vite, jusqu'à 4 % en 2023, avant de les baisser à partir de 2024 quand l'inflation est retombée.\n\nEn 2026, le scénario se répète en plus doux : l'inflation est plus faible et les hausses sont plus petites."
+            },
+            {
+              "t": "vf",
+              "q": "Avant juin 2026, la BCE n'avait plus relevé ses taux depuis 2023.",
+              "a": true,
+              "e": "Vrai. En juin 2026, la BCE a relevé ses taux pour la **première fois en près de trois ans**, la dernière hausse datant de septembre 2023."
+            },
+            {
+              "t": "order",
+              "q": "Remets les présidents de la BCE dans l'ordre chronologique.",
+              "items": [
+                "Wim Duisenberg (Pays-Bas)",
+                "Jean-Claude Trichet (France)",
+                "Mario Draghi (Italie)",
+                "Christine Lagarde (France)"
+              ],
+              "e": "Duisenberg (1998-2003), Trichet (2003-2011), Draghi (2011-2019), puis Lagarde depuis novembre 2019."
+            },
+            {
+              "t": "txt",
+              "k": "La présidente",
+              "h": "Christine Lagarde",
+              "b": "**Christine Lagarde** préside la BCE depuis le **1er novembre 2019**. Avant, elle a été **ministre de l'Économie** en France, puis **directrice générale du Fonds monétaire international** (FMI).\n\nElle va quitter la BCE plus tôt que prévu : sa dernière réunion sur les taux est prévue le **4 février 2027**. On en reparle dans la dernière leçon !",
+              "more": [
+                "Toute l'Europe – Face à la hausse des prix, la BCE relève les taux",
+                "https://www.touteleurope.eu/economie-et-social/face-a-la-hausse-des-prix-la-bce-releve-les-taux-d-interet/"
+              ]
+            },
+            {
+              "t": "qcm",
+              "q": "Quelle institution Christine Lagarde dirigeait-elle avant la BCE ?",
+              "o": [
+                "La Banque de France",
+                "Le Fonds monétaire international (FMI)",
+                "La Commission européenne",
+                "L'OCDE"
+              ],
+              "a": 1,
+              "e": "Elle était à la tête du **FMI** de 2011 à 2019, après avoir été ministre de l'Économie en France."
+            },
+            {
+              "t": "sum",
+              "h": "À retenir",
+              "p": [
+                "L'euro est né en 1999, les billets en 2002.",
+                "De 2014 à 2022, le taux de dépôt était négatif.",
+                "Record en 2023 : 4 %, après le choc de la guerre en Ukraine.",
+                "Baisses en 2024-2025, puis trois hausses en 2026.",
+                "Christine Lagarde préside la BCE depuis 2019."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ce que ça change pour toi",
+          "cards": [
+            {
+              "t": "txt",
+              "k": "Trois portes",
+              "h": "Comment la BCE entre chez toi",
+              "b": "Les décisions de Francfort arrivent dans ta vie par **trois portes** :\n\n1. **Le crédit** : emprunter coûte plus ou moins cher.\n2. **L'épargne** : tes livrets rapportent plus ou moins.\n3. **Les prix** : c'est le but final, que tes courses augmentent moins vite.\n\nEt en bonus, la **Bourse** réagit aussi. On passe tout ça en revue."
+            },
+            {
+              "t": "txt",
+              "k": "Porte n°1",
+              "h": "Le crédit immobilier",
+              "b": "Selon l'Observatoire **Crédit Logement**, le taux moyen des crédits immobiliers était de **3,66 %** en novembre 2026, contre **3,48 %** en octobre. Il a pris **0,42 point depuis juin**.\n\nAttention : les taux immobiliers ne suivent pas la BCE automatiquement. Ils dépendent aussi des taux auxquels l'**État** emprunte et de la stratégie des banques. Mais la tendance est clairement à la hausse.",
+              "more": [
+                "MySweetImmo – Le taux moyen grimpe à 3,66 % en novembre (Crédit Logement)",
+                "https://www.mysweetimmo.com/2026/12/05/taux-de-credit-immobilier-le-taux-moyen-grimpe-a-366-en-novembre-selon-credit-logement/"
+              ]
+            },
+            {
+              "t": "num",
+              "q": "Un prêt de 200 000 € sur 20 ans coûte environ 1 160 €/mois à 3,50 %. Combien à 3,75 % (hors assurance) ?",
+              "min": 1000,
+              "max": 1400,
+              "step": 1,
+              "a": 1186,
+              "tol": 15,
+              "u": "€",
+              "e": "Environ **1 186 € par mois**. Soit environ 26 € de plus chaque mois et **plus de 6 200 €** d'intérêts en plus sur 20 ans."
+            },
+            {
+              "t": "vf",
+              "q": "Si tu as déjà signé un crédit immobilier à taux fixe, ta mensualité augmente quand la BCE relève ses taux.",
+              "a": false,
+              "e": "Faux. Avec un **taux fixe**, tes mensualités restent les mêmes jusqu'à la fin. La hausse concerne les **nouveaux** crédits (et les rares crédits à taux variable)."
+            },
+            {
+              "t": "txt",
+              "k": "Porte n°2",
+              "h": "Ton Livret A",
+              "b": "Le **Livret A** rapporte **1,70 %** depuis le **1er août 2026**, et ce jusqu'au **31 janvier 2027**.\n\nSon taux suit une **formule** : la moyenne entre l'**inflation** (hors tabac) et un taux du marché, l'**€STR**, qui suit de près le taux de dépôt de la BCE.\n\nProchaine révision : le **1er février 2027**. La **Banque de France** fait une recommandation mi-janvier, mais c'est le **ministre de l'Économie** qui tranche.",
+              "tip": "La BCE ne fixe pas le Livret A, mais ses hausses de taux pèsent dans la formule.",
+              "more": [
+                "Selectra – Taux BCE et Livret A",
+                "https://selectra.info/finance/actualites/marche/bce-taux-2-50-inflation-durable-livret-a-fevrier"
+              ]
+            },
+            {
+              "t": "qcm",
+              "q": "Qui décide finalement du taux du Livret A ?",
+              "o": [
+                "La BCE",
+                "Le gouverneur de la Banque de France",
+                "Le ministre de l'Économie",
+                "Chaque banque"
+              ],
+              "a": 2,
+              "e": "La Banque de France calcule et recommande, mais c'est le **ministre de l'Économie** qui a le dernier mot."
+            },
+            {
+              "t": "txt",
+              "k": "Astuce de pro",
+              "h": "Le taux « réel »",
+              "b": "Un livret à **1,70 %**, c'est bien… mais si les prix montent de **2,9 %** dans le même temps, ton argent perd en réalité du **pouvoir d'achat**.\n\nLes économistes parlent de **taux réel** :\n**taux réel ≈ taux du placement − inflation**\n\nIci : 1,70 − 2,9 = **environ −1,2 %**. Tu as plus d'euros, mais ils achètent un peu moins de choses.",
+              "tip": "C'est pour ça que l'inflation est parfois appelée « l'impôt invisible » sur l'épargne."
+            },
+            {
+              "t": "qcm",
+              "q": "Ton livret rapporte 1,70 % et l'inflation est de 2,9 %. Quel est ton taux réel approximatif ?",
+              "o": [
+                "+4,6 %",
+                "+1,2 %",
+                "−1,2 %",
+                "0 %"
+              ],
+              "a": 2,
+              "e": "1,70 − 2,9 = **−1,2 %** : ton épargne perd un peu de pouvoir d'achat."
+            },
+            {
+              "t": "txt",
+              "k": "Bonus",
+              "h": "Et la Bourse ?",
+              "b": "En théorie, des taux plus hauts peuvent **freiner la Bourse** : les placements sans risque (livrets, obligations) deviennent plus attirants que les actions, et les entreprises empruntent plus cher.\n\nMais les marchés réagissent surtout aux **surprises**. Comme cette hausse était attendue, le **CAC 40** évoluait même en hausse d'environ **0,9 %** le jour de l'annonce, selon ABC Bourse.",
+              "tip": "Le CAC 40 regroupe 40 grandes entreprises cotées à la Bourse de Paris.",
+              "more": [
+                "ABC Bourse – La BCE relève ses taux pour la troisième fois en 2026",
+                "https://www.abcbourse.com/marches/la-bce-releve-ses-taux-directeurs-pour-la-troisieme-fois-en-2026_707822"
+              ]
+            },
+            {
+              "t": "match",
+              "q": "Associe chaque situation à l'effet de la hausse des taux.",
+              "pairs": [
+                [
+                  "Je veux emprunter pour un appartement",
+                  "Mon crédit risque de coûter plus cher"
+                ],
+                [
+                  "J'ai un crédit à taux fixe déjà signé",
+                  "Rien ne change pour moi"
+                ],
+                [
+                  "J'ai un Livret A",
+                  "Son taux sera revu le 1er février 2027"
+                ],
+                [
+                  "Je fais mes courses",
+                  "Le but : des prix qui montent moins vite"
+                ]
+              ]
+            },
+            {
+              "t": "sum",
+              "h": "À retenir",
+              "p": [
+                "Taux moyen des crédits immobiliers : 3,66 % en novembre 2026.",
+                "Les crédits à taux fixe déjà signés ne bougent pas.",
+                "Livret A : 1,70 % jusqu'au 31 janvier 2027, révision le 1er février.",
+                "Taux réel = taux du placement moins l'inflation.",
+                "La Bourse réagit surtout aux surprises."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Et maintenant ? Ce qui peut se passer",
+          "cards": [
+            {
+              "t": "txt",
+              "k": "Changement de capitaine",
+              "h": "Pablo Hernández de Cos arrive",
+              "b": "La BCE va changer de président. Le **16 décembre 2026**, les dirigeants européens ont donné leur **feu vert définitif** à l'Espagnol **Pablo Hernández de Cos**, 55 ans.\n\nAncien gouverneur de la **Banque d'Espagne**, il dirige aujourd'hui la **Banque des règlements internationaux** (la « banque des banques centrales »). Il sera le **premier Espagnol** à ce poste.\n\nIl prendra ses fonctions le **8 février 2027**, pour un mandat de **8 ans non renouvelable**.",
+              "more": [
+                "RTP – Hernández de Cos nommé président de la BCE",
+                "https://rtp.pt/noticias/mundo/hernandez-de-cos-nomeado-presidente-do-bce-apos-aval-final-de-lideres-europeus_n1786004"
+              ]
+            },
+            {
+              "t": "txt",
+              "k": "Le départ",
+              "h": "Lagarde part en avance",
+              "b": "Le mandat de **Christine Lagarde** devait se terminer en **octobre 2027**. Elle part donc plusieurs mois avant la fin.\n\nLa réunion du 17 décembre était son **avant-dernière** : elle présidera une ultime réunion sur les taux le **4 février 2027**.\n\nSelon plusieurs médias, elle doit ensuite rejoindre le **Forum économique mondial**, l'organisation qui réunit chaque année dirigeants et patrons à Davos, en Suisse.",
+              "more": [
+                "Al Jazeera – Un économiste espagnol va prendre la tête de la BCE",
+                "https://www.aljazeera.com/news/2026/11/26/spanish-economist-to-become-new-european-central-bank-chief"
+              ]
+            },
+            {
+              "t": "qcm",
+              "q": "Qui succédera à Christine Lagarde à la tête de la BCE en février 2027 ?",
+              "o": [
+                "Mario Draghi",
+                "Pablo Hernández de Cos",
+                "Isabel Schnabel",
+                "Philip Lane"
+              ],
+              "a": 1,
+              "e": "L'Espagnol **Pablo Hernández de Cos**, à partir du 8 février 2027."
+            },
+            {
+              "t": "txt",
+              "k": "Les prévisions",
+              "h": "Ce que prévoit la BCE",
+              "b": "Avec sa décision, la BCE a publié ses **prévisions** :\n\n• **Inflation** : 3,1 % en 2026 et en 2027, 2,3 % en 2028, puis **2,0 % en 2029**.\n• **Croissance** : 1,1 % en 2026, puis 1,4 % par an de 2027 à 2029.\n\nAutrement dit : la BCE pense que l'inflation va rester au-dessus de son objectif encore longtemps. Elle a d'ailleurs relevé ses prévisions par rapport à septembre.",
+              "more": [
+                "BCE – Décisions de politique monétaire du 17 décembre 2026",
+                "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.fr.html"
+              ]
+            },
+            {
+              "t": "num",
+              "q": "Selon ses prévisions de décembre, en quelle année la BCE voit-elle l'inflation revenir à 2 % ?",
+              "min": 2026,
+              "max": 2032,
+              "step": 1,
+              "a": 2029,
+              "tol": 0,
+              "u": "",
+              "e": "En **2029**. Avant ça, elle prévoit 3,1 % en 2026 et 2027, puis 2,3 % en 2028."
+            },
+            {
+              "t": "txt",
+              "k": "Le débat",
+              "h": "Fallait-il monter les taux ?",
+              "b": "Tout le monde n'est pas d'accord, et c'est normal.\n\n**Ceux qui soutiennent la hausse** expliquent qu'il faut agir **avant** que l'inflation s'installe dans les salaires et les services, pour protéger le pouvoir d'achat sur la durée et garder la confiance dans l'euro.\n\n**Ceux qui la critiquent** rappellent que l'inflation vient surtout de l'**énergie importée**, sur laquelle les taux n'ont pas de prise, et que des crédits plus chers pèsent sur la **croissance**, l'**immobilier** et les finances publiques. Certains économistes, comme Carsten Brzeski de la banque ING, estiment que de nouvelles hausses en 2027 pourraient faire plus de mal que de bien.",
+              "tip": "Dans le jargon, on appelle « faucons » les partisans de taux plus hauts et « colombes » ceux qui préfèrent des taux bas."
+            },
+            {
+              "t": "match",
+              "q": "Associe chaque mot du jargon à sa définition.",
+              "pairs": [
+                [
+                  "Faucon",
+                  "Plutôt favorable à des taux plus élevés contre l'inflation"
+                ],
+                [
+                  "Colombe",
+                  "Plutôt favorable à des taux bas pour soutenir l'activité"
+                ],
+                [
+                  "Conseil des gouverneurs",
+                  "L'organe qui décide des taux de la BCE"
+                ],
+                [
+                  "Taux directeur",
+                  "Taux fixé par la banque centrale qui guide tous les autres"
+                ]
+              ]
+            },
+            {
+              "t": "txt",
+              "k": "Les scénarios",
+              "h": "Et en 2027 ?",
+              "b": "La BCE ne s'engage sur **aucune trajectoire** : elle décidera réunion par réunion.\n\nDans un sondage de **Reuters** auprès de **73 économistes**, **38** s'attendent à une nouvelle hausse de 0,25 point dès le **début 2027**, ce qui porterait le taux de dépôt à **3 %**. D'autres imaginent au contraire des **baisses** plus tard dans l'année.\n\nLe facteur clé : le **prix de l'énergie**, donc l'évolution de la situation au **Moyen-Orient**.",
+              "more": [
+                "ABC Bourse – La BCE relève ses taux pour la troisième fois en 2026",
+                "https://www.abcbourse.com/marches/la-bce-releve-ses-taux-directeurs-pour-la-troisieme-fois-en-2026_707822"
+              ]
+            },
+            {
+              "t": "vf",
+              "q": "La BCE s'est engagée à relever encore ses taux début 2027.",
+              "a": false,
+              "e": "Faux. La BCE dit qu'elle décidera **en fonction des données**, sans s'engager à l'avance sur un niveau de taux."
+            },
+            {
+              "t": "txt",
+              "k": "Ton agenda",
+              "h": "Les dates à surveiller",
+              "b": "Pour suivre l'histoire comme une pro :\n\n• **23 décembre 2026** : les nouveaux taux entrent en vigueur.\n• **Mi-janvier 2027** : recommandation de la Banque de France sur le Livret A.\n• **1er février 2027** : nouveau taux du Livret A.\n• **4 février 2027** : dernière réunion de Christine Lagarde.\n• **8 février 2027** : Pablo Hernández de Cos prend la présidence.\n\nTu sais maintenant lire une décision de la BCE. Bravo !",
+              "tip": "Cette formation t'explique les mécanismes : elle ne remplace pas un conseil personnalisé pour un crédit ou un placement."
+            },
+            {
+              "t": "sum",
+              "h": "À retenir",
+              "p": [
+                "Pablo Hernández de Cos présidera la BCE à partir du 8 février 2027.",
+                "La BCE prévoit un retour à 2 % d'inflation en 2029.",
+                "Le débat oppose la lutte contre l'inflation au soutien de la croissance.",
+                "La suite dépendra surtout des prix de l'énergie.",
+                "Rendez-vous le 1er février 2027 pour le Livret A."
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "actu-2026-12-07",
       "cat": "Actu de la semaine",
@@ -3507,6 +4242,261 @@
     {
       "c": "Actu",
       "d": 1,
+      "q": "Qu'a décidé la Banque centrale européenne le 17 décembre 2026 ?",
+      "o": [
+        "Baisser ses taux",
+        "Garder ses taux inchangés",
+        "Relever ses taux de 0,25 point",
+        "Relever ses taux de 1 point"
+      ],
+      "a": 2,
+      "e": "La BCE a relevé ses trois taux directeurs de 0,25 point pour freiner l'inflation.",
+      "id": "actu-2026-12-14-1"
+    },
+    {
+      "c": "Actu",
+      "d": 2,
+      "q": "À combien est passé le taux de dépôt de la BCE ?",
+      "o": [
+        "2,25 %",
+        "2,50 %",
+        "2,75 %",
+        "3,15 %"
+      ],
+      "a": 2,
+      "e": "Il passe de 2,50 % à 2,75 %, à partir du 23 décembre 2026.",
+      "id": "actu-2026-12-14-2"
+    },
+    {
+      "c": "Actu",
+      "d": 2,
+      "q": "Combien de fois la BCE a-t-elle relevé ses taux en 2026 ?",
+      "o": [
+        "Une fois",
+        "Deux fois",
+        "Trois fois",
+        "Quatre fois"
+      ],
+      "a": 2,
+      "e": "Trois fois : en juin, en septembre et en décembre.",
+      "id": "actu-2026-12-14-3"
+    },
+    {
+      "c": "Actu",
+      "t": "vf",
+      "d": 2,
+      "q": "Les nouveaux taux de la BCE s'appliquent à partir du 23 décembre 2026.",
+      "a": true,
+      "e": "La décision a été annoncée le 17 décembre, pour une entrée en vigueur le 23 décembre.",
+      "id": "actu-2026-12-14-4"
+    },
+    {
+      "c": "Actu",
+      "d": 1,
+      "q": "Quel niveau d'inflation la BCE vise-t-elle ?",
+      "o": [
+        "0 %",
+        "Environ 2 %",
+        "Environ 5 %",
+        "Elle n'a pas d'objectif"
+      ],
+      "a": 1,
+      "e": "Sa mission est la stabilité des prix, définie comme une inflation d'environ 2 %.",
+      "id": "actu-2026-12-14-5"
+    },
+    {
+      "c": "Actu",
+      "d": 2,
+      "q": "Selon ses prévisions de décembre, en quelle année la BCE voit-elle l'inflation revenir à 2 % ?",
+      "o": [
+        "2026",
+        "2027",
+        "2028",
+        "2029"
+      ],
+      "a": 3,
+      "e": "La BCE prévoit 3,1 % en 2026 et 2027, 2,3 % en 2028 et 2,0 % en 2029.",
+      "id": "actu-2026-12-14-6"
+    },
+    {
+      "c": "Actu",
+      "t": "vf",
+      "d": 1,
+      "q": "Depuis l'arrivée de la Bulgarie le 1er janvier 2026, la zone euro compte 21 pays.",
+      "a": true,
+      "e": "La zone euro est passée de 11 pays fondateurs à 21 pays.",
+      "id": "actu-2026-12-14-7"
+    },
+    {
+      "c": "Actu",
+      "d": 2,
+      "q": "Quel événement est à l'origine du choc énergétique de 2026 ?",
+      "o": [
+        "La guerre en Iran, commencée fin février",
+        "Une grève mondiale des raffineries",
+        "La fermeture du canal de Panama",
+        "Un hiver exceptionnellement froid"
+      ],
+      "a": 0,
+      "e": "Les frappes américaines et israéliennes contre l'Iran, le 28 février 2026, ont déclenché une guerre qui a perturbé le détroit d'Ormuz.",
+      "id": "actu-2026-12-14-8"
+    },
+    {
+      "c": "Actu",
+      "d": 3,
+      "q": "Quelle institution a donné son feu vert définitif, le 16 décembre, à la nomination de Pablo Hernández de Cos à la tête de la BCE ?",
+      "o": [
+        "Le Parlement espagnol",
+        "Le Conseil européen (les dirigeants des pays de l'UE)",
+        "La Cour de justice de l'UE",
+        "Le FMI"
+      ],
+      "a": 1,
+      "e": "Ce sont les dirigeants européens, réunis en Conseil européen, qui l'ont nommé. Il prendra ses fonctions le 8 février 2027.",
+      "id": "actu-2026-12-14-9"
+    },
+    {
+      "c": "Actu",
+      "d": 2,
+      "q": "Quel est le taux du Livret A jusqu'au 31 janvier 2027 ?",
+      "o": [
+        "1 %",
+        "1,70 %",
+        "2,40 %",
+        "3 %"
+      ],
+      "a": 1,
+      "e": "Le Livret A rapporte 1,70 % depuis le 1er août 2026. Prochaine révision le 1er février 2027.",
+      "id": "actu-2026-12-14-10"
+    },
+    {
+      "c": "Actu",
+      "d": 3,
+      "q": "Selon Crédit Logement, quel était le taux moyen des crédits immobiliers en novembre 2026 ?",
+      "o": [
+        "2,66 %",
+        "3,12 %",
+        "3,66 %",
+        "4,66 %"
+      ],
+      "a": 2,
+      "e": "3,66 %, contre 3,48 % en octobre : une hausse de 0,42 point depuis juin.",
+      "id": "actu-2026-12-14-11"
+    },
+    {
+      "c": "Actu",
+      "d": 1,
+      "q": "Qu'est-il arrivé au budget de l'État pour 2027 le 18 décembre 2026 ?",
+      "o": [
+        "Il a été rejeté par le Sénat",
+        "Il a été définitivement adopté après le rejet des dernières motions de censure",
+        "Il a été annulé par le Conseil constitutionnel",
+        "Le gouvernement l'a retiré"
+      ],
+      "a": 1,
+      "e": "Les budgets de l'État et de la Sécurité sociale ont été définitivement adoptés après le rejet de quatre motions de censure à l'Assemblée.",
+      "id": "actu-2026-12-14-12"
+    },
+    {
+      "c": "Actu",
+      "t": "vf",
+      "d": 3,
+      "q": "Les quatre dernières motions de censure contre les budgets 2027 avaient été déposées par des groupes de gauche.",
+      "a": true,
+      "e": "Elles avaient été déposées par les socialistes, les Insoumis, les Écologistes et les communistes. Aucune n'a été adoptée.",
+      "id": "actu-2026-12-14-13"
+    },
+    {
+      "c": "Actu",
+      "d": 1,
+      "q": "Avec quel pays l'Union européenne a-t-elle signé un accord de libre-échange le 16 décembre 2026 à Bruxelles ?",
+      "o": [
+        "La Chine",
+        "Le Brésil",
+        "L'Inde",
+        "Le Japon"
+      ],
+      "a": 2,
+      "e": "L'UE et l'Inde ont signé un accord de libre-échange, en présence du Premier ministre indien Narendra Modi.",
+      "id": "actu-2026-12-14-14"
+    },
+    {
+      "c": "Actu",
+      "d": 2,
+      "q": "Combien de personnes environ sont concernées par l'accord de libre-échange UE-Inde ?",
+      "o": [
+        "200 millions",
+        "800 millions",
+        "Près de 2 milliards",
+        "5 milliards"
+      ],
+      "a": 2,
+      "e": "L'accord couvre les 27 pays de l'UE et l'Inde, soit près de 2 milliards de personnes.",
+      "id": "actu-2026-12-14-15"
+    },
+    {
+      "c": "Actu",
+      "d": 2,
+      "q": "Quelle fonction occupait Sara Duterte, condamnée par le Sénat philippin le 17 décembre 2026 ?",
+      "o": [
+        "Présidente de la République",
+        "Vice-présidente",
+        "Maire de Manille",
+        "Ministre des Affaires étrangères"
+      ],
+      "a": 1,
+      "e": "La vice-présidente Sara Duterte a été reconnue coupable dans son procès en destitution et démise de ses fonctions.",
+      "id": "actu-2026-12-14-16"
+    },
+    {
+      "c": "Actu",
+      "t": "vf",
+      "d": 3,
+      "q": "Après sa condamnation par le Sénat, Sara Duterte n'a plus le droit d'exercer de fonction publique.",
+      "a": true,
+      "e": "Avec 15 voix pour sa condamnation (14 étaient nécessaires), elle est démise et interdite de toute fonction publique.",
+      "id": "actu-2026-12-14-17"
+    },
+    {
+      "c": "Actu",
+      "t": "vf",
+      "d": 2,
+      "q": "Le 16 décembre 2026, un tir d'artillerie israélien a touché une installation de l'ONU dans le sud de la Syrie, tuant des Casques bleus népalais.",
+      "a": true,
+      "e": "L'armée israélienne a parlé d'un tir accidentel. Le drame relance le débat sur la présence militaire israélienne dans le sud de la Syrie.",
+      "id": "actu-2026-12-14-18"
+    },
+    {
+      "c": "Actu",
+      "d": 3,
+      "q": "Qui décide finalement du nouveau taux du Livret A ?",
+      "o": [
+        "La BCE",
+        "Chaque banque",
+        "Le ministre de l'Économie",
+        "Le Parlement"
+      ],
+      "a": 2,
+      "e": "La Banque de France calcule et recommande un taux, mais c'est le ministre de l'Économie qui tranche.",
+      "id": "actu-2026-12-14-19"
+    },
+    {
+      "c": "Actu",
+      "d": 2,
+      "q": "Quel mouvement a appelé à faire du samedi 19 décembre 2026 un nouvel « acte » de mobilisation contre la vie chère ?",
+      "o": [
+        "Les gilets jaunes",
+        "Les agriculteurs de la FNSEA",
+        "Les taxis",
+        "Les médecins libéraux"
+      ],
+      "a": 0,
+      "e": "La coordination des gilets jaunes, rejointe notamment par des lycéens et le syndicat Solidaires, appelait à manifester le 19 décembre.",
+      "id": "actu-2026-12-14-20"
+    },
+    {
+      "c": "Actu",
+      "d": 1,
       "q": "Le 8 décembre 2026, dans quelle région allemande l'AfD a-t-elle pris la tête du gouvernement ?",
       "o": [
         "La Bavière",
@@ -3763,266 +4753,6 @@
       "a": 1,
       "e": "Le texte finance l'État fédéral à peu près au même niveau jusqu'au 19 mars 2027, évitant un « shutdown ».",
       "id": "actu-2026-12-07-20"
-    },
-    {
-      "c": "Actu",
-      "d": 1,
-      "q": "Le 30 novembre 2026, quelle juridiction a condamné Nicolas Sarkozy dans l'affaire du financement libyen ?",
-      "a": 1,
-      "e": "La cour d'appel de Paris a confirmé la peine de 5 ans de prison prononcée en 2025.",
-      "id": "actu-2026-11-30-1",
-      "o": [
-        "Le Conseil constitutionnel",
-        "La cour d'appel de Paris",
-        "La Cour de justice de l'UE",
-        "Le Conseil d'État"
-      ]
-    },
-    {
-      "c": "Actu",
-      "d": 1,
-      "q": "À combien d'années de prison Nicolas Sarkozy a-t-il été condamné en appel ?",
-      "a": 1,
-      "e": "5 ans de prison pour association de malfaiteurs, comme en première instance.",
-      "id": "actu-2026-11-30-2",
-      "o": [
-        "3 ans",
-        "5 ans",
-        "10 ans",
-        "2 ans"
-      ]
-    },
-    {
-      "c": "Actu",
-      "d": 2,
-      "q": "Nicolas Sarkozy est retourné en prison dès le verdict d'appel du 30 novembre 2026.",
-      "a": false,
-      "e": "Faux : pas de mandat de dépôt, et son pourvoi en cassation suspend la peine de prison.",
-      "id": "actu-2026-11-30-3",
-      "t": "vf"
-    },
-    {
-      "c": "Actu",
-      "d": 2,
-      "q": "Pourquoi la cour n'a-t-elle pas condamné Nicolas Sarkozy pour corruption ?",
-      "a": 2,
-      "e": "Les contreparties auraient été accordées pendant son mandat : l'article 67 de la Constitution le protège.",
-      "id": "actu-2026-11-30-4",
-      "o": [
-        "La Libye a retiré sa plainte",
-        "Les faits étaient prescrits",
-        "Il bénéficie de l'immunité présidentielle pour ces actes",
-        "Les témoins se sont rétractés"
-      ]
-    },
-    {
-      "c": "Actu",
-      "d": 2,
-      "q": "Quel recours la défense de Nicolas Sarkozy a-t-elle annoncé ?",
-      "a": 1,
-      "e": "Le pourvoi en cassation, dernier recours en France, examine seulement l'application du droit.",
-      "id": "actu-2026-11-30-5",
-      "o": [
-        "Une demande de grâce",
-        "Un pourvoi en cassation",
-        "Un référendum",
-        "Une saisine du Sénat"
-      ]
-    },
-    {
-      "c": "Actu",
-      "d": 2,
-      "q": "Nicolas Sarkozy pourra voter à la présidentielle d'avril 2027.",
-      "a": false,
-      "e": "Faux : la privation de ses droits civiques, dont le droit de vote, s'applique immédiatement.",
-      "id": "actu-2026-11-30-6",
-      "t": "vf"
-    },
-    {
-      "c": "Actu",
-      "d": 3,
-      "q": "Qui était Abdallah Senoussi, figure centrale de l'affaire libyenne ?",
-      "a": 3,
-      "e": "Senoussi a été condamné en France à la perpétuité pour l'attentat de 1989 (170 morts).",
-      "id": "actu-2026-11-30-7",
-      "o": [
-        "L'avocat de Nicolas Sarkozy",
-        "Un journaliste de Mediapart",
-        "Un ministre français",
-        "Le beau-frère de Kadhafi, condamné pour l'attentat du DC-10 d'UTA"
-      ]
-    },
-    {
-      "c": "Actu",
-      "d": 2,
-      "q": "Quel ancien ministre a été condamné à 2 ans de prison aménageables sous bracelet électronique ?",
-      "a": 2,
-      "e": "Brice Hortefeux. Claude Guéant a été condamné à 5 ans de prison.",
-      "id": "actu-2026-11-30-8",
-      "o": [
-        "Gérald Darmanin",
-        "Claude Guéant",
-        "Brice Hortefeux",
-        "Éric Woerth"
-      ]
-    },
-    {
-      "c": "Actu",
-      "d": 1,
-      "q": "Selon l'estimation rapide d'Eurostat, quelle a été l'inflation dans la zone euro en novembre 2026 ?",
-      "a": 2,
-      "e": "3,7 % sur un an, contre 4,0 % en octobre : un ralentissement plus fort que prévu.",
-      "id": "actu-2026-11-30-9",
-      "o": [
-        "1,2 %",
-        "2,4 %",
-        "3,7 %",
-        "6,5 %"
-      ]
-    },
-    {
-      "c": "Actu",
-      "d": 2,
-      "q": "En 2026, la Banque centrale européenne a relevé ses taux d'intérêt pour lutter contre l'inflation.",
-      "a": true,
-      "e": "Vrai : la BCE a relevé son taux de dépôt à deux reprises cette année, jusqu'à 2,50 %.",
-      "id": "actu-2026-11-30-10",
-      "t": "vf"
-    },
-    {
-      "c": "Actu",
-      "d": 1,
-      "q": "Quelle revendication était au cœur de la grève des fonctionnaires du 1er décembre 2026 ?",
-      "a": 3,
-      "e": "Le point d'indice sert à calculer le salaire de base des fonctionnaires ; les syndicats réclament sa revalorisation.",
-      "id": "actu-2026-11-30-11",
-      "o": [
-        "La retraite à 60 ans",
-        "La fin du télétravail",
-        "La semaine de 4 jours",
-        "Le dégel du point d'indice"
-      ]
-    },
-    {
-      "c": "Actu",
-      "d": 2,
-      "q": "Quel est l'objectif de déficit public du gouvernement pour 2027 ?",
-      "a": 2,
-      "e": "Le gouvernement vise 5 % du PIB ; après les votes du Sénat, il l'estime à 5,1 %.",
-      "id": "actu-2026-11-30-12",
-      "o": [
-        "0 %",
-        "3 % du PIB",
-        "5 % du PIB",
-        "7 % du PIB"
-      ]
-    },
-    {
-      "c": "Actu",
-      "d": 2,
-      "q": "Le Sénat a rejeté la partie « recettes » du budget 2027 fin novembre.",
-      "a": false,
-      "e": "Faux : le Sénat l'a adoptée (194 voix contre 119), après l'avoir modifiée.",
-      "id": "actu-2026-11-30-13",
-      "t": "vf"
-    },
-    {
-      "c": "Actu",
-      "d": 2,
-      "q": "Quel dispositif pour l'emploi la loi du 30 novembre 2026 a-t-elle rendu permanent ?",
-      "a": 0,
-      "e": "« Territoires zéro chômeur de longue durée » n'est plus une expérimentation : il entre dans le code du travail.",
-      "id": "actu-2026-11-30-14",
-      "o": [
-        "Territoires zéro chômeur de longue durée",
-        "Le service militaire",
-        "Les 35 heures",
-        "Le RSA jeunes"
-      ]
-    },
-    {
-      "c": "Actu",
-      "d": 2,
-      "q": "Combien de pays ont signé à Luxembourg, le 30 novembre, la charte d'une nouvelle banque internationale pour la défense ?",
-      "a": 3,
-      "e": "Neuf pays, dont le Canada, la Belgique et l'Ukraine, ont signé la charte de la Banque pour la défense, la sécurité et la résilience.",
-      "id": "actu-2026-11-30-15",
-      "o": [
-        "27",
-        "50",
-        "2",
-        "9"
-      ]
-    },
-    {
-      "c": "Actu",
-      "d": 2,
-      "q": "En Israël, quel responsable a été chargé de former le nouveau gouvernement après les élections d'octobre ?",
-      "a": 2,
-      "e": "Le président Isaac Herzog a confié cette mission à Gadi Eisenkot plutôt qu'à Benyamin Netanyahou.",
-      "id": "actu-2026-11-30-16",
-      "o": [
-        "Yaïr Lapid",
-        "Benyamin Netanyahou",
-        "Gadi Eisenkot",
-        "Isaac Herzog"
-      ]
-    },
-    {
-      "c": "Actu",
-      "d": 3,
-      "q": "Combien de sièges faut-il pour avoir la majorité à la Knesset, le Parlement israélien ?",
-      "a": 1,
-      "e": "La Knesset compte 120 sièges : la majorité est de 61.",
-      "id": "actu-2026-11-30-17",
-      "o": [
-        "51",
-        "61",
-        "101",
-        "151"
-      ]
-    },
-    {
-      "c": "Actu",
-      "d": 3,
-      "q": "Quel pays africain se dirige vers un régime présidentiel qui renforcerait le pouvoir d'Abiy Ahmed ?",
-      "a": 0,
-      "e": "En Éthiopie, la réforme constitutionnelle ferait du Premier ministre Abiy Ahmed un président exécutif.",
-      "id": "actu-2026-11-30-18",
-      "o": [
-        "L'Éthiopie",
-        "Le Sénégal",
-        "L'Afrique du Sud",
-        "Le Maroc"
-      ]
-    },
-    {
-      "c": "Actu",
-      "d": 2,
-      "q": "Vendredi 4 décembre, quel secteur a entraîné la baisse de Wall Street ?",
-      "a": 3,
-      "e": "Les doutes sur la rentabilité de l'IA ont fait chuter la tech : le Nasdaq a perdu 2,37 %.",
-      "id": "actu-2026-11-30-19",
-      "o": [
-        "Les compagnies aériennes",
-        "Les banques régionales",
-        "L'agriculture",
-        "Les valeurs technologiques liées à l'IA"
-      ]
-    },
-    {
-      "c": "Actu",
-      "d": 1,
-      "q": "En combien de temps la Cour de cassation peut-elle se prononcer sur le pourvoi de Nicolas Sarkozy ?",
-      "a": 3,
-      "e": "La décision peut prendre de quelques mois à plus d'un an ; d'ici là, la peine de prison est suspendue.",
-      "id": "actu-2026-11-30-20",
-      "o": [
-        "Dix ans",
-        "24 heures",
-        "Une semaine",
-        "Quelques mois à plus d'un an"
-      ]
     }
   ]
 }
