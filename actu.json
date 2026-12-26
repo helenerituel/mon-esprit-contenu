@@ -1,6 +1,749 @@
 {
-  "week": "Semaine du 14 décembre 2026",
+  "week": "Semaine du 21 décembre 2026",
   "formations": [
+    {
+      "id": "actu-2026-12-21",
+      "cat": "Actu de la semaine",
+      "level": "Débutante",
+      "title": "Rachat de SFR : la France passe à trois opérateurs ?",
+      "sub": "Bouygues, Free et Orange se partagent SFR pour 20,35 milliards : ce que ça change pour ton forfait.",
+      "lessons": [
+        {
+          "title": "Ce qui s'est passé le 19 décembre",
+          "cards": [
+            {
+              "t": "txt",
+              "k": "Bienvenue",
+              "h": "SFR va disparaître… en trois morceaux",
+              "b": "Samedi **19 décembre 2026**, trois opérateurs téléphoniques, **Bouygues Telecom**, **Free** (groupe Iliad) et **Orange**, ont signé un accord pour **racheter ensemble SFR**, leur concurrent.\n\nSFR, c'est l'un des **quatre grands opérateurs** de téléphone et d'internet en France. Si l'opération va au bout, il n'en restera plus que **trois**.\n\nPeut-être que tu as un forfait SFR ou RED, ou peut-être pas. Dans tous les cas, cette affaire touche le prix de ton téléphone et de ta box. On reprend tout depuis le début, tranquillement.",
+              "tip": "Cette formation explique les faits et les arguments de chacun, sans te dire quoi penser.",
+              "more": [
+                "Reuters (via Euronext) – Le consortium signe l'accord pour racheter SFR",
+                "https://live.euronext.com/en/financial-news/bouygues-led-consortium-signs-2170-billion-deal-buy-sfr-altice-france"
+              ]
+            },
+            {
+              "t": "txt",
+              "k": "Les chiffres",
+              "h": "20,35 milliards d'euros",
+              "b": "Le prix fixé est de **20,35 milliards d'euros**. C'est une **valeur d'entreprise**, c'est-à-dire que ce montant **inclut les dettes** de l'entreprise rachetée.\n\nLe vendeur, c'est **Altice France**, la maison mère de SFR, contrôlée par l'homme d'affaires **Patrick Drahi**.\n\nÀ la signature, les trois acheteurs versent une **avance de 750 millions d'euros**. Le reste viendra plus tard, si les autorités disent oui.",
+              "more": [
+                "JeChange – Rachat de SFR : la vente est signée, ce qui est acquis pour les abonnés",
+                "https://www.jechange.fr/telecom/mobile/news/rachat-sfr-vente-signee-20-milliards-ce-qui-est-acquis-abonnes"
+              ]
+            },
+            {
+              "t": "qcm",
+              "q": "Qui rachète SFR ?",
+              "o": [
+                "Un fonds américain",
+                "Bouygues Telecom, Free et Orange ensemble",
+                "L'État français",
+                "Orange tout seul"
+              ],
+              "a": 1,
+              "e": "Ce sont **trois concurrents de SFR** qui s'associent pour le racheter et se partager ses clients et ses réseaux."
+            },
+            {
+              "t": "txt",
+              "k": "Le partage",
+              "h": "Qui prend quoi ?",
+              "b": "Les trois acheteurs ne paient pas la même part :\n\n• **Bouygues Telecom** : environ **42 %**\n• **Free** : environ **31 %**\n• **Orange** : environ **27 %**\n\nCes pourcentages peuvent encore bouger un peu d'ici la fin de l'opération, selon le nombre de clients que SFR aura encore à ce moment-là.",
+              "tip": "Bouygues Telecom paie la plus grosse part, et récupère notamment SFR Business, la partie qui vend aux entreprises.",
+              "more": [
+                "Journal du Geek – Rachat de SFR : la vente est officiellement signée",
+                "https://www.journaldugeek.com/2026/12/21/rachat-de-sfr-la-vente-est-officiellement-signee-mais-les-abonnes-vont-devoir-patienter"
+              ]
+            },
+            {
+              "t": "num",
+              "q": "Quelle part du prix paie Bouygues Telecom, environ ?",
+              "min": 0,
+              "max": 100,
+              "step": 1,
+              "a": 42,
+              "tol": 2,
+              "u": "%",
+              "e": "Environ **42 %** pour Bouygues Telecom, 31 % pour Free et 27 % pour Orange."
+            },
+            {
+              "t": "txt",
+              "k": "Pas si vite",
+              "h": "Signé… mais pas encore fait",
+              "b": "Attention : **signer** n'est pas **finir**. Aucun client SFR n'a changé d'opérateur le 19 décembre.\n\nL'opération doit encore être **autorisée par les autorités**, surtout l'**Autorité de la concurrence**. Les acheteurs reconnaissent eux-mêmes qu'il n'y a « aucune certitude » que la vente aboutisse.\n\nIls visent une **finalisation d'ici fin 2027**.",
+              "more": [
+                "Journal du Geek – Rachat de SFR : la vente est officiellement signée",
+                "https://www.journaldugeek.com/2026/12/21/rachat-de-sfr-la-vente-est-officiellement-signee-mais-les-abonnes-vont-devoir-patienter"
+              ]
+            },
+            {
+              "t": "vf",
+              "q": "Depuis le 19 décembre, les clients de SFR sont devenus clients d'Orange, de Free ou de Bouygues Telecom.",
+              "a": false,
+              "e": "Faux ! La signature ne transfère **aucun client**. Les contrats SFR restent identiques au moins jusqu'à ce que la vente soit autorisée et réalisée."
+            },
+            {
+              "t": "txt",
+              "k": "Les salariés",
+              "h": "8 000 personnes concernées",
+              "b": "La veille, le **18 décembre**, un **accord** a été signé avec les **syndicats**.\n\nIl concerne environ **8 000 salariés** de SFR. Chacun se voit garantir un emploi : soit il reste chez SFR pendant le transfert des clients, soit on lui propose un **CDI chez un des repreneurs**, avec une protection pouvant aller jusqu'à **24 mois** après la vente.",
+              "more": [
+                "JeChange – Rachat de SFR : la vente est signée, ce qui est acquis pour les abonnés",
+                "https://www.jechange.fr/telecom/mobile/news/rachat-sfr-vente-signee-20-milliards-ce-qui-est-acquis-abonnes"
+              ]
+            },
+            {
+              "t": "match",
+              "q": "Associe chaque chiffre à ce qu'il représente",
+              "pairs": [
+                [
+                  "20,35 milliards €",
+                  "Prix total de SFR (dettes comprises)"
+                ],
+                [
+                  "750 millions €",
+                  "Avance versée à la signature"
+                ],
+                [
+                  "8 000",
+                  "Salariés couverts par l'accord social"
+                ],
+                [
+                  "19 décembre 2026",
+                  "Date de la signature"
+                ]
+              ]
+            },
+            {
+              "t": "sum",
+              "h": "À retenir",
+              "p": [
+                "Le 19 décembre 2026, Bouygues Telecom, Free et Orange ont signé l'accord pour racheter SFR.",
+                "Prix : 20,35 milliards d'euros, dettes comprises (valeur d'entreprise).",
+                "Partage : environ 42 % Bouygues, 31 % Free, 27 % Orange.",
+                "Rien n'est fait tant que les autorités n'ont pas dit oui : objectif fin 2027.",
+                "Un accord garantit un emploi aux 8 000 salariés concernés."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Le marché des télécoms, comment ça marche ?",
+          "cards": [
+            {
+              "t": "txt",
+              "k": "Les bases",
+              "h": "C'est quoi, un opérateur ?",
+              "b": "Un **opérateur télécom**, c'est l'entreprise qui te vend ton **forfait mobile** et/ou ta **box internet**.\n\nEn France, il y a **quatre grands opérateurs** qui possèdent leur propre réseau d'antennes : **Orange**, **SFR**, **Bouygues Telecom** et **Free**.\n\nC'est pour ça qu'on dit que le marché français est à « **quatre opérateurs** ».",
+              "tip": "On dit aussi « opérateur de réseau » : il possède ses antennes et ses câbles."
+            },
+            {
+              "t": "txt",
+              "k": "Les petits",
+              "h": "Et les autres marques ?",
+              "b": "Tu as peut-être entendu parler de **RED by SFR**, **Sosh**, **B&You**, **Prixtel** ou **Syma**.\n\nCertaines sont des **marques à petit prix** des grands opérateurs (RED appartient à SFR, Sosh à Orange…).\n\nD'autres sont des **opérateurs virtuels**, qu'on appelle **MVNO** : ils n'ont **pas d'antennes à eux**. Ils **louent** le réseau d'un grand opérateur et revendent des forfaits sous leur propre nom.",
+              "tip": "MVNO = Mobile Virtual Network Operator, « opérateur de réseau mobile virtuel »."
+            },
+            {
+              "t": "qcm",
+              "q": "Qu'est-ce qu'un MVNO ?",
+              "o": [
+                "Un opérateur qui possède le plus d'antennes",
+                "Un opérateur qui loue le réseau d'un autre",
+                "Une autorité qui contrôle les prix",
+                "Un type de box internet"
+              ],
+              "a": 1,
+              "e": "Un **MVNO** (opérateur virtuel) n'a pas son propre réseau : il loue celui d'un grand opérateur."
+            },
+            {
+              "t": "txt",
+              "k": "Les ondes",
+              "h": "Les fréquences, un trésor invisible",
+              "b": "Pour que ton téléphone capte, l'opérateur a besoin d'antennes, mais aussi de **fréquences** : ce sont des « autoroutes » d'ondes radio dans l'air.\n\nCes fréquences appartiennent à l'**État**, qui les **attribue** aux opérateurs, en général contre paiement.\n\nDans le rachat de SFR, ses **fréquences** et ses **antennes** seront **partagées** entre les trois acheteurs. Ce partage devra être autorisé par l'**Arcep**.",
+              "more": [
+                "Le Portier – Rachat SFR : qui rachète, combien, et quand ?",
+                "https://leportier.io/blog/rachat-sfr-2026"
+              ]
+            },
+            {
+              "t": "flip",
+              "h": "Les gendarmes des télécoms",
+              "items": [
+                [
+                  "Arcep",
+                  "Le régulateur des télécoms : il veille au bon fonctionnement du marché et gère les fréquences."
+                ],
+                [
+                  "Autorité de la concurrence",
+                  "Elle vérifie qu'un rachat ne nuit pas à la concurrence, et donc aux clients."
+                ],
+                [
+                  "Commission européenne",
+                  "Elle peut examiner les très grosses fusions qui concernent l'Europe."
+                ],
+                [
+                  "Altice France",
+                  "Pas un gendarme ! C'est la maison mère de SFR, le vendeur."
+                ]
+              ]
+            },
+            {
+              "t": "txt",
+              "k": "Les chiffres",
+              "h": "Plus de cartes SIM que d'habitants",
+              "b": "Selon l'Arcep, il y avait **85,3 millions de cartes SIM** en service en France fin **septembre 2026** (sans compter celles des objets connectés).\n\nC'est plus que le nombre d'habitants : beaucoup de gens ont un **téléphone pro et un perso**, ou une tablette avec une carte SIM.\n\nC'est donc un marché énorme, que se partagent surtout quatre entreprises.",
+              "more": [
+                "Arcep – Observatoire des services mobiles",
+                "https://www.arcep.fr/cartes-et-donnees/nos-publications-chiffrees/observatoire-services-mobiles/abonnes-mobiles-derniers-chiffres.html"
+              ]
+            },
+            {
+              "t": "num",
+              "q": "Combien de cartes SIM (hors objets connectés) étaient en service en France fin septembre 2026 ? (en millions)",
+              "min": 40,
+              "max": 120,
+              "step": 0.1,
+              "a": 85.3,
+              "tol": 3,
+              "u": "millions",
+              "e": "Selon l'Arcep : **85,3 millions** de cartes SIM fin septembre 2026."
+            },
+            {
+              "t": "vf",
+              "q": "Les fréquences utilisées par les téléphones appartiennent à l'État, qui les attribue aux opérateurs.",
+              "a": true,
+              "e": "Vrai. Les fréquences sont une ressource publique. Leur transfert d'un opérateur à un autre doit être autorisé par l'**Arcep**."
+            },
+            {
+              "t": "match",
+              "q": "Associe chaque marque à son propriétaire actuel",
+              "pairs": [
+                [
+                  "RED by SFR",
+                  "SFR (Altice France)"
+                ],
+                [
+                  "Sosh",
+                  "Orange"
+                ],
+                [
+                  "B&You",
+                  "Bouygues Telecom"
+                ],
+                [
+                  "Free Mobile",
+                  "Iliad"
+                ]
+              ]
+            },
+            {
+              "t": "sum",
+              "h": "À retenir",
+              "p": [
+                "La France compte 4 grands opérateurs avec leur propre réseau : Orange, SFR, Bouygues Telecom et Free.",
+                "Les MVNO louent le réseau des grands et revendent des forfaits.",
+                "Les fréquences appartiennent à l'État ; l'Arcep surveille leur usage.",
+                "L'Autorité de la concurrence vérifie que les rachats ne nuisent pas aux clients.",
+                "85,3 millions de cartes SIM en service fin septembre 2026."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "SFR, une histoire de près de 40 ans",
+          "cards": [
+            {
+              "t": "txt",
+              "k": "Les débuts",
+              "h": "1987 : naissance de SFR",
+              "b": "**SFR** veut dire **Société française du radiotéléphone**. Elle est créée en **novembre 1987** par la Compagnie générale des eaux, qui deviendra plus tard **Vivendi**.\n\nÀ l'époque, le téléphone portable est un objet rare et cher. SFR devient le **deuxième opérateur mobile**, après **France Télécom** (l'ancêtre d'Orange).\n\nPuis arrive **Bouygues Telecom** dans les années 1990 : la France compte alors **trois** opérateurs mobiles.",
+              "more": [
+                "Univers Freebox – SFR, la fin d'une histoire",
+                "https://www.universfreebox.com/article/594737/sfr-la-fin-dune-histoire-truffee-de-succes-et-dechecs-dans-les-telecoms"
+              ]
+            },
+            {
+              "t": "txt",
+              "k": "Le choc",
+              "h": "2012 : Free casse les prix",
+              "b": "Le **10 janvier 2012**, **Free Mobile** arrive avec un **forfait illimité à 19,99 €** par mois, sans engagement, et un **forfait à 2 €**.\n\nC'est un séisme ! À l'époque, les forfaits illimités coûtaient souvent bien plus cher. Les trois autres opérateurs doivent baisser leurs prix, et lancent des marques à petit prix (RED, Sosh, B&You).\n\nSelon l'Arcep, les prix du mobile ont baissé de **plus de 10 %** dès 2012.",
+              "tip": "C'est depuis ce moment que la France a quatre opérateurs mobiles.",
+              "more": [
+                "Journal du Geek (10 janvier 2012) – Les tarifs de Free Mobile",
+                "https://www.journaldugeek.com/2012/01/10/tarif-free-mobile/"
+              ]
+            },
+            {
+              "t": "qcm",
+              "q": "Quel événement de 2012 a fait chuter les prix des forfaits mobiles en France ?",
+              "o": [
+                "La fusion d'Orange et SFR",
+                "L'arrivée de Free Mobile",
+                "Une loi qui plafonne les prix",
+                "La disparition de Bouygues Telecom"
+              ],
+              "a": 1,
+              "e": "Le **10 janvier 2012**, Free Mobile lance son forfait illimité à **19,99 €**. Les concurrents ont dû baisser leurs prix."
+            },
+            {
+              "t": "txt",
+              "k": "Le rachat",
+              "h": "2014 : Patrick Drahi achète SFR",
+              "b": "En **2014**, **Vivendi** vend SFR à **Numericable**, l'entreprise de l'homme d'affaires **Patrick Drahi**. Le groupe deviendra **Altice**.\n\nPour acheter, Patrick Drahi a beaucoup **emprunté**. C'est une méthode courante : on rachète une entreprise avec de la dette, puis on la rembourse grâce aux bénéfices.\n\nSauf que SFR perd ensuite des **centaines de milliers d'abonnés**, mécontents du service, et la dette devient très lourde.",
+              "more": [
+                "Univers Freebox – SFR, la fin d'une histoire",
+                "https://www.universfreebox.com/article/594737/sfr-la-fin-dune-histoire-truffee-de-succes-et-dechecs-dans-les-telecoms"
+              ]
+            },
+            {
+              "t": "txt",
+              "k": "La dette",
+              "h": "2025 : la grande restructuration",
+              "b": "En **2025**, Altice France, qui croule sous une dette d'environ **24 milliards d'euros**, passe un accord avec ses **créanciers** (ceux à qui elle doit de l'argent).\n\nRésultat : la dette est ramenée à environ **15,5 milliards**. En échange, les créanciers récupèrent **45 % du capital** de l'entreprise.\n\nC'était l'une des plus grosses restructurations de dette d'Europe. Elle a ouvert la voie à la **vente de SFR**.",
+              "more": [
+                "Clubic – Altice France valide sa restructuration financière",
+                "https://www.clubic.com/actualite-581545-sfr-tourne-la-page-sa-maison-mere-altice-france-valide-sa-restructuration-financiere.html"
+              ]
+            },
+            {
+              "t": "vf",
+              "q": "Avant sa vente, Altice France avait dû faire effacer une partie de sa dette par ses créanciers.",
+              "a": true,
+              "e": "Vrai. En 2025, sa dette est passée d'environ 24 à 15,5 milliards d'euros, en échange de 45 % du capital pour les créanciers."
+            },
+            {
+              "t": "tl",
+              "h": "SFR en quelques dates",
+              "ev": [
+                [
+                  "1987",
+                  "Création de SFR"
+                ],
+                [
+                  "2012",
+                  "Arrivée de Free Mobile, guerre des prix"
+                ],
+                [
+                  "2014",
+                  "Vivendi vend SFR à Patrick Drahi"
+                ],
+                [
+                  "2025",
+                  "Restructuration de la dette d'Altice France"
+                ],
+                [
+                  "Juin 2026",
+                  "Accord de principe avec Bouygues, Free et Orange"
+                ],
+                [
+                  "19 déc. 2026",
+                  "Signature de l'accord engageant"
+                ]
+              ]
+            },
+            {
+              "t": "txt",
+              "k": "Les négociations",
+              "h": "Une vente en plusieurs étapes",
+              "b": "**Fin 2025**, les trois opérateurs proposent environ **17 milliards** d'euros. Altice refuse : pas assez.\n\nEn **avril 2026**, ils font une nouvelle offre, retenue. Le **6 juin 2026**, un **protocole d'accord** est signé (un accord de principe) à **20,35 milliards**.\n\nEt le **19 décembre**, c'est l'**accord engageant** : cette fois, chacun s'engage vraiment, avec des pénalités si l'opération échoue.",
+              "more": [
+                "Le Portier – Rachat SFR : qui rachète, combien, et quand ?",
+                "https://leportier.io/blog/rachat-sfr-2026"
+              ]
+            },
+            {
+              "t": "order",
+              "q": "Remets les étapes de la vente de SFR dans l'ordre",
+              "items": [
+                "Première offre à environ 17 milliards, refusée",
+                "Nouvelle offre retenue en avril 2026",
+                "Protocole d'accord en juin 2026",
+                "Accord engageant le 19 décembre 2026",
+                "Examen par l'Autorité de la concurrence"
+              ],
+              "e": "D'abord un refus, puis un accord de principe en juin, l'accord engageant en décembre… et maintenant l'avis des autorités."
+            },
+            {
+              "t": "sum",
+              "h": "À retenir",
+              "p": [
+                "SFR est née en 1987 ; c'était le 2e opérateur mobile français.",
+                "En 2012, Free Mobile (19,99 € illimité) a fait chuter les prix.",
+                "En 2014, Patrick Drahi rachète SFR avec beaucoup de dette.",
+                "En 2025, la dette d'Altice France est ramenée d'environ 24 à 15,5 milliards.",
+                "Accord de principe en juin 2026, accord engageant le 19 décembre."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Le grand débat : 4 ou 3 opérateurs ?",
+          "cards": [
+            {
+              "t": "txt",
+              "k": "L'enjeu",
+              "h": "Pourquoi tout le monde parle des prix",
+              "b": "Le cœur du débat est simple : avec **moins de concurrents**, les prix vont-ils **monter** ?\n\nEn économie, la **concurrence** pousse les entreprises à baisser leurs prix pour attirer des clients. Quand il y a moins d'acteurs, la pression baisse.\n\nMais les opérateurs répondent que des entreprises **plus solides** peuvent **investir davantage** dans les réseaux. Voyons les deux côtés."
+            },
+            {
+              "t": "txt",
+              "k": "Pour",
+              "h": "Les arguments des acheteurs",
+              "b": "**Christel Heydemann**, directrice générale d'Orange, l'a dit devant le Sénat en 2026 : « La consolidation fera-t-elle remonter les prix ? **La réponse est non** ».\n\nLeurs arguments :\n\n• des réseaux coûtent très cher : avec plus de clients, on **amortit** mieux ces coûts ;\n• selon Orange, **19 des 36 pays de l'OCDE** ont **trois** opérateurs ;\n• SFR avait réduit ses investissements, ce qui serait intenable pour un réseau aussi important.",
+              "more": [
+                "Public Sénat – « La consolidation ne se traduit pas par la hausse des prix », selon Orange",
+                "https://www.publicsenat.fr/actualites/economie/vente-de-sfr-la-consolidation-ne-se-traduit-pas-par-la-hausse-des-prix-affirme-la-directrice-generale-dorange"
+              ]
+            },
+            {
+              "t": "txt",
+              "k": "Contre",
+              "h": "Les craintes des consommateurs",
+              "b": "Les associations de consommateurs appellent à la **vigilance**.\n\nElles regardent ce qui s'est passé ailleurs :\n\n• en **Autriche**, après le passage de 4 à 3 opérateurs en **2013**, une étude du régulateur autrichien a mesuré des offres smartphone **50 % à 90 % plus chères** pour les nouveaux clients que s'il n'y avait pas eu de fusion ;\n• en **Irlande** (fusion autorisée en **2014**), le régulateur européen BEREC a aussi constaté des **hausses importantes**.",
+              "tip": "Ces chiffres comparent avec un « monde sans fusion » : ce ne sont pas des hausses affichées sur les factures.",
+              "more": [
+                "JeChange – Fusions à 3 opérateurs : ce qui s'est passé en Autriche et en Irlande",
+                "https://www.jechange.fr/telecom/mobile/news/fusion-4-a-3-operateurs-autriche-irlande-prix-hausse-rachat-sfr"
+              ]
+            },
+            {
+              "t": "qcm",
+              "q": "Dans quel pays une fusion de 4 à 3 opérateurs a-t-elle été suivie de fortes hausses de prix selon le régulateur local ?",
+              "o": [
+                "L'Espagne",
+                "L'Autriche",
+                "Le Portugal",
+                "La Belgique"
+              ],
+              "a": 1,
+              "e": "En **Autriche**, après une fusion en 2013, le régulateur a mesuré des offres smartphone nettement plus chères qu'en l'absence de fusion."
+            },
+            {
+              "t": "txt",
+              "k": "L'arbitre",
+              "h": "Ce que dit l'Autorité de la concurrence",
+              "b": "Son président, **Benoît Cœuré**, a parlé au journal *Le Monde* en juin 2026. Pour lui, l'opération « **ne va pas de soi** » sur « un marché **déjà très concentré** ».\n\nMais il ajoute que l'Autorité n'a jamais dit qu'un passage à trois opérateurs serait **forcément** mauvais.\n\nSa règle : si les acheteurs promettent des **gains d'efficacité**, ils doivent être **vérifiables** et en partie **rendus aux consommateurs**.",
+              "more": [
+                "Labo Maison – Ce que dit l'Autorité de la concurrence (entretien de B. Coeuré au Monde)",
+                "https://labomaison.com/maison/forfait-box-internet/rachat-de-sfr-concentration-hausse-des-prix-lautorite-de-la-concurrence-fait-le-point/"
+              ]
+            },
+            {
+              "t": "vf",
+              "q": "Le président de l'Autorité de la concurrence a déclaré que le passage à trois opérateurs était forcément interdit.",
+              "a": false,
+              "e": "Faux. Il a dit que l'opération « ne va pas de soi », mais pas qu'elle serait forcément anticoncurrentielle. L'examen décidera."
+            },
+            {
+              "t": "txt",
+              "k": "Un souvenir",
+              "h": "L'amende de 2005",
+              "b": "Les sceptiques rappellent un épisode : en **2005**, **Orange, SFR et Bouygues Telecom** ont été condamnés à **534 millions d'euros** d'amende pour **entente**.\n\nIls avaient échangé des informations secrètes et s'étaient mis d'accord pour garder chacun leur part du marché, au lieu de vraiment se faire concurrence.\n\nC'est pour ça que l'Autorité veut aussi surveiller que les acheteurs ne s'échangent pas d'informations pendant le partage de SFR.",
+              "tip": "Une « entente », c'est quand des concurrents se mettent d'accord en cachette. C'est interdit.",
+              "more": [
+                "Labo Maison – Ce que dit l'Autorité de la concurrence (entretien de B. Coeuré au Monde)",
+                "https://labomaison.com/maison/forfait-box-internet/rachat-de-sfr-concentration-hausse-des-prix-lautorite-de-la-concurrence-fait-le-point/"
+              ]
+            },
+            {
+              "t": "match",
+              "q": "Qui défend quelle idée ?",
+              "pairs": [
+                [
+                  "Orange",
+                  "« La consolidation ne fera pas monter les prix »"
+                ],
+                [
+                  "Associations de consommateurs",
+                  "Appellent à la vigilance sur les prix"
+                ],
+                [
+                  "Autorité de la concurrence",
+                  "L'opération « ne va pas de soi »"
+                ],
+                [
+                  "Syndicats de SFR",
+                  "Ont obtenu des garanties d'emploi"
+                ]
+              ]
+            },
+            {
+              "t": "flip",
+              "h": "Le vocabulaire du débat",
+              "items": [
+                [
+                  "Concurrence",
+                  "Plusieurs entreprises se disputent les mêmes clients, ce qui pousse les prix à la baisse."
+                ],
+                [
+                  "Consolidation",
+                  "Quand un secteur se regroupe en moins d'entreprises, plus grosses."
+                ],
+                [
+                  "Entente",
+                  "Accord secret entre concurrents pour éviter de se faire concurrence. Interdit."
+                ],
+                [
+                  "Synergies",
+                  "Économies réalisées en fusionnant deux activités (un seul réseau au lieu de deux…)."
+                ]
+              ]
+            },
+            {
+              "t": "sum",
+              "h": "À retenir",
+              "p": [
+                "Le débat central : moins de concurrents = des prix plus élevés ?",
+                "Les acheteurs disent non et mettent en avant l'investissement dans les réseaux.",
+                "Les associations de consommateurs citent l'Autriche et l'Irlande, où les prix ont monté.",
+                "L'Autorité de la concurrence juge que l'opération « ne va pas de soi ».",
+                "En 2005, Orange, SFR et Bouygues avaient été condamnés pour entente (534 M€)."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Et maintenant, que va-t-il se passer ?",
+          "cards": [
+            {
+              "t": "txt",
+              "k": "L'examen",
+              "h": "Au moins 18 mois d'enquête",
+              "b": "L'**Autorité de la concurrence** a été saisie en **juillet 2026**. Elle prévoit **au moins 18 mois** d'examen.\n\nElle va étudier **trois dossiers**, un par acheteur, et regarder l'effet sur les prix, la qualité du réseau, les entreprises clientes…\n\nL'**Arcep**, elle, devra autoriser le transfert des **fréquences** de SFR.",
+              "more": [
+                "Le Portier – Rachat SFR : qui rachète, combien, et quand ?",
+                "https://leportier.io/blog/rachat-sfr-2026"
+              ]
+            },
+            {
+              "t": "qcm",
+              "q": "Combien de temps l'Autorité de la concurrence prévoit-elle, au minimum, pour examiner le dossier ?",
+              "o": [
+                "3 mois",
+                "6 mois",
+                "18 mois",
+                "5 ans"
+              ],
+              "a": 2,
+              "e": "Elle a annoncé **au moins 18 mois** d'instruction, ce qui mène à fin 2027 ou début 2028."
+            },
+            {
+              "t": "txt",
+              "k": "Les scénarios",
+              "h": "Trois issues possibles",
+              "b": "À la fin, l'Autorité peut :\n\n• **dire oui** sans condition ;\n• **dire oui avec des conditions** (on parle de « **remèdes** ») : par exemple obliger les acheteurs à céder des fréquences ou des clients à un nouvel acteur, pour garder de la concurrence ;\n• **dire non**, et l'opération est bloquée.\n\nSi la vente échoue, le contrat prévoit des **indemnités**, et l'avance de 750 millions entre dans ce calcul.",
+              "more": [
+                "JeChange – Rachat de SFR : la vente est signée, ce qui est acquis pour les abonnés",
+                "https://www.jechange.fr/telecom/mobile/news/rachat-sfr-vente-signee-20-milliards-ce-qui-est-acquis-abonnes"
+              ]
+            },
+            {
+              "t": "vf",
+              "q": "L'Autorité de la concurrence peut autoriser le rachat tout en imposant des conditions aux acheteurs.",
+              "a": true,
+              "e": "Vrai. Ce sont les « remèdes » : par exemple céder une partie des fréquences ou des clients pour préserver la concurrence."
+            },
+            {
+              "t": "txt",
+              "k": "Le transfert",
+              "h": "Une migration très longue",
+              "b": "Si tout est autorisé, il faudra encore **déplacer** les clients de SFR vers leurs nouveaux opérateurs.\n\nCette **migration** devrait durer environ **30 mois**, soit deux ans et demi. Selon JeChange, on irait jusqu'à **mi-2030 au plus tôt**.\n\nPendant ce temps, une **structure commune** aux trois acheteurs gérera les morceaux de SFR qui ne sont pas encore partagés.",
+              "more": [
+                "JeChange – Rachat de SFR : la vente est signée, ce qui est acquis pour les abonnés",
+                "https://www.jechange.fr/telecom/mobile/news/rachat-sfr-vente-signee-20-milliards-ce-qui-est-acquis-abonnes"
+              ]
+            },
+            {
+              "t": "num",
+              "q": "Combien de mois devrait durer la migration des clients de SFR, environ ?",
+              "min": 0,
+              "max": 60,
+              "step": 1,
+              "a": 30,
+              "tol": 3,
+              "u": "mois",
+              "e": "Environ **30 mois**, une fois la vente réalisée."
+            },
+            {
+              "t": "txt",
+              "k": "Hors du lot",
+              "h": "Ce qui n'est pas vendu",
+              "b": "Tout SFR n'est pas dans le paquet. Les **activités en Outre-mer** (DOM-COM) sont **exclues** de la vente.\n\nD'autres sociétés d'Altice liées aux réseaux, comme **XP Fibre**, ne font pas non plus partie de l'opération.",
+              "more": [
+                "Le Portier – Rachat SFR : qui rachète, combien, et quand ?",
+                "https://leportier.io/blog/rachat-sfr-2026"
+              ]
+            },
+            {
+              "t": "tl",
+              "h": "Le calendrier prévu",
+              "ev": [
+                [
+                  "Juillet 2026",
+                  "L'Autorité de la concurrence est saisie"
+                ],
+                [
+                  "19 déc. 2026",
+                  "Accord engageant signé"
+                ],
+                [
+                  "Fin 2027 (objectif)",
+                  "Réalisation de la vente si elle est autorisée"
+                ],
+                [
+                  "Début 2028",
+                  "Fin possible de l'examen de l'Autorité, selon JeChange"
+                ],
+                [
+                  "Vers mi-2030",
+                  "Fin possible de la migration des clients"
+                ]
+              ]
+            },
+            {
+              "t": "order",
+              "q": "Remets les prochaines étapes dans l'ordre logique",
+              "items": [
+                "Examen par l'Autorité de la concurrence",
+                "Décision : oui, oui avec conditions, ou non",
+                "Réalisation de la vente",
+                "Migration des clients vers Bouygues, Free et Orange"
+              ],
+              "e": "Sans feu vert des autorités, ni vente ni migration."
+            },
+            {
+              "t": "sum",
+              "h": "À retenir",
+              "p": [
+                "L'Autorité de la concurrence examine le dossier depuis juillet 2026, pour au moins 18 mois.",
+                "Trois issues : oui, oui avec « remèdes », ou non.",
+                "L'Arcep doit autoriser le transfert des fréquences.",
+                "La migration des clients durerait environ 30 mois.",
+                "L'Outre-mer est exclu de la vente."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ce que ça change pour toi",
+          "cards": [
+            {
+              "t": "txt",
+              "k": "Aujourd'hui",
+              "h": "Rien à faire pour l'instant",
+              "b": "Si tu es cliente **SFR** ou **RED by SFR**, bonne nouvelle : **tu n'as aucune démarche à faire**.\n\nTon contrat reste un **contrat SFR**, aux **mêmes conditions**, au moins jusqu'à ce que la vente soit autorisée et réalisée.\n\nMéfie-toi des appels ou SMS qui te demanderaient de « changer d'offre à cause du rachat » : ce n'est pas une obligation.",
+              "tip": "Les arnaques surfent souvent sur l'actualité : ne donne jamais tes codes ou ton RIB à un démarcheur.",
+              "more": [
+                "JeChange – Rachat de SFR : la vente est signée, ce qui est acquis pour les abonnés",
+                "https://www.jechange.fr/telecom/mobile/news/rachat-sfr-vente-signee-20-milliards-ce-qui-est-acquis-abonnes"
+              ]
+            },
+            {
+              "t": "txt",
+              "k": "Demain",
+              "h": "Qui récupère quels clients ?",
+              "b": "Ce qui est déjà annoncé :\n\n• **RED by SFR** (environ **6 millions** de clients) ira chez **Free** ;\n• **Prixtel** ira chez **Bouygues Telecom** ;\n• les marques **Réglo Mobile, Syma Mobile et Coriolis** iront chez **Orange**.\n\nLes clients SFR « classiques » seront **répartis** entre les trois. Les règles précises de ce partage ne sont pas encore connues.",
+              "more": [
+                "Le Portier – Rachat SFR : qui rachète, combien, et quand ?",
+                "https://leportier.io/blog/rachat-sfr-2026"
+              ]
+            },
+            {
+              "t": "qcm",
+              "q": "Chez quel opérateur iront les clients RED by SFR ?",
+              "o": [
+                "Orange",
+                "Bouygues Telecom",
+                "Free",
+                "Ils resteront chez SFR"
+              ],
+              "a": 2,
+              "e": "Toute la base **RED by SFR** doit rejoindre **Free**."
+            },
+            {
+              "t": "txt",
+              "k": "Les inconnues",
+              "h": "Ce qu'on ne sait pas encore",
+              "b": "Plusieurs questions restent sans réponse :\n\n• Quel sera le **prix** de ton forfait après la migration ? Rien n'est écrit.\n• Que deviendront la **box** et le **décodeur** ?\n• Et les vieilles adresses mail **@neuf.fr** ou **@club-internet.fr** ? La loi ne garantit que **6 mois** d'accès gratuit après la fin d'un abonnement.\n\nIl faudra suivre les annonces dans les prochains mois.",
+              "more": [
+                "JeChange – Rachat de SFR : la vente est signée, ce qui est acquis pour les abonnés",
+                "https://www.jechange.fr/telecom/mobile/news/rachat-sfr-vente-signee-20-milliards-ce-qui-est-acquis-abonnes"
+              ]
+            },
+            {
+              "t": "txt",
+              "k": "Ta liberté",
+              "h": "Tu peux changer quand tu veux",
+              "b": "Tu n'es pas obligée d'attendre. Si tu es **sans engagement**, tu peux changer d'opérateur et **garder ton numéro** grâce au **code RIO**.\n\nPour l'obtenir : appelle le **3179** depuis ton mobile, c'est **gratuit**. Tu donnes ce code au nouvel opérateur, qui s'occupe de tout, y compris de résilier l'ancien forfait.\n\nSi tu as un engagement de 24 mois et que tu as déjà fait 12 mois, l'opérateur ne peut te réclamer qu'**un quart** des mensualités restantes.",
+              "tip": "Le 3179 fonctionne chez tous les opérateurs mobiles.",
+              "more": [
+                "JeChange – Rachat de SFR : la vente est signée, ce qui est acquis pour les abonnés",
+                "https://www.jechange.fr/telecom/mobile/news/rachat-sfr-vente-signee-20-milliards-ce-qui-est-acquis-abonnes"
+              ]
+            },
+            {
+              "t": "vf",
+              "q": "Pour garder son numéro en changeant d'opérateur, il faut obtenir son code RIO, par exemple en appelant le 3179.",
+              "a": true,
+              "e": "Vrai. Le 3179 est gratuit et te donne ton code RIO. Le nouvel opérateur s'occupe ensuite de la portabilité et de la résiliation."
+            },
+            {
+              "t": "txt",
+              "k": "En Bourse",
+              "h": "Pourquoi les investisseurs suivent ça",
+              "b": "**Orange** et **Bouygues** sont cotées à la **Bourse de Paris**. Iliad (Free) appartient surtout à son fondateur Xavier Niel.\n\nPour les investisseurs, la question est : les acheteurs vont-ils gagner plus d'argent avec un marché à trois ? Si les prix restent bas, ils comptent sur les **économies** (un réseau au lieu de deux). Si les prix montent, leurs **bénéfices** grimpent… mais les clients paient plus.\n\nC'est exactement ce que l'Autorité de la concurrence doit peser.",
+              "tip": "Une action, c'est une petite part d'une entreprise. Son prix bouge selon ce que les investisseurs attendent de ses futurs bénéfices."
+            },
+            {
+              "t": "flip",
+              "h": "Tes réflexes de cliente",
+              "items": [
+                [
+                  "Je suis chez SFR ou RED",
+                  "Aucune démarche obligatoire : ton contrat ne change pas pour l'instant."
+                ],
+                [
+                  "Je veux partir",
+                  "Je demande mon code RIO au 3179 (gratuit) et je le donne au nouvel opérateur."
+                ],
+                [
+                  "J'utilise une adresse @neuf.fr",
+                  "Je pense à prévoir une autre adresse mail, par précaution."
+                ],
+                [
+                  "Je reçois un appel « obligatoire »",
+                  "Je raccroche : aucun changement d'offre n'est imposé par le rachat."
+                ]
+              ]
+            },
+            {
+              "t": "qcm",
+              "q": "Que doit faire une cliente SFR depuis la signature du 19 décembre ?",
+              "o": [
+                "Résilier avant fin janvier",
+                "Appeler Orange pour s'inscrire",
+                "Rien, son contrat reste le même pour l'instant",
+                "Payer des frais de transfert"
+              ],
+              "a": 2,
+              "e": "Aucune démarche n'est nécessaire. Le contrat reste un contrat SFR aux mêmes conditions, au moins jusqu'à la réalisation de la vente."
+            },
+            {
+              "t": "sum",
+              "h": "À retenir",
+              "p": [
+                "Clientes SFR ou RED : aucune démarche à faire pour l'instant, contrat inchangé.",
+                "RED by SFR ira chez Free, Prixtel chez Bouygues, Réglo/Syma/Coriolis chez Orange.",
+                "Les prix après migration, le sort des box et des adresses @neuf.fr restent inconnus.",
+                "Tu peux changer d'opérateur quand tu veux : code RIO au 3179, gratuit.",
+                "En Bourse, tout se joue entre économies réalisées et niveau des prix."
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "actu-2026-12-14",
       "cat": "Actu de la semaine",
@@ -3495,750 +4238,269 @@
           ]
         }
       ]
-    },
-    {
-      "id": "actu-2026-11-09",
-      "cat": "Actu de la semaine",
-      "level": "Débutante",
-      "title": "Budget 2027 : pourquoi la France n'arrive pas à voter ses comptes",
-      "sub": "458 députés contre, zéro pour : on décrypte ensemble le feuilleton du budget, de zéro.",
-      "lessons": [
-        {
-          "title": "Le budget de l'État, c'est quoi ?",
-          "cards": [
-            {
-              "t": "txt",
-              "k": "Bienvenue",
-              "h": "Pourquoi on parle tant du budget ?",
-              "b": "Cette semaine, un mot revient partout dans l'actu : **le budget 2027**. Les députés l'ont rejeté, le Sénat l'examine, et le gouvernement cherche une porte de sortie.\n\nPas de panique : on part de zéro. À la fin de cette formation, tu sauras lire ces titres comme une pro.",
-              "tip": "Garde en tête une image simple : le budget de l'État, c'est comme le budget d'une famille, mais en milliards."
-            },
-            {
-              "t": "txt",
-              "k": "Les bases",
-              "h": "Recettes et dépenses",
-              "b": "Chaque année, l'État prévoit deux choses :\n\n**Les recettes** : l'argent qui rentre (impôt sur le revenu, TVA, impôt sur les sociétés…).\n\n**Les dépenses** : l'argent qui sort (écoles, armée, hôpitaux, police, intérêts de la dette…).\n\nLe budget, c'est le tableau qui met les deux face à face pour l'année suivante."
-            },
-            {
-              "t": "flip",
-              "h": "Les mots du budget",
-              "items": [
-                [
-                  "PLF",
-                  "Projet de loi de finances : le budget de l'**État** (impôts, ministères)."
-                ],
-                [
-                  "PLFSS",
-                  "Projet de loi de financement de la Sécurité sociale : le budget de la **Sécu** (santé, retraites, famille)."
-                ],
-                [
-                  "Déficit",
-                  "Quand on dépense **plus** que ce qu'on gagne sur une année."
-                ],
-                [
-                  "Dette",
-                  "L'**addition** de tous les déficits passés : ce que l'État doit encore rembourser."
-                ]
-              ]
-            },
-            {
-              "t": "qcm",
-              "q": "Quand l'État dépense plus qu'il ne gagne en une année, on parle de…",
-              "o": [
-                "Dette",
-                "Déficit",
-                "Inflation",
-                "Croissance"
-              ],
-              "a": 1,
-              "e": "C'est le **déficit** : le « trou » de l'année. La dette, elle, c'est le cumul de tous les trous des années passées."
-            },
-            {
-              "t": "txt",
-              "k": "Deux textes",
-              "h": "Deux budgets en même temps",
-              "b": "Chaque automne, le Parlement examine **deux** textes en parallèle : le PLF (budget de l'État) et le PLFSS (budget de la Sécurité sociale).\n\nPour 2027, le gouvernement les a présentés **le jeudi 1er octobre 2026**.",
-              "more": [
-                "Toute l'Europe – Budget 2027 : ce qu'il faut retenir",
-                "https://www.touteleurope.eu/economie-et-social/budget-2027-ce-qu-il-faut-retenir-des-mesures-annoncees-par-le-gouvernement-lecornu/"
-              ]
-            },
-            {
-              "t": "txt",
-              "k": "La règle du jeu",
-              "h": "Qui décide ?",
-              "b": "Le **gouvernement** écrit le projet. Le **Parlement** le vote : d'abord l'**Assemblée nationale** (577 députés), puis le **Sénat**.\n\nLes députés peuvent modifier le texte avec des **amendements** (des propositions de changement). Le texte fait ensuite des allers-retours entre les deux chambres : c'est la **navette**.",
-              "tip": "Le budget est découpé en deux parties : **les recettes** d'abord, puis **les dépenses**. Si la première partie est rejetée, la seconde n'est même pas examinée."
-            },
-            {
-              "t": "vf",
-              "q": "Si les députés rejettent la partie « recettes » du budget, ils examinent quand même la partie « dépenses ».",
-              "a": false,
-              "e": "Non ! Le rejet de la première partie (recettes) entraîne le rejet de tout le texte en première lecture. C'est exactement ce qui s'est passé le 4 novembre."
-            },
-            {
-              "t": "txt",
-              "k": "Le chrono",
-              "h": "Le Parlement a un délai",
-              "b": "La Constitution donne au Parlement **70 jours** pour se prononcer sur le budget de l'État (et 50 jours pour celui de la Sécu). Passé ce délai, le gouvernement peut agir seul, par **ordonnance**.\n\nPour 2027, ces délais expirent le **17 décembre** pour le PLF et le **26 novembre** pour le PLFSS.",
-              "more": [
-                "LCP – Budget 2027 rejeté : quelles sont les prochaines étapes ?",
-                "https://lcp.fr/actualites/budget-2027-rejete-quelles-sont-les-prochaines-etapes-au-parlement-444753"
-              ]
-            },
-            {
-              "t": "match",
-              "q": "Associe chaque mot à sa définition",
-              "pairs": [
-                [
-                  "Amendement",
-                  "Proposition de modification d'un texte"
-                ],
-                [
-                  "Navette",
-                  "Allers-retours du texte entre Assemblée et Sénat"
-                ],
-                [
-                  "PLFSS",
-                  "Budget de la Sécurité sociale"
-                ],
-                [
-                  "Recettes",
-                  "L'argent qui rentre dans les caisses"
-                ]
-              ]
-            },
-            {
-              "t": "sum",
-              "h": "À retenir",
-              "p": [
-                "Le budget met face à face les **recettes** et les **dépenses** de l'État.",
-                "Deux textes chaque automne : le **PLF** (État) et le **PLFSS** (Sécu).",
-                "Le gouvernement propose, le **Parlement** vote (Assemblée puis Sénat).",
-                "Le Parlement a **70 jours** pour le PLF, **50 jours** pour le PLFSS."
-              ]
-            }
-          ]
-        },
-        {
-          "title": "Le 4 novembre : un rejet historique",
-          "cards": [
-            {
-              "t": "txt",
-              "k": "L'événement",
-              "h": "Que s'est-il passé ?",
-              "b": "Le **mercredi 4 novembre 2026** au soir, les députés ont voté sur la partie « recettes » du budget 2027.\n\nRésultat : **458 voix contre, 0 pour, 2 abstentions**. Même les députés qui soutiennent le gouvernement ont voté contre !",
-              "more": [
-                "Euronews – Budget 2027 : l'Assemblée rejette le texte à l'unanimité",
-                "https://fr.euronews.com/2026/11/05/budget-2027-lassemblee-nationale-rejette-le-texte-a-lunanimite"
-              ]
-            },
-            {
-              "t": "num",
-              "q": "Combien de députés ont voté contre la partie « recettes » du budget 2027 ?",
-              "min": 0,
-              "max": 577,
-              "step": 1,
-              "a": 458,
-              "tol": 5,
-              "u": "voix",
-              "e": "**458 voix contre**, aucune pour, et 2 abstentions (dans le groupe communiste et ultramarin)."
-            },
-            {
-              "t": "txt",
-              "k": "Pourquoi ?",
-              "h": "Un texte « détricoté »",
-              "b": "Les débats ont duré du **13 octobre au 4 novembre** (26 séances). Pendant ce temps, les députés ont voté plein d'amendements, parfois grâce à des alliances de circonstance.\n\nAu final, le texte ne ressemblait plus à rien de cohérent : chacun avait une bonne raison de le rejeter, mais pas la même.",
-              "more": [
-                "Assemblée nationale – Rejet en première lecture du PLF 2027",
-                "https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/examen-de-la-premiere-partie-du-projet-de-loi-de-finances-pour-2027"
-              ]
-            },
-            {
-              "t": "flip",
-              "h": "Chacun ses raisons",
-              "items": [
-                [
-                  "Les oppositions",
-                  "Elles désapprouvent les choix du gouvernement."
-                ],
-                [
-                  "Les soutiens du gouvernement",
-                  "Ils jugent que le texte a été « totalement détricoté » par les amendements."
-                ],
-                [
-                  "Le gouvernement",
-                  "Il estime que les votes auraient fait grimper le déficit jusqu'à **5,9 %** du PIB."
-                ],
-                [
-                  "Plusieurs députés",
-                  "Ils jugent les prévisions de croissance dépassées, car l'économie ralentit."
-                ]
-              ]
-            },
-            {
-              "t": "qcm",
-              "q": "Pourquoi des députés favorables au gouvernement ont-ils aussi voté contre ?",
-              "o": [
-                "Ils voulaient renverser le Premier ministre",
-                "Le texte avait été trop modifié par les amendements",
-                "Ils étaient absents",
-                "Le vote était secret"
-              ],
-              "a": 1,
-              "e": "Les soutiens du gouvernement estimaient que le texte avait été complètement dénaturé par les amendements votés pendant les débats."
-            },
-            {
-              "t": "txt",
-              "k": "La conséquence",
-              "h": "Retour à la case départ… au Sénat",
-              "b": "Comme la première partie est rejetée, **tout le texte** est considéré comme rejeté en première lecture à l'Assemblée.\n\nC'est donc la **version initiale du gouvernement** (sans les amendements des députés) qui part au Sénat.",
-              "more": [
-                "LCP – Budget 2027 rejeté : quelles sont les prochaines étapes ?",
-                "https://lcp.fr/actualites/budget-2027-rejete-quelles-sont-les-prochaines-etapes-au-parlement-444753"
-              ]
-            },
-            {
-              "t": "vf",
-              "q": "Le texte envoyé au Sénat contient tous les amendements votés par les députés.",
-              "a": false,
-              "e": "Faux : comme le texte a été rejeté, c'est la version **initiale** du gouvernement qui est transmise au Sénat."
-            },
-            {
-              "t": "txt",
-              "k": "Même scénario",
-              "h": "La Sécu aussi",
-              "b": "Le budget de la Sécurité sociale a connu le même sort : le **23 octobre 2026**, les députés ont rejeté sa partie recettes par **115 voix contre 1**.\n\nLes deux budgets sont donc partis au Sénat dans leur version d'origine.",
-              "more": [
-                "LCP – Budget 2027 rejeté : quelles sont les prochaines étapes ?",
-                "https://lcp.fr/actualites/budget-2027-rejete-quelles-sont-les-prochaines-etapes-au-parlement-444753"
-              ]
-            },
-            {
-              "t": "order",
-              "q": "Remets les étapes dans l'ordre",
-              "items": [
-                "Le gouvernement présente le budget (1er octobre)",
-                "Les députés débattent et votent des amendements",
-                "L'Assemblée rejette la partie recettes (4 novembre)",
-                "La version initiale part au Sénat"
-              ],
-              "e": "Présentation, débats, rejet, puis transmission au Sénat : voilà le chemin parcouru par le budget 2027 cet automne."
-            },
-            {
-              "t": "sum",
-              "h": "À retenir",
-              "p": [
-                "Le **4 novembre 2026**, l'Assemblée rejette le budget 2027 : **458 contre, 0 pour**.",
-                "Raisons différentes selon les camps : choix contestés, texte détricoté, déficit qui gonfle.",
-                "Le texte repart au Sénat dans sa **version initiale**.",
-                "Le budget de la Sécu avait déjà été rejeté le **23 octobre**."
-              ]
-            }
-          ]
-        },
-        {
-          "title": "Les acteurs et leurs positions",
-          "cards": [
-            {
-              "t": "txt",
-              "k": "Le casting",
-              "h": "Qui est qui ?",
-              "b": "Pour suivre l'histoire, il faut connaître les personnages. On va les présenter **sans prendre parti** : à toi de te faire ton avis !",
-              "tip": "Dans l'actu politique, repère toujours **qui parle** et **au nom de quel camp** : ça aide à comprendre les arguments."
-            },
-            {
-              "t": "flip",
-              "h": "Le gouvernement",
-              "items": [
-                [
-                  "Sébastien Lecornu",
-                  "**Premier ministre**. Il dirige le gouvernement et porte le budget."
-                ],
-                [
-                  "David Amiel",
-                  "**Ministre des Comptes publics** : il défend le budget au Parlement."
-                ],
-                [
-                  "Roland Lescure",
-                  "**Ministre de l'Économie**."
-                ],
-                [
-                  "Jean-Pierre Farandou",
-                  "**Ministre du Travail** : il a détaillé la hausse du Smic."
-                ]
-              ]
-            },
-            {
-              "t": "txt",
-              "k": "Le problème de fond",
-              "h": "Pas de majorité absolue",
-              "b": "Le gouvernement **n'a pas de majorité absolue** à l'Assemblée nationale : aucun camp n'a à lui seul plus de la moitié des 577 sièges.\n\nRésultat : pour faire passer un texte, il faut convaincre d'autres groupes. Et sur le budget, c'est très difficile.",
-              "more": [
-                "Toute l'Europe – Budget 2027 : ce qu'il faut retenir",
-                "https://www.touteleurope.eu/economie-et-social/budget-2027-ce-qu-il-faut-retenir-des-mesures-annoncees-par-le-gouvernement-lecornu/"
-              ]
-            },
-            {
-              "t": "txt",
-              "k": "Ce qu'ils disent",
-              "h": "Les positions, camp par camp",
-              "b": "**Gouvernement** (David Amiel) : « Nous avons quelques semaines pour dessiner un compromis indispensable. »\n\n**LFI** (Éric Coquerel, président de la commission des Finances) : « Ce budget n'était pas crédible à l'origine. »\n\n**PS** (Estelle Mercier) : elle y voit « le testament d'un pouvoir qui aura réussi l'exploit d'enrichir les plus riches tout en appauvrissant l'État ».\n\n**RN** (Jean-Philippe Tanguy) : il juge l'exécutif « incapable de mettre de l'ordre dans les comptes ».\n\n**Horizons** (Laurent Marcangeli) : « Le texte a été complètement dénaturé. »",
-              "tip": "Ces phrases sont rapportées par l'AFP. Chaque camp défend sa lecture : aucune n'est « la vérité » à elle seule.",
-              "more": [
-                "AFP via Blick – Budget 2027 : l'Assemblée nationale le rejette",
-                "https://www.blick.ch/fr/monde/france/budget-2027-lassemblee-nationale-le-rejette/8zb2ld8"
-              ]
-            },
-            {
-              "t": "match",
-              "q": "Associe chaque personne à son rôle",
-              "pairs": [
-                [
-                  "Sébastien Lecornu",
-                  "Premier ministre"
-                ],
-                [
-                  "David Amiel",
-                  "Ministre des Comptes publics"
-                ],
-                [
-                  "Éric Coquerel",
-                  "Président de la commission des Finances (LFI)"
-                ],
-                [
-                  "Jean-Pierre Farandou",
-                  "Ministre du Travail"
-                ]
-              ]
-            },
-            {
-              "t": "qcm",
-              "q": "Qui est le Premier ministre qui porte le budget 2027 ?",
-              "o": [
-                "François Bayrou",
-                "Michel Barnier",
-                "Sébastien Lecornu",
-                "Roland Lescure"
-              ],
-              "a": 2,
-              "e": "C'est **Sébastien Lecornu**, Premier ministre depuis septembre 2025."
-            },
-            {
-              "t": "txt",
-              "k": "Le Sénat",
-              "h": "L'autre chambre",
-              "b": "Le **Sénat** a maintenant les textes en main : il examine le budget de la Sécu **du 9 au 18 novembre**, puis celui de l'État **du 20 novembre au 9 décembre**.\n\nMatignon dit compter sur un compromis **après** le passage au Sénat, en décembre.",
-              "more": [
-                "LCP – Budget 2027 rejeté : quelles sont les prochaines étapes ?",
-                "https://lcp.fr/actualites/budget-2027-rejete-quelles-sont-les-prochaines-etapes-au-parlement-444753"
-              ]
-            },
-            {
-              "t": "txt",
-              "k": "Dans la rue",
-              "h": "Les syndicats",
-              "b": "Le budget se joue aussi hors du Parlement. Le 9 novembre, lors d'une conférence sociale à Matignon, les syndicats réclamaient plus pour les salaires : la **CFDT** demandait **+100 € net** par mois sur le Smic, la **CGT** **+10 %**.\n\nLe patronat, lui, insiste sur les marges de manœuvre limitées des entreprises.",
-              "more": [
-                "Public Sénat – Hausse anticipée du Smic à 1 502 euros",
-                "https://www.publicsenat.fr/actualites/politique/pouvoir-dachat-sebastien-lecornu-annonce-une-hausse-anticipee-du-smic-a-1-502-euros-des-le-1er-decembre"
-              ]
-            },
-            {
-              "t": "vf",
-              "q": "Le gouvernement Lecornu dispose d'une majorité absolue à l'Assemblée nationale.",
-              "a": false,
-              "e": "Faux : aucun camp n'a la majorité absolue. C'est justement ce qui rend le vote du budget si compliqué."
-            },
-            {
-              "t": "sum",
-              "h": "À retenir",
-              "p": [
-                "Gouvernement : **Lecornu** (Premier ministre), **Amiel** (Comptes publics), **Lescure** (Économie).",
-                "**Pas de majorité absolue** à l'Assemblée : il faut des compromis.",
-                "Chaque groupe a rejeté le budget pour **ses propres raisons**.",
-                "Le **Sénat** examine maintenant les deux textes, jusqu'au 9 décembre."
-              ]
-            }
-          ]
-        },
-        {
-          "title": "Les chiffres clés, sans prise de tête",
-          "cards": [
-            {
-              "t": "txt",
-              "k": "Respire",
-              "h": "Des milliards, ça donne le vertige",
-              "b": "On va voir quelques chiffres. Pas besoin de tout retenir : l'important, c'est de comprendre **ce qu'ils racontent**.",
-              "tip": "Le **PIB**, c'est la richesse produite en France en un an. On exprime souvent le déficit et la dette « en % du PIB » pour comparer avec d'autres pays."
-            },
-            {
-              "t": "txt",
-              "k": "Le déficit",
-              "h": "Le trou de l'année",
-              "b": "Le déficit public était de **5,1 % du PIB en 2025**. Il devrait atteindre **5,4 % en 2026**, alors qu'on espérait le réduire, notamment à cause du choc énergétique lié à la guerre en Iran.\n\nObjectif du gouvernement pour 2027 : **5 %**.",
-              "more": [
-                "Toute l'Europe – Budget 2027 : ce qu'il faut retenir",
-                "https://www.touteleurope.eu/economie-et-social/budget-2027-ce-qu-il-faut-retenir-des-mesures-annoncees-par-le-gouvernement-lecornu/"
-              ]
-            },
-            {
-              "t": "num",
-              "q": "Quel est l'objectif de déficit public fixé par le gouvernement pour 2027 (en % du PIB) ?",
-              "min": 0,
-              "max": 10,
-              "step": 0.1,
-              "a": 5,
-              "tol": 0.2,
-              "u": "%",
-              "e": "Le gouvernement vise **5 %** du PIB en 2027, contre 5,4 % attendus en 2026."
-            },
-            {
-              "t": "txt",
-              "k": "La règle européenne",
-              "h": "La barre des 3 %",
-              "b": "Les règles européennes demandent que le déficit reste **sous les 3 % du PIB**. La France en est loin : elle est sous **procédure pour déficit excessif** depuis **juillet 2024**, comme plusieurs autres pays de l'UE.",
-              "more": [
-                "Toute l'Europe – Budget 2027 : ce qu'il faut retenir",
-                "https://www.touteleurope.eu/economie-et-social/budget-2027-ce-qu-il-faut-retenir-des-mesures-annoncees-par-le-gouvernement-lecornu/"
-              ]
-            },
-            {
-              "t": "txt",
-              "k": "La dette",
-              "h": "La montagne",
-              "b": "La dette publique tourne autour de **3 600 milliards d'euros**, soit environ **120 % du PIB**. Selon le projet de budget, elle passerait de 119,3 % à **121,7 %** du PIB en 2027.\n\nEn clair : la France doit plus que ce qu'elle produit en une année entière.",
-              "tip": "Plus la dette est grosse et plus les taux d'intérêt montent, plus les **intérêts** à payer chaque année coûtent cher.",
-              "more": [
-                "Public Sénat – Hausse anticipée du Smic à 1 502 euros",
-                "https://www.publicsenat.fr/actualites/politique/pouvoir-dachat-sebastien-lecornu-annonce-une-hausse-anticipee-du-smic-a-1-502-euros-des-le-1er-decembre"
-              ]
-            },
-            {
-              "t": "qcm",
-              "q": "La dette publique française représente environ…",
-              "o": [
-                "30 % du PIB",
-                "60 % du PIB",
-                "120 % du PIB",
-                "300 % du PIB"
-              ],
-              "a": 2,
-              "e": "Environ **120 % du PIB**, soit autour de 3 600 milliards d'euros."
-            },
-            {
-              "t": "txt",
-              "k": "L'effort",
-              "h": "54 milliards à trouver",
-              "b": "Pour passer de 5,4 % à 5 %, le budget prévoit un effort de **54 milliards d'euros**, dont **43 milliards** de mesures nouvelles. Une partie vient d'économies (État, protection sociale, collectivités), une autre de nouvelles recettes.",
-              "more": [
-                "La finance pour tous – PLF 2027 : les mesures pour les particuliers",
-                "https://www.lafinancepourtous.com/2026/10/02/projet-de-loi-de-finances-pour-2027-les-mesures-pour-les-particuliers/"
-              ]
-            },
-            {
-              "t": "txt",
-              "k": "La conjoncture",
-              "h": "Une économie qui cale",
-              "b": "Mauvaise nouvelle pour les comptes : le **PIB a reculé de 0,1 %** au 3e trimestre 2026 (Insee), après 0 % au 2e et -0,2 % au 1er. Et l'**inflation** a atteint **3,4 %** sur un an en octobre.\n\nLe ministre de l'Économie Roland Lescure l'a reconnu : « l'économie française est à l'arrêt ».",
-              "tip": "Moins de croissance = moins d'impôts qui rentrent = un déficit plus dur à réduire.",
-              "more": [
-                "AFP via Fortuneo – Le PIB recule au 3e trimestre",
-                "https://bourse.fortuneo.fr/actualites/en-france-le-pib-recule-au-3eme-trimestre-et-l-economie-francaise-est-a-l-arret-3094270"
-              ]
-            },
-            {
-              "t": "vf",
-              "q": "Au 3e trimestre 2026, l'économie française a progressé de 1 %.",
-              "a": false,
-              "e": "Faux : le PIB a **reculé de 0,1 %** au 3e trimestre, surtout à cause d'une forte baisse des exportations."
-            },
-            {
-              "t": "match",
-              "q": "Associe chaque chiffre à ce qu'il mesure",
-              "pairs": [
-                [
-                  "5,4 %",
-                  "Déficit attendu en 2026"
-                ],
-                [
-                  "5 %",
-                  "Objectif de déficit en 2027"
-                ],
-                [
-                  "3 %",
-                  "Plafond de déficit des règles européennes"
-                ],
-                [
-                  "-0,1 %",
-                  "Évolution du PIB au 3e trimestre 2026"
-                ]
-              ]
-            },
-            {
-              "t": "sum",
-              "h": "À retenir",
-              "p": [
-                "Déficit : **5,4 %** du PIB attendu en 2026, objectif **5 %** en 2027.",
-                "Règle européenne : **3 %**. La France est en procédure pour déficit excessif.",
-                "Dette : environ **3 600 milliards**, soit **120 %** du PIB.",
-                "Économie au ralenti : PIB **-0,1 %** au 3e trimestre, inflation **3,4 %** en octobre."
-              ]
-            }
-          ]
-        },
-        {
-          "title": "Comment on en est arrivé là",
-          "cards": [
-            {
-              "t": "txt",
-              "k": "Flash-back",
-              "h": "Une crise qui dure depuis 2024",
-              "b": "Le rejet du 4 novembre n'arrive pas de nulle part. Depuis les législatives de 2024, l'Assemblée est divisée en plusieurs blocs, sans majorité absolue. Et chaque budget devient un casse-tête."
-            },
-            {
-              "t": "txt",
-              "k": "L'arme 49.3",
-              "h": "Le fameux 49.3",
-              "b": "L'**article 49.3** de la Constitution permet au gouvernement de faire adopter un texte **sans vote**.\n\nMais en échange, les députés peuvent déposer une **motion de censure**. Si elle obtient la majorité absolue (en principe **289 voix**), le gouvernement est renversé.",
-              "tip": "49.3 = « on passe sans vote, mais vous pouvez nous faire tomber »."
-            },
-            {
-              "t": "txt",
-              "k": "Décembre 2024",
-              "h": "La chute de Michel Barnier",
-              "b": "Le **4 décembre 2024**, le Premier ministre Michel Barnier utilise le 49.3 sur le budget de la Sécu. Une motion de censure est adoptée par **331 députés** (gauche et RN) : son gouvernement tombe.\n\nC'était la première fois qu'un 49.3 faisait tomber un gouvernement. Le seul précédent de censure remontait à **1962** (Georges Pompidou).",
-              "more": [
-                "Public Sénat – Le gouvernement Barnier renversé",
-                "https://www.publicsenat.fr/actualites/parlementaire/le-gouvernement-de-michel-barnier-renverse-apres-ladoption-de-la-motion-de-censure-du-nfp"
-              ]
-            },
-            {
-              "t": "txt",
-              "k": "Le filet de sécurité",
-              "h": "La loi spéciale",
-              "b": "Sans budget au 1er janvier, l'État vote une **loi spéciale** : elle reconduit les impôts et les crédits de l'année précédente pour que l'État continue de fonctionner. Mais elle n'autorise **ni nouvel impôt, ni dépense nouvelle**.\n\nCet outil a servi fin 2024, puis à nouveau fin 2025 (promulguée le **27 décembre 2025**).",
-              "more": [
-                "MoneyVox – La loi spéciale promulguée au Journal officiel",
-                "https://www.moneyvox.fr/actu/106846/budget-2026-la-loi-speciale-promulguee-au-journal-officiel"
-              ]
-            },
-            {
-              "t": "qcm",
-              "q": "À quoi sert une « loi spéciale » ?",
-              "o": [
-                "À augmenter les impôts en urgence",
-                "À faire fonctionner l'État quand le budget n'est pas voté à temps",
-                "À dissoudre l'Assemblée",
-                "À remplacer le Premier ministre"
-              ],
-              "a": 1,
-              "e": "Elle reconduit provisoirement les impôts et les dépenses de l'année précédente, en attendant un vrai budget."
-            },
-            {
-              "t": "tl",
-              "h": "Les budgets à rebondissements",
-              "ev": [
-                [
-                  "4 déc. 2024",
-                  "Censure du gouvernement Barnier (331 voix)"
-                ],
-                [
-                  "Déc. 2024",
-                  "Première loi spéciale ; budget 2025 adopté en février 2025"
-                ],
-                [
-                  "8 sept. 2025",
-                  "François Bayrou perd un vote de confiance et doit partir"
-                ],
-                [
-                  "Sept. 2025",
-                  "Sébastien Lecornu devient Premier ministre"
-                ],
-                [
-                  "27 déc. 2025",
-                  "Nouvelle loi spéciale promulguée"
-                ],
-                [
-                  "2 févr. 2026",
-                  "Budget 2026 adopté définitivement après un 49.3"
-                ],
-                [
-                  "4 nov. 2026",
-                  "L'Assemblée rejette le budget 2027 (458 contre)"
-                ]
-              ]
-            },
-            {
-              "t": "txt",
-              "k": "Le budget 2026",
-              "h": "Comment il est finalement passé",
-              "b": "Le budget 2026 a été **définitivement adopté le 2 février 2026**, après un dernier 49.3. Deux motions de censure ont été rejetées : celle de la gauche (hors PS) a obtenu **260 voix** sur les 289 nécessaires, celle du RN et de l'UDR **135 voix**.\n\nLe gouvernement avait négocié avec les socialistes pour éviter la censure.",
-              "more": [
-                "LCP – Le budget 2026 définitivement adopté",
-                "https://lcp.fr/actualites/le-budget-2026-definitivement-adopte-apres-le-rejet-des-deux-dernieres-motions-de"
-              ]
-            },
-            {
-              "t": "order",
-              "q": "Remets ces événements dans l'ordre chronologique",
-              "items": [
-                "Censure du gouvernement Barnier",
-                "Chute du gouvernement Bayrou",
-                "Adoption du budget 2026",
-                "Rejet du budget 2027 à l'Assemblée"
-              ],
-              "e": "Décembre 2024, septembre 2025, février 2026, novembre 2026 : trois budgets de suite ont été très difficiles à voter."
-            },
-            {
-              "t": "vf",
-              "q": "Avant 2024, un gouvernement de la Ve République avait déjà été renversé par une motion de censure.",
-              "a": true,
-              "e": "Vrai : en **1962**, le gouvernement de Georges Pompidou avait été censuré. Mais en 2024, c'était la première fois après un 49.3."
-            },
-            {
-              "t": "sum",
-              "h": "À retenir",
-              "p": [
-                "Le **49.3** fait passer un texte sans vote, mais expose à une **motion de censure**.",
-                "**Décembre 2024** : Barnier est renversé. **Septembre 2025** : Bayrou tombe à son tour.",
-                "La **loi spéciale** évite le blocage, mais sans nouvel impôt ni nouvelle dépense.",
-                "Le budget 2026 n'a été adopté que le **2 février 2026**."
-              ]
-            }
-          ]
-        },
-        {
-          "title": "Et maintenant ? Ce que ça change pour toi",
-          "cards": [
-            {
-              "t": "txt",
-              "k": "La suite",
-              "h": "Quatre scénarios possibles",
-              "b": "Après le Sénat, une **commission mixte paritaire** (7 députés + 7 sénateurs) tentera un compromis. Les observateurs jugent un accord peu probable. Ensuite, le gouvernement a plusieurs options :\n\n**1. Le 49.3**, après avoir négocié une « non-censure » avec un groupe.\n**2. Les ordonnances**, après le délai de 70 jours : une **première** sous la Ve République.\n**3. La loi spéciale**, pour prolonger le budget 2026.\n**4. Un compromis voté**, si les camps se mettent d'accord.",
-              "more": [
-                "LCP – Budget 2027 rejeté : quelles sont les prochaines étapes ?",
-                "https://lcp.fr/actualites/budget-2027-rejete-quelles-sont-les-prochaines-etapes-au-parlement-444753"
-              ]
-            },
-            {
-              "t": "flip",
-              "h": "Les options, en une phrase",
-              "items": [
-                [
-                  "49.3",
-                  "Adoption sans vote, mais risque de censure."
-                ],
-                [
-                  "Ordonnances",
-                  "Le gouvernement met le budget en œuvre seul si le Parlement n'a pas tranché dans les délais. Jamais utilisé."
-                ],
-                [
-                  "Loi spéciale",
-                  "On prolonge le budget de l'année d'avant, sans nouvelles mesures."
-                ],
-                [
-                  "CMP",
-                  "7 députés + 7 sénateurs cherchent un texte commun."
-                ]
-              ]
-            },
-            {
-              "t": "qcm",
-              "q": "Quelle option n'a jamais été utilisée sous la Ve République pour un budget ?",
-              "o": [
-                "Le 49.3",
-                "La loi spéciale",
-                "Les ordonnances budgétaires",
-                "La commission mixte paritaire"
-              ],
-              "a": 2,
-              "e": "Les **ordonnances budgétaires** n'ont jamais servi. Elles deviendraient possibles après le **17 décembre** pour le budget de l'État."
-            },
-            {
-              "t": "txt",
-              "k": "Le contexte",
-              "h": "L'ombre de la présidentielle",
-              "b": "L'élection présidentielle a lieu au printemps 2027. Les travaux de l'Assemblée doivent s'arrêter le **28 février 2027** à cause de la campagne.\n\nLe ministre David Amiel a appelé les parlementaires à ne pas se laisser « hypnotiser par l'élection présidentielle ».",
-              "more": [
-                "Euronews – Budget 2027 : l'Assemblée rejette le texte à l'unanimité",
-                "https://fr.euronews.com/2026/11/05/budget-2027-lassemblee-nationale-rejette-le-texte-a-lunanimite"
-              ]
-            },
-            {
-              "t": "txt",
-              "k": "Ton porte-monnaie",
-              "h": "Le Smic augmente dès le 1er décembre",
-              "b": "Le **lundi 9 novembre**, Sébastien Lecornu a annoncé une hausse du Smic de **1,6 %** au **1er décembre**, un mois avant la hausse habituelle de janvier.\n\nLe Smic net mensuel passe d'environ **1 478 €** à **1 502 €**, soit près de **24 €** de plus. C'est le premier « coup de pouce » décidé par un gouvernement depuis **juillet 2012**.",
-              "tip": "Un « coup de pouce », c'est une hausse décidée en plus de la revalorisation automatique prévue par la loi.",
-              "more": [
-                "Dépêche AFP – « La deuxième hausse la plus importante en 20 ans »",
-                "https://www.connaissancedesenergies.org/afp/hausse-du-smic-la-deuxieme-hausse-la-plus-importante-en-20-ans-dit-lecornu-261109"
-              ]
-            },
-            {
-              "t": "num",
-              "q": "Combien vaudra environ le Smic net mensuel au 1er décembre 2026 ?",
-              "min": 1300,
-              "max": 1700,
-              "step": 1,
-              "a": 1502,
-              "tol": 10,
-              "u": "€",
-              "e": "Environ **1 502 € net** par mois, soit près de 24 € de plus."
-            },
-            {
-              "t": "txt",
-              "k": "Ce qui est prévu",
-              "h": "Les mesures du projet initial",
-              "b": "Si le projet du gouvernement passe tel quel, voici quelques mesures qui te concerneraient :\n\n**Allocations familiales** gelées en 2027 (pas de revalorisation).\n**Retraites** : pleinement indexées sur l'inflation sous **1 260 €** par mois, moins au-dessus.\n**Abattement fiscal des retraités** : plafond ramené de 4 439 € à **3 000 €**.\n**APL** : pas de revalorisation en 2027.",
-              "tip": "Attention : ces mesures ne sont **pas encore votées**. Elles peuvent changer d'ici la fin du parcours.",
-              "more": [
-                "Toute l'Europe – Budget 2027 : ce qu'il faut retenir",
-                "https://www.touteleurope.eu/economie-et-social/budget-2027-ce-qu-il-faut-retenir-des-mesures-annoncees-par-le-gouvernement-lecornu/"
-              ]
-            },
-            {
-              "t": "vf",
-              "q": "Les mesures du projet de budget 2027 (gel des allocations, etc.) sont déjà définitivement adoptées.",
-              "a": false,
-              "e": "Faux : le budget n'est pas voté. Les mesures peuvent encore être modifiées, supprimées ou remplacées."
-            },
-            {
-              "t": "qcm",
-              "q": "À partir de quand le Smic augmente-t-il de 1,6 % ?",
-              "o": [
-                "1er novembre 2026",
-                "1er décembre 2026",
-                "1er janvier 2027",
-                "1er mai 2027"
-              ],
-              "a": 1,
-              "e": "Au **1er décembre 2026**, soit un mois plus tôt que la revalorisation habituelle de janvier."
-            },
-            {
-              "t": "txt",
-              "k": "Ton super-pouvoir",
-              "h": "Comment suivre la suite",
-              "b": "Dans les semaines qui viennent, guette ces mots dans l'actu : **Sénat**, **CMP**, **49.3**, **motion de censure**, **ordonnances**, **17 décembre**.\n\nTu sais maintenant ce que chacun veut dire. Bravo, tu viens de décrypter l'un des sujets les plus compliqués de la politique française !",
-              "tip": "Pour une info fiable, privilégie les sites officiels (assemblee-nationale.fr, senat.fr, vie-publique.fr) et les grands médias qui citent leurs sources."
-            },
-            {
-              "t": "sum",
-              "h": "Ce que tu sais maintenant",
-              "p": [
-                "Prochaines étapes : **Sénat**, puis **CMP**, puis 49.3, ordonnances ou loi spéciale.",
-                "Dates à surveiller : **26 novembre** (Sécu) et **17 décembre** (État).",
-                "**Smic** : +1,6 % au 1er décembre, environ **1 502 € net**.",
-                "Les mesures du budget (allocations, retraites…) ne sont **pas encore votées**."
-              ]
-            }
-          ]
-        }
-      ]
     }
   ],
   "quiz": [
+    {
+      "c": "Actu",
+      "d": 1,
+      "q": "Quels opérateurs ont signé le 19 décembre 2026 l'accord pour racheter SFR ?",
+      "o": [
+        "Orange et Free seulement",
+        "Bouygues Telecom, Free et Orange",
+        "Bouygues Telecom et Vodafone",
+        "Free et Deutsche Telekom"
+      ],
+      "a": 1,
+      "e": "Les trois concurrents de SFR s'associent pour se partager ses clients et ses réseaux.",
+      "id": "actu-2026-12-21-1"
+    },
+    {
+      "c": "Actu",
+      "d": 2,
+      "q": "Quel est le prix du rachat de SFR, dettes comprises ?",
+      "o": [
+        "2,35 milliards €",
+        "10 milliards €",
+        "20,35 milliards €",
+        "35 milliards €"
+      ],
+      "a": 2,
+      "e": "La valeur d'entreprise retenue est de 20,35 milliards d'euros.",
+      "id": "actu-2026-12-21-2"
+    },
+    {
+      "c": "Actu",
+      "d": 2,
+      "q": "Lequel des trois acheteurs paie la plus grosse part de SFR (environ 42 %) ?",
+      "o": [
+        "Orange",
+        "Free",
+        "Bouygues Telecom",
+        "Ils paient chacun un tiers"
+      ],
+      "a": 2,
+      "e": "Environ 42 % pour Bouygues Telecom, 31 % pour Free et 27 % pour Orange.",
+      "id": "actu-2026-12-21-3"
+    },
+    {
+      "c": "Actu",
+      "t": "vf",
+      "d": 1,
+      "q": "Depuis la signature du 19 décembre, les clients SFR doivent changer d'opérateur.",
+      "a": false,
+      "e": "Aucune démarche n'est nécessaire : les contrats SFR restent inchangés tant que la vente n'est pas autorisée et réalisée.",
+      "id": "actu-2026-12-21-4"
+    },
+    {
+      "c": "Actu",
+      "d": 2,
+      "q": "Quelle autorité doit examiner le rachat de SFR pendant au moins 18 mois ?",
+      "o": [
+        "La Banque de France",
+        "L'Autorité de la concurrence",
+        "Le Conseil d'État",
+        "L'Autorité des marchés financiers"
+      ],
+      "a": 1,
+      "e": "L'Autorité de la concurrence vérifie que l'opération ne nuit pas à la concurrence et aux consommateurs.",
+      "id": "actu-2026-12-21-5"
+    },
+    {
+      "c": "Actu",
+      "d": 3,
+      "q": "Chez quel opérateur doivent aller les clients RED by SFR ?",
+      "o": [
+        "Orange",
+        "Bouygues Telecom",
+        "Free",
+        "Sosh"
+      ],
+      "a": 2,
+      "e": "Toute la base RED by SFR doit rejoindre Free.",
+      "id": "actu-2026-12-21-6"
+    },
+    {
+      "c": "Actu",
+      "d": 1,
+      "q": "Le 18 décembre 2026, qu'a-t-il définitivement été adopté par le Parlement ?",
+      "o": [
+        "La réforme des retraites",
+        "Les budgets 2027 de l'État et de la Sécurité sociale",
+        "Une nouvelle Constitution",
+        "La loi sur l'IA"
+      ],
+      "a": 1,
+      "e": "Après le rejet des dernières motions de censure, les deux budgets 2027 ont été définitivement adoptés.",
+      "id": "actu-2026-12-21-7"
+    },
+    {
+      "c": "Actu",
+      "d": 2,
+      "q": "Quelle est la cible de déficit public de la France pour 2027 inscrite dans le budget ?",
+      "o": [
+        "3 % du PIB",
+        "4 % du PIB",
+        "5 % du PIB",
+        "7 % du PIB"
+      ],
+      "a": 2,
+      "e": "Le budget vise un déficit de 5 % du PIB en 2027, contre 5,4 % attendus en 2026.",
+      "id": "actu-2026-12-21-8"
+    },
+    {
+      "c": "Actu",
+      "t": "vf",
+      "d": 2,
+      "q": "Le Premier ministre Sébastien Lecornu a lui-même saisi le Conseil constitutionnel sur des mesures du budget de la Sécurité sociale.",
+      "a": true,
+      "e": "Il l'avait annoncé, et sa saisine figure sur le site du Conseil constitutionnel, à côté de celles de députés et de sénateurs.",
+      "id": "actu-2026-12-21-9"
+    },
+    {
+      "c": "Actu",
+      "d": 2,
+      "q": "Selon l'Insee (18 décembre), à combien s'élève la dette publique française fin septembre 2026 ?",
+      "o": [
+        "Environ 98 % du PIB",
+        "Environ 110 % du PIB",
+        "Environ 119,6 % du PIB",
+        "Environ 150 % du PIB"
+      ],
+      "a": 2,
+      "e": "La dette atteint 3 631,2 milliards d'euros, soit 119,6 % du PIB, un record.",
+      "id": "actu-2026-12-21-10"
+    },
+    {
+      "c": "Actu",
+      "d": 3,
+      "q": "De combien la dette publique a-t-elle augmenté au 3e trimestre 2026 ?",
+      "o": [
+        "3,7 milliards €",
+        "37,4 milliards €",
+        "374 milliards €",
+        "Elle a baissé"
+      ],
+      "a": 1,
+      "e": "+37,4 milliards d'euros en un trimestre, selon l'Insee.",
+      "id": "actu-2026-12-21-11"
+    },
+    {
+      "c": "Actu",
+      "d": 2,
+      "q": "À combien est désormais estimé le préjudice de la cyberattaque contre le Crédit Mutuel Arkéa ?",
+      "o": [
+        "2 millions €",
+        "22 millions €",
+        "Environ 220 millions €",
+        "2 milliards €"
+      ],
+      "a": 2,
+      "e": "Le parquet de Paris estime le préjudice à environ 220 millions d'euros ; neuf personnes ont été mises en examen le 19 décembre.",
+      "id": "actu-2026-12-21-12"
+    },
+    {
+      "c": "Actu",
+      "t": "vf",
+      "d": 2,
+      "q": "Dans l'affaire Arkéa, neuf personnes ont été mises en examen, notamment pour vol en bande organisée et blanchiment.",
+      "a": true,
+      "e": "Neuf personnes ont été mises en examen le 19 décembre ; cinq ont été placées en détention provisoire.",
+      "id": "actu-2026-12-21-13"
+    },
+    {
+      "c": "Actu",
+      "d": 1,
+      "q": "Quel exploit SpaceX a-t-il réalisé les 21 et 22 décembre 2026 ?",
+      "o": [
+        "Poser un homme sur Mars",
+        "Rattraper le booster ET le vaisseau Starship avec sa tour",
+        "Lancer le premier satellite européen",
+        "Envoyer une sonde vers Jupiter"
+      ],
+      "a": 1,
+      "e": "Pour la première fois, les deux étages de Starship ont été rattrapés par les bras de la tour de lancement lors d'une même mission (vol 16).",
+      "id": "actu-2026-12-21-14"
+    },
+    {
+      "c": "Actu",
+      "d": 3,
+      "q": "Combien de temps après le décollage le vaisseau Starship a-t-il été rattrapé par la tour ?",
+      "o": [
+        "10 minutes",
+        "Environ 22 heures et demie",
+        "Une semaine",
+        "Un mois"
+      ],
+      "a": 1,
+      "e": "Le booster a été rattrapé quelques minutes après le décollage, le vaisseau environ 22,5 heures plus tard, après avoir déployé 24 satellites Starlink.",
+      "id": "actu-2026-12-21-15"
+    },
+    {
+      "c": "Actu",
+      "d": 2,
+      "q": "Dans quel pays l'ONU a-t-elle annoncé, le 21 décembre, une famine probable dans trois comtés d'ici fin mars 2027 ?",
+      "o": [
+        "Soudan du Sud",
+        "Madagascar",
+        "Haïti",
+        "Afghanistan"
+      ],
+      "a": 0,
+      "e": "Les comtés de Nyirol, Uror et Akobo Ouest, dans l'État de Jonglei au Soudan du Sud, sont concernés selon le PAM, la FAO et l'Unicef.",
+      "id": "actu-2026-12-21-16"
+    },
+    {
+      "c": "Actu",
+      "d": 2,
+      "q": "Quel pays européen a qualifié d'« inutile et peu judicieuse » la nouvelle loi américaine limitant les ventes de machines à fabriquer des puces à la Chine ?",
+      "o": [
+        "L'Allemagne",
+        "Les Pays-Bas",
+        "L'Espagne",
+        "La Pologne"
+      ],
+      "a": 1,
+      "e": "Les Pays-Bas, où se trouve ASML, grand fabricant de ces machines, s'y opposent ; l'UE a aussi exprimé ses regrets.",
+      "id": "actu-2026-12-21-17"
+    },
+    {
+      "c": "Actu",
+      "t": "vf",
+      "d": 2,
+      "q": "Le Congrès américain a voté une loi pour durcir les exportations de puces d'IA vers la Chine, mais elle doit encore être signée par Donald Trump.",
+      "a": true,
+      "e": "Le Sénat puis la Chambre l'ont adoptée ; Donald Trump a dit qu'il la signerait malgré ses réserves. La Chine menace de « contre-mesures ».",
+      "id": "actu-2026-12-21-18"
+    },
+    {
+      "c": "Actu",
+      "d": 2,
+      "q": "Selon Jared Kushner, envoyé de Donald Trump, à quoi est conditionnée une garantie de sécurité américaine pour l'Ukraine ?",
+      "o": [
+        "À l'entrée de l'Ukraine dans l'OTAN",
+        "À un accord de sécurité plus large avec la Russie",
+        "À des élections en Ukraine",
+        "À un paiement de l'Europe"
+      ],
+      "a": 1,
+      "e": "Il estime que l'Europe et Kiev doivent trouver un arrangement de sécurité avec la Russie ; plusieurs responsables européens refusent de donner à Moscou un droit de regard.",
+      "id": "actu-2026-12-21-19"
+    },
+    {
+      "c": "Actu",
+      "d": 1,
+      "q": "Où Emmanuel Macron est-il allé fêter Noël avec des soldats français le 21 décembre 2026 ?",
+      "o": [
+        "Au Mali",
+        "Au Liban",
+        "En Estonie",
+        "En Nouvelle-Calédonie"
+      ],
+      "a": 1,
+      "e": "Il a rendu visite aux Casques bleus français de la FINUL déployés au Liban.",
+      "id": "actu-2026-12-21-20"
+    },
     {
       "c": "Actu",
       "d": 1,
@@ -4493,266 +4755,6 @@
       "a": 0,
       "e": "La coordination des gilets jaunes, rejointe notamment par des lycéens et le syndicat Solidaires, appelait à manifester le 19 décembre.",
       "id": "actu-2026-12-14-20"
-    },
-    {
-      "c": "Actu",
-      "d": 1,
-      "q": "Le 8 décembre 2026, dans quelle région allemande l'AfD a-t-elle pris la tête du gouvernement ?",
-      "o": [
-        "La Bavière",
-        "La Saxe-Anhalt",
-        "Berlin",
-        "La Rhénanie-du-Nord-Westphalie"
-      ],
-      "a": 1,
-      "e": "Ulrich Siegmund (AfD) a été élu ministre-président de la Saxe-Anhalt, dans l'est de l'Allemagne.",
-      "id": "actu-2026-12-07-1"
-    },
-    {
-      "c": "Actu",
-      "d": 1,
-      "t": "vf",
-      "q": "C'est la première fois depuis 1945 qu'un membre de l'AfD dirige un Land allemand.",
-      "a": true,
-      "e": "Vrai : c'est une première depuis la fin de la Seconde Guerre mondiale pour un parti classé à l'extrême droite.",
-      "id": "actu-2026-12-07-2"
-    },
-    {
-      "c": "Actu",
-      "d": 2,
-      "q": "Combien de voix Ulrich Siegmund a-t-il obtenues au second tour (42 nécessaires) ?",
-      "o": [
-        "39",
-        "41",
-        "44",
-        "50"
-      ],
-      "a": 2,
-      "e": "44 voix, alors que l'AfD n'a que 39 députés : au moins 5 voix sont venues d'autres partis.",
-      "id": "actu-2026-12-07-3"
-    },
-    {
-      "c": "Actu",
-      "d": 2,
-      "q": "Comment appelle-t-on en Allemagne le refus des autres partis de gouverner avec l'AfD ?",
-      "o": [
-        "Le mur de Berlin",
-        "Le pare-feu (Brandmauer)",
-        "La grande coalition",
-        "Le Bundesrat"
-      ],
-      "a": 1,
-      "e": "La « Brandmauer », le pare-feu, équivalent du « cordon sanitaire » en France.",
-      "id": "actu-2026-12-07-4"
-    },
-    {
-      "c": "Actu",
-      "d": 2,
-      "q": "Quel score l'AfD a-t-elle obtenu aux régionales de Saxe-Anhalt en septembre 2026 ?",
-      "o": [
-        "20,8 %",
-        "33,1 %",
-        "43,8 %",
-        "51,2 %"
-      ],
-      "a": 2,
-      "e": "43,8 %, plus du double de 2021, mais sans majorité absolue des sièges (39 sur 83).",
-      "id": "actu-2026-12-07-5"
-    },
-    {
-      "c": "Actu",
-      "d": 2,
-      "q": "Quel est le parti du chancelier allemand Friedrich Merz ?",
-      "o": [
-        "L'AfD",
-        "Le SPD",
-        "La CDU",
-        "Les Verts"
-      ],
-      "a": 2,
-      "e": "Friedrich Merz est membre de la CDU (droite). Il a rejeté toute coopération avec l'AfD le 9 décembre.",
-      "id": "actu-2026-12-07-6"
-    },
-    {
-      "c": "Actu",
-      "d": 3,
-      "t": "vf",
-      "q": "Le Rassemblement national et l'AfD siègent ensemble dans le même groupe au Parlement européen.",
-      "a": false,
-      "e": "Faux. Le RN a rompu avec l'AfD en 2024 après des propos d'un dirigeant de l'AfD sur la SS.",
-      "id": "actu-2026-12-07-7"
-    },
-    {
-      "c": "Actu",
-      "d": 3,
-      "q": "Quel ancien membre de la CDU est devenu ministre des Finances et de l'Économie du gouvernement Siegmund ?",
-      "o": [
-        "Sven Schulze",
-        "Peter Kurth",
-        "Olaf Scholz",
-        "Lars Klingbeil"
-      ],
-      "a": 1,
-      "e": "Peter Kurth, ancien responsable des finances de Berlin, qui a quitté la CDU.",
-      "id": "actu-2026-12-07-8"
-    },
-    {
-      "c": "Actu",
-      "d": 1,
-      "q": "Le 9 décembre 2026, qu'a décidé la Réserve fédérale américaine (Fed) ?",
-      "o": [
-        "Baisser ses taux",
-        "Relever ses taux d'un quart de point",
-        "Laisser ses taux inchangés",
-        "Supprimer le dollar papier"
-      ],
-      "a": 1,
-      "e": "La Fed a relevé ses taux de 0,25 point, à 4 %-4,25 %, pour lutter contre une inflation jugée élevée.",
-      "id": "actu-2026-12-07-9"
-    },
-    {
-      "c": "Actu",
-      "d": 3,
-      "q": "Qui préside la Réserve fédérale américaine depuis mai 2026 ?",
-      "o": [
-        "Jerome Powell",
-        "Kevin Warsh",
-        "Janet Yellen",
-        "Christine Lagarde"
-      ],
-      "a": 1,
-      "e": "Kevin Warsh a succédé à Jerome Powell en mai 2026.",
-      "id": "actu-2026-12-07-10"
-    },
-    {
-      "c": "Actu",
-      "d": 2,
-      "q": "Le 10 décembre 2026, qui est devenu Premier ministre d'Israël à la place de Benyamin Netanyahou ?",
-      "o": [
-        "Yaïr Lapid",
-        "Gadi Eisenkot",
-        "Naftali Bennett",
-        "Benny Gantz"
-      ],
-      "a": 1,
-      "e": "La Knesset a approuvé le gouvernement de Gadi Eisenkot par 58 voix contre 50.",
-      "id": "actu-2026-12-07-11"
-    },
-    {
-      "c": "Actu",
-      "d": 3,
-      "t": "vf",
-      "q": "Benyamin Netanyahou a dirigé Israël pendant 19 ans au total.",
-      "a": true,
-      "e": "Vrai. Il était le Premier ministre resté le plus longtemps au pouvoir. Il passe désormais dans l'opposition.",
-      "id": "actu-2026-12-07-12"
-    },
-    {
-      "c": "Actu",
-      "d": 2,
-      "q": "Qui est pressenti pour succéder à Christine Lagarde à la tête de la Banque centrale européenne ?",
-      "o": [
-        "Pablo Hernández de Cos",
-        "Mario Draghi",
-        "François Villeroy de Galhau",
-        "Emmanuel Moulin"
-      ],
-      "a": 0,
-      "e": "L'Espagnol Pablo Hernández de Cos, auditionné le 7 décembre par le Parlement européen. Prise de fonction prévue le 8 février 2027.",
-      "id": "actu-2026-12-07-13"
-    },
-    {
-      "c": "Actu",
-      "d": 3,
-      "q": "Pour quelle durée est nommé le président de la BCE ?",
-      "o": [
-        "4 ans renouvelables",
-        "5 ans",
-        "8 ans non renouvelables",
-        "À vie"
-      ],
-      "a": 2,
-      "e": "Le mandat est de 8 ans, non renouvelable.",
-      "id": "actu-2026-12-07-14"
-    },
-    {
-      "c": "Actu",
-      "d": 2,
-      "q": "Sur quoi le Parlement européen et les États de l'UE se sont-ils mis d'accord cette semaine ?",
-      "o": [
-        "La suppression des pièces de 1 centime",
-        "Le cadre juridique de l'euro numérique et la protection de l'argent liquide",
-        "L'entrée de la Suisse dans l'UE",
-        "Un impôt européen sur le revenu"
-      ],
-      "a": 1,
-      "e": "Accord politique sur l'euro numérique, avec l'obligation pour les commerces de continuer à accepter les espèces.",
-      "id": "actu-2026-12-07-15"
-    },
-    {
-      "c": "Actu",
-      "d": 1,
-      "q": "Selon l'Insee, quelle a été l'inflation en France sur un an en novembre 2026 ?",
-      "o": [
-        "1,2 %",
-        "2,8 %",
-        "4,5 %",
-        "6,1 %"
-      ],
-      "a": 1,
-      "e": "2,8 %, après 3,4 % en octobre. L'estimation provisoire (2,9 %) a été revue en baisse.",
-      "id": "actu-2026-12-07-16"
-    },
-    {
-      "c": "Actu",
-      "d": 3,
-      "t": "vf",
-      "q": "En novembre 2026, le prix du gaz a augmenté de plus de 30 % sur un an en France.",
-      "a": true,
-      "e": "Vrai : +31,4 % sur un an selon l'Insee, alors que l'inflation globale ralentissait.",
-      "id": "actu-2026-12-07-17"
-    },
-    {
-      "c": "Actu",
-      "d": 2,
-      "q": "Le 11 décembre 2026, combien de voix fallait-il pour faire tomber le gouvernement Lecornu par une motion de censure ?",
-      "o": [
-        "150",
-        "200",
-        "289",
-        "350"
-      ],
-      "a": 2,
-      "e": "289 voix, la majorité absolue de l'Assemblée. Les deux motions sur le budget de la Sécu ont obtenu 125 et 172 voix.",
-      "id": "actu-2026-12-07-18"
-    },
-    {
-      "c": "Actu",
-      "d": 2,
-      "q": "Lundi 7 décembre, Sébastien Lecornu a annoncé des mesures pour les lycéens et étudiants. Laquelle en fait partie ?",
-      "o": [
-        "La suppression du bac",
-        "100 000 boursiers supplémentaires dès la rentrée 2027",
-        "La gratuité des transports",
-        "La fin de Parcoursup dès janvier"
-      ],
-      "a": 1,
-      "e": "Parmi les annonces : 100 000 boursiers de plus, 60 000 places supplémentaires dans le supérieur et des classes de seconde plafonnées à 28 élèves.",
-      "id": "actu-2026-12-07-19"
-    },
-    {
-      "c": "Actu",
-      "d": 2,
-      "q": "Le 11 décembre 2026, le Sénat américain a voté un budget provisoire pour éviter une paralysie de l'État fédéral. Jusqu'à quand ?",
-      "o": [
-        "Le 31 décembre 2026",
-        "Le 19 mars 2027",
-        "Le 4 juillet 2027",
-        "Fin 2028"
-      ],
-      "a": 1,
-      "e": "Le texte finance l'État fédéral à peu près au même niveau jusqu'au 19 mars 2027, évitant un « shutdown ».",
-      "id": "actu-2026-12-07-20"
     }
   ]
 }
